@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-11-29-morning",
+    "label": "v2026.11 \u00b7 Week 5 \u00b7 Nov 29 \u00b7 Morning Patch",
+    "kind": "Morning",
+    "iso": "2026-11-29T08:57:50-05:00",
+    "display_date": "Sunday, November 29, 2026, 8:57 AM ET",
+    "count": 202,
+    "stock_mode": "majors",
+    "written": false
+  },
+  {
     "id": "2026-11-28-evening",
     "label": "v2026.11 \u00b7 Week 4 \u00b7 Nov 28 \u00b7 Evening Patch",
     "kind": "Evening",
