@@ -7,8 +7,8 @@
     "month": 11,
     "week": 5,
     "day": 30,
-    "iso": "2026-11-30T09:22:51-05:00",
-    "display_date": "Monday, November 30, 2026, 9:22 AM ET"
+    "iso": "2026-11-30T09:26:11-05:00",
+    "display_date": "Monday, November 30, 2026, 9:26 AM ET"
   },
   "stock_mode": "majors",
   "trends": [
@@ -160,19 +160,19 @@
       "text": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts brief tsunami warning - ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "id": "f1c1fbf0334a",
+      "id": "d7436d8096f8",
       "category": "News",
-      "tag": "KNOWN ISSUE",
-      "line": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here\u2019s What to Know.",
-      "digest": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here\u2019s What to Know.",
-      "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here\u2019s What to Know.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjBPandWSHpkU3VVQS12VGhCcWNtVW9MRkYzbXhfTjBnamd6UnZCbmZ0NVA2WmpQamlEbWZ4ZlNtazl5Y2xPTVYteXFtUTdhbXJJMUJxcU93dk9BdF9ab2pWU0VRS2N2c1AzNmx5MDBHYUxDNzQ3M095dktVWDhSWk4wTHFFcXh5OGhKMDdB?oc=5",
-      "source": "The New York Times",
+      "tag": "FIXED",
+      "line": "Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case",
+      "digest": "Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case",
+      "title": "Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3czci04dFlrNGFvNjFEWWZmYXJOUHM2ellQb1NlUFNRS3BfY2JIU3dPTVpfNU9QZFRDMm52bk50TGduMktkY0RRa3NXUTFfeTViQVhHd293WnJfUmxNYWc5cEpqZmxCV2x0b0YwWjFsNE90Q29BOGl0WEtwWGRfSnV1NW1SUDBZUVJtbVpfNWlER3BYa1BUMUJLUmJaOEx3ZjJv?oc=5",
+      "source": "Newsweek",
       "kind": "headline",
       "weird": false,
       "filter": "News & Politics",
-      "section": "Still Broken",
-      "text": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here\u2019s What to Know."
+      "section": "Fixed",
+      "text": "Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case"
     },
     {
       "id": "4f9dc2d28490",
@@ -385,19 +385,19 @@
       "text": "Apple Prepares to Launch Product(Red) HomePod Mini and AirPods Max"
     },
     {
-      "id": "13520a68fd50",
+      "id": "10e0a28e9285",
       "category": "Tech",
-      "tag": "HOTFIX",
-      "line": "LineageOS 24 PC port brings Android 17 to your spare laptop",
-      "digest": "LineageOS 24 PC port brings Android 17 to your spare laptop",
-      "title": "LineageOS 24 PC port brings Android 17 to your spare laptop",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VTBnTUhRRDlfa2EteGR2WGtGSndpLVRWbjdiLU1jZVNRY1laS0FFVGxoaDZSOTVLWnhRTlhhcmpoUG9IQ3NFVkh2ZjAzMkxfZzVPMng1MmgyaHJOMlI5TGN5bXhzQURXWWpv?oc=5",
-      "source": "Android Authority",
+      "tag": "ADDED",
+      "line": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever",
+      "digest": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever",
+      "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRoVmo1YXB2cFI0dGhReEE4d3Y1dlpGMGMxd016bVJOYmxmaVB4TzBzSk56X2E1ZDRta2ZlSHhKcnIwVTdkLThJWEFJMTVEZkZxSno4WVBXMnVCNHRpT3huRVpPWnRMR2NuWFFWbFR4V2VYa01JZU9jVjRneHpXMG5mdlB4QjJfU0NueEVZT0hpQQ?oc=5",
+      "source": "CNN",
       "kind": "headline",
       "weird": false,
       "filter": "Tech & Science",
-      "section": "Fixed",
-      "text": "LineageOS 24 PC port brings Android 17 to your spare laptop"
+      "section": "What's New",
+      "text": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever"
     },
     {
       "id": "f59cee825bfc",
@@ -413,6 +413,21 @@
       "filter": "Life",
       "section": "Fixed",
       "text": "Mike Love's cause of death revealed. Beach Boys co-founder was 85"
+    },
+    {
+      "id": "79676a82ddd0",
+      "category": "Culture",
+      "tag": "PATCH",
+      "line": "WWE Star Alexa Bliss Pulled From Ring After Suffering Facial Injury During Survivor Series Match",
+      "digest": "WWE Star Alexa Bliss Pulled From Ring After Suffering Facial Injury During Survivor Series Match",
+      "title": "WWE Star Alexa Bliss Pulled From Ring After Suffering Facial Injury During Survivor Series Match",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdjhMZWxmeTZTX21BY21MaFRQam1EamhfY25vNk5uTGtwVGpidlZPN0wxMkxRY3JRTDhxbExxQ1VteE1KeVpiaGotMHJpTHQxX2dIbnJhSzAwbWc4d1pucklWOE5paXpZMkk5VlI5NU1RN21kTXgwaGtFMERXT0hyWGRPSU1TcG9Ea29Od2s3d3ZoUDdURkVJY29Sa2xXbDlaWGpkaENLSHVYWXc?oc=5",
+      "source": "E! News",
+      "kind": "headline",
+      "weird": false,
+      "filter": "Life",
+      "section": "Fixed",
+      "text": "WWE Star Alexa Bliss Pulled From Ring After Suffering Facial Injury During Survivor Series Match"
     },
     {
       "id": "be96e3baab0f",
@@ -458,21 +473,6 @@
       "filter": "Entertainment",
       "section": "Leveling Up",
       "text": "'Hunger Games' Box Office: 'Sunrise on the Reaping' Beats 'Ballad of Songbirds and Snakes' Entire Run"
-    },
-    {
-      "id": "c4f4b792796c",
-      "category": "Culture",
-      "tag": "BUFFED",
-      "line": "\u2018Outlander\u2019 Star Sam Heughan Cast In \u2018The Hunt For Gollum\u2019",
-      "digest": "\u2018Outlander\u2019 Star Sam Heughan Cast In \u2018The Hunt For Gollum\u2019",
-      "title": "\u2018Outlander\u2019 Star Sam Heughan Cast In \u2018The Hunt For Gollum\u2019",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVYtaVpDRWxVQzE4MFl3aFVZNS00cERmbWtYdFkzV2hVbWh4Z1lfd3lFTkx3MHV0ZkZDWkFfekRLMnFCVGxEUjdaQzBzSF9rRkVBajJqRnhaME9TVVJYQjJ5eUhwSUNwNzJCelhja2NEUmNOQjU2SzFHUjdGeXhMT0lCUUxEV3k2?oc=5",
-      "source": "Deadline",
-      "kind": "headline",
-      "weird": false,
-      "filter": "Life",
-      "section": "Leveling Up",
-      "text": "\u2018Outlander\u2019 Star Sam Heughan Cast In \u2018The Hunt For Gollum\u2019"
     },
     {
       "id": "06c7359ee19d",
@@ -640,19 +640,19 @@
       "text": "Last Chance To See The \u2018Planet Parade\u2019 \u2014 When To Look This Weekend"
     },
     {
-      "id": "5d0471fd08ed",
+      "id": "827d42a4667a",
       "category": "Science & Nature",
       "tag": "ADDED",
-      "line": "New find: How Many Species Are Out There?",
-      "digest": "New find: How Many Species Are Out There?",
-      "title": "How Many Species Are Out There?",
+      "line": "New find: How Many Species Still Exist?",
+      "digest": "New find: How Many Species Still Exist?",
+      "title": "How Many Species Still Exist?",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWhHMWxSTGhVNzFKRWdfTkxraldFTjZneXg5MU5XSGZMMi1FcmtQME55eE43THI2WXh3WUxLNGtQU0RwVXZpdXFZRGZQSU1vRUxReVJDcjdjcEkxUWNZRHczX3V2OHYyaGZHOENpVlpPNEZyS2tXWW1qM1FtTjN0VUZ5Vmk?oc=5",
       "source": "The New York Times",
       "kind": "headline",
       "weird": false,
       "filter": "Tech & Science",
       "section": "What's New",
-      "text": "New find: How Many Species Are Out There?"
+      "text": "New find: How Many Species Still Exist?"
     },
     {
       "id": "6a0dbdb9e87b",
@@ -880,21 +880,6 @@
       "text": "Cat rescued from American River bluff with help of firefighters, Apple AirTag"
     },
     {
-      "id": "34af8ffc6ca7",
-      "category": "News",
-      "tag": "HOTFIX",
-      "line": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral",
-      "digest": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral",
-      "title": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEhRR2ZKWkdjOGNzNzhmMkh1LWx5WnZQX3dYS29xdWtmY2FaeFJCNTR2YzR5Q2FTa0hqbVJ3LXRQVzd2SlkySUY5MEVoWHVoaktDSkFCNW81UWk0RE5OZi03ZUN5MG9MSkczc0Z5ZkJ3RlozcmpLdG9NemVXQUZuOU5rbGlSR3BwZWNiX1RkTFVzQkViejQxbEUtZ1pya3hpWDhzOG56N2MwSzJjeHQzSzBUMGFxV09JYUE?oc=5",
-      "source": "NDTV Sports",
-      "kind": "headline",
-      "weird": true,
-      "filter": "News & Politics",
-      "section": "Fixed",
-      "text": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral"
-    },
-    {
       "id": "75449f3b99b7",
       "category": "Music",
       "tag": "ADDED",
@@ -923,6 +908,21 @@
       "filter": "News & Politics",
       "section": "Fixed",
       "text": "Bizarre Case of Beer-Fueled Plane Seizure Goes to SCOTUS"
+    },
+    {
+      "id": "3b2245e792ca",
+      "category": "News",
+      "tag": "KNOWN ISSUE",
+      "line": "US Olympic Sweetheart Stephen Nedoroscik Goes Viral Over Hard Launching New Girlfriend",
+      "digest": "US Olympic Sweetheart Stephen Nedoroscik Goes Viral Over Hard Launching New Girlfriend",
+      "title": "US Olympic Sweetheart Stephen Nedoroscik Goes Viral Over Hard Launching New Girlfriend",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ0xtRDNpMVZjRkxMU2Fya0YxU2UxcGpGMXJqQWt3UEtrbzdaaWduamkyWC1mQ2tId1JCdkx1NW9QZkRVWmc0YXd2TVpQSmlBdmNKaDZzaGQwSHNwbklPLXJwWE5ZN2VYaEFPMHZnWlVKcVRHdmpYV1dFYVNrckNjU1ZVRlJvRUJJTlQ3T2Jtc1FGcDMyckpONnU0QjlTZ1RiVURSbHlPYmZZQ2VfWXBJdlVRRGlpVEpvYUg0TzlMZWR1WEk5QXdiWmZEWS1nTGhSeERxblRBaU5ETm5KdlNyY3UxeGwzYW9ZekQ4?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "kind": "headline",
+      "weird": true,
+      "filter": "News & Politics",
+      "section": "Still Broken",
+      "text": "US Olympic Sweetheart Stephen Nedoroscik Goes Viral Over Hard Launching New Girlfriend"
     },
     {
       "id": "725771344a5a",
@@ -955,19 +955,19 @@
       "text": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy"
     },
     {
-      "id": "65904d759e9b",
+      "id": "0a6169f58f6d",
       "category": "Politics",
-      "tag": "KNOWN ISSUE",
-      "line": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows",
-      "digest": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows",
-      "title": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWZSVDFvMEo0Ykl4RlpRSmFHMC1ZTGdaN252QzBDQVZncElWZGZSSGdEN1VCcm5GNTU4SlY2OEVScU1MS2t1UHVMd1BWUTFVc2tPWldEYThRbFdsUnNOb1VONllDeTZhcHRESGJFTWRGSlU5S2JCUmhGckNNcHFPSVdWam0xdkFSVXB2ZTJVTmwwZDMzQlp1MFhJMkhIR3JkMmNMQlhSTHVfSnRTYTB6anJ5SUhXRm1WSzg1N2hpN0VXSW5rOUR3?oc=5",
-      "source": "Reuters",
+      "tag": "ROSTER",
+      "line": "Lineup: Leaked cable reveals Rubio\u2019s secret push to keep foreign data within U.S. reach",
+      "digest": "Lineup: Leaked cable reveals Rubio\u2019s secret push to keep foreign data within U.S. reach",
+      "title": "Leaked cable reveals Rubio\u2019s secret push to keep foreign data within U.S. reach",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcmR6Sk1wbWY0eE1EaW9tMGJGa3lHMmUxVjViSXc5VjVXd1BvZWxOb0Zoazh2a3F4cDdWMDZrU1JFbnY1SVo4bmV6ZDV2WkI2V0Z0cmFZRjhJTWdXMHhFQ19tQkEwTndRVXhjOWFKcDZFUG02bkhuTWotOF9veV9mX3ZVbHZ1a0ViZVl2MHl2MFp0NmJRQl8wdTRndGhfb2V2c0E?oc=5",
+      "source": "The Independent",
       "kind": "headline",
       "weird": false,
       "filter": "News & Politics",
-      "section": "Still Broken",
-      "text": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows"
+      "section": "Leveling Up",
+      "text": "Lineup: Leaked cable reveals Rubio\u2019s secret push to keep foreign data within U.S. reach"
     },
     {
       "id": "51d6c4da8fee",
@@ -985,21 +985,6 @@
       "text": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live"
     },
     {
-      "id": "40891a64400e",
-      "category": "Politics",
-      "tag": "PATCH",
-      "line": "Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown",
-      "digest": "Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown",
-      "title": "Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmpIZWNaWW5kV1ljUjlsLWpOT1UzLW8tT2RidUtSMS1ZV2FXb3pweUxtcTFlRWJZemVRLTBUXzkzc2RGTFhYNHkxWDJJaVgzY1NlSlpIWUk1a0x0cnpveFBna05JdHJZVWUtY2lHT1poQ3pHY0dxY0hCM19WT1JkQw?oc=5",
-      "source": "NBC News",
-      "kind": "headline",
-      "weird": false,
-      "filter": "News & Politics",
-      "section": "Fixed",
-      "text": "Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown"
-    },
-    {
       "id": "c25d8fa3ea3d",
       "category": "Politics",
       "tag": "KNOWN ISSUE",
@@ -1013,6 +998,21 @@
       "filter": "News & Politics",
       "section": "Still Broken",
       "text": "Congress returns to disputes over spending, Pentagon policy, food stamps"
+    },
+    {
+      "id": "be0a7f931af9",
+      "category": "Politics",
+      "tag": "KNOWN ISSUE",
+      "line": "Picasso, Mir\u00f3 artworks recovered in Malaysia\u2019s 1MDB scandal go on display",
+      "digest": "Picasso, Mir\u00f3 artworks recovered in Malaysia\u2019s 1MDB scandal go on display",
+      "title": "Picasso, Mir\u00f3 artworks recovered in Malaysia\u2019s 1MDB scandal go on display",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSi02TWxad0ZtZ3JDUW1CVkQ4M2VDV0dxLWFnS2Z1Y2tJaV9RSURfSndlQWF4aGhiWXlwNXQzbjI3T3FJZ2liSjhXZTNzbEU0T3E0WEJ0d3dNc2RwVmV3MXpCYVFabngtZFRBeDdldDdwZDlUenhQTHBEOG9rU004LTJzV0tuRG9PbE9fZXRtSUJyWVRKZ0xNclJ3cF9ESEprMHFR?oc=5",
+      "source": "AP News",
+      "kind": "headline",
+      "weird": false,
+      "filter": "News & Politics",
+      "section": "Still Broken",
+      "text": "Picasso, Mir\u00f3 artworks recovered in Malaysia\u2019s 1MDB scandal go on display"
     },
     {
       "id": "2a711d2c3d42",
@@ -1075,19 +1075,19 @@
       "text": "World\u2019s biggest producer Congo suspends export of cobalt critical for rechargeable batteries"
     },
     {
-      "id": "23e08f2bdfc1",
+      "id": "f604de0c7bf6",
       "category": "Markets",
-      "tag": "BUFFED",
-      "line": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "digest": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
-      "source": "Reuters",
+      "tag": "NERFED",
+      "line": "Trump-backed crypto token takes another dive",
+      "digest": "Trump-backed crypto token takes another dive",
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW9IajNsSzlEeFNydmswYi1vNzROV3BNVnpyVE1YWUJZLXAtZW9rcURSV3Y3TW1EYW5OeFQxUU5RdFl1VmxudlhsQktScV9ldDktM0hfNFp6Y25CLTlKVWdYT1ZwOXpmNTlWSXRyZzIxejZhdHZCMXJkMEN4TllwQVY5MkswV3U3TjV3Tjc5dkhSSzg5R2pIeXRQTEQ?oc=5",
+      "source": "Yahoo Finance",
       "kind": "headline",
       "weird": false,
       "filter": "Markets",
       "section": "Markets",
-      "text": "China's factory sector stays in reverse, contracts for fourth time in five months"
+      "text": "Trump-backed crypto token takes another dive"
     },
     {
       "id": "a3dcf94ba7bc",
@@ -2038,19 +2038,19 @@
       "text": "Ita Culture Levels Up With China\u2019s Anime Merch \u201cBattle Formations\u201d"
     },
     {
-      "id": "16b8215f8308",
+      "id": "c3fa01e10cdf",
       "category": "Sports",
-      "tag": "BUFFED",
-      "line": "NFL experts\u2019 Week 12 takeaways: Is it time to bench Sam Darnold? Who do you trust in AFC? - The Athletic",
-      "digest": "NFL experts\u2019 Week 12 takeaways: Is it time to bench Sam Darnold? Who do you trust in AFC? - The Athletic",
-      "title": "NFL experts\u2019 Week 12 takeaways: Is it time to bench Sam Darnold? Who do you trust in AFC? - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2tJLXZacDhHZVc3aFZLcmhadk0xLUpIak1OemRLTFdQX0RsM1Npd09iY1p0QUtpbW1mU20tN2p5S280OTVQVmltdDJWVzZxNHI2bEE2UDJzUXpiS25BM1dqalFhNV9EaEF6S0d2b1pOSUQ4SHVWR3VhR0FmcDdwc2tfNDBYVWFPRlY4WUJTb2p4V2c?oc=5",
-      "source": "The New York Times",
+      "tag": "BALANCE",
+      "line": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+      "digest": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+      "title": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1kwbHQwb3VSYnVpTldLNlE2QWxmeGZmYWlBbERIc2V1VW1ySEhrb1BNZlRRZVhTUmp3OUl2Q2QzZ3czdGdpTTE1ZmlZNlRjZ3ZuWXpjbW01MFl4dWVPMnZSS0kyaWZmNF85RW82czliaVEzUWdyZ0hRTEZOV1B5T1M5X1QzT0swQUt3TTNlM1FYYldnZ09pTVR1MFhYSUhVLUsyM08yZWFvQQ?oc=5",
+      "source": "NBC News",
       "kind": "headline",
       "weird": false,
       "filter": "Sports",
       "section": "Leveling Up",
-      "text": "NFL experts\u2019 Week 12 takeaways: Is it time to bench Sam Darnold? Who do you trust in AFC? - The Athletic"
+      "text": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback"
     },
     {
       "id": "64754642adb2",
@@ -2066,6 +2066,21 @@
       "filter": "Sports",
       "section": "Took a Hit",
       "text": "Auburn jumps into top 25 after Iron Bowl win"
+    },
+    {
+      "id": "a674861dab74",
+      "category": "Sports",
+      "tag": "NERFED",
+      "line": "Jaguars 37-20 Titans (Nov 29, 2026) Game Recap",
+      "digest": "Jaguars 37-20 Titans (Nov 29, 2026) Game Recap",
+      "title": "Jaguars 37-20 Titans (Nov 29, 2026) Game Recap",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySnRIZERoOHhlQml3UkFKWjJWNjQwNllkQTRUREEwZE9sWWs0M0xzcHl1WWEwQ3lEWUtianpUSlB0ei1TWnNvNlJFcmxYWk82aW5iQ2loUERMbjQ?oc=5",
+      "source": "ESPN",
+      "kind": "headline",
+      "weird": false,
+      "filter": "Sports",
+      "section": "Took a Hit",
+      "text": "Jaguars 37-20 Titans (Nov 29, 2026) Game Recap"
     },
     {
       "id": "e2813c42bb9f",
@@ -2128,21 +2143,6 @@
       "text": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12"
     },
     {
-      "id": "201497be44e1",
-      "category": "Sports",
-      "tag": "PATCH",
-      "line": "49ers Studs and Duds: Deebo Samuel, nine sacks fuel 49ers\u2019 second-half rally vs. Seattle",
-      "digest": "49ers Studs and Duds: Deebo Samuel, nine sacks fuel 49ers\u2019 second-half rally vs. Seattle",
-      "title": "49ers Studs and Duds: Deebo Samuel, nine sacks fuel 49ers\u2019 second-half rally vs. Seattle",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnZKTGxsZjkwZmpQZUtEekVwdjlTamp2Q3JRRURuNUhpWVF5QUp1S09JS0FCdkNta2JfU3dCTFZhcUZrS0NNYUNnNDBjbU1QTXg0X25laTEtVll4d2ZvaHVKdkZhYmFQa3dlX0g1QlVnWTJ1V3Z4VGtta2xqMnNTbGxUYlI4YXZkWjhVLTQ2QUdEMlFaTUthS1ZQYnR1bG9NWjVwNlAtTWZsYmtUR0JNLTNwNllXVWlaUTBvTFBqc2Vwdw?oc=5",
-      "source": "The Mercury News",
-      "kind": "headline",
-      "weird": false,
-      "filter": "Sports",
-      "section": "Fixed",
-      "text": "49ers Studs and Duds: Deebo Samuel, nine sacks fuel 49ers\u2019 second-half rally vs. Seattle"
-    },
-    {
       "id": "454562dea54a",
       "category": "Sports",
       "tag": "BUFFED",
@@ -2156,6 +2156,21 @@
       "filter": "Sports",
       "section": "Leveling Up",
       "text": "In a bold frenzy, Padres spend big to land Seiya Suzuki, Michael King, Ty France, Bryan Abreu and Shane Bieber"
+    },
+    {
+      "id": "726b71d7c5cb",
+      "category": "Weather & Disasters",
+      "tag": "KNOWN ISSUE",
+      "line": "Travel advisory: Superstorm Sandy | Year, Path, Deaths, Category, & Damage",
+      "digest": "Travel advisory: Superstorm Sandy | Year, Path, Deaths, Category, & Damage",
+      "title": "Superstorm Sandy | Year, Path, Deaths, Category, & Damage",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VTFZ3b2dDREU1bTJfeGoySFA3aHlMSlpqLWJoMWdUVkRzLXdVQ1d6RE9BeU16MXl1czlQSTYtVGx6a3ZwYS1yRXQwMHpkaXFTdDRDU2tqc181RGduUnc?oc=5",
+      "source": "Britannica",
+      "kind": "headline",
+      "weird": false,
+      "filter": "Life",
+      "section": "Happening Now",
+      "text": "Travel advisory: Superstorm Sandy | Year, Path, Deaths, Category, & Damage"
     },
     {
       "id": "a82b3f3c7355",
@@ -2173,6 +2188,21 @@
       "text": "Mild U.S. Gas Population Weight HDD to Continue"
     },
     {
+      "id": "13257d7ce376",
+      "category": "Weather & Disasters",
+      "tag": "EVENT",
+      "line": "Split Flow Storm Track for the West",
+      "digest": "Split Flow Storm Track for the West",
+      "title": "Split Flow Storm Track for the West",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMkRPQi1NUGMyV1hwR1o0V1UzYVdZcFY5elVhWkxSRDY0YjNaSXVaSmlJQ2g1MHJmYkZ0d1o4SThhUkVWam1ZS19pU3FpdE84VHBUS3lwME43R3REa2ZqYmFKYw?oc=5",
+      "source": "OpenSnow",
+      "kind": "headline",
+      "weird": false,
+      "filter": "Life",
+      "section": "Happening Now",
+      "text": "Split Flow Storm Track for the West"
+    },
+    {
       "id": "134f594a6d0d",
       "category": "Weather & Disasters",
       "tag": "EVENT",
@@ -2188,21 +2218,6 @@
       "text": "How El Ni\u00f1o split the 2026 Atlantic and Pacific hurricane seasons"
     },
     {
-      "id": "b72a602b03bd",
-      "category": "Weather & Disasters",
-      "tag": "EVENT",
-      "line": "A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees!",
-      "digest": "A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees!",
-      "title": "A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees!",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdkxuRWM1RGtMamZzQXJ6UTNFQlhNNmFkbkhyMmMzaDMwd3pQcTVxV05lRDEyVlhoZ1hFd1R3ZllITWJQNU4zNFptclVORG56c3BWWDFyaER1dUtmMDV3SmFmem1pNmlDMzRlOTQyZ0hsUHc1RnVxY2R2d1hfWGRRbHlKdFdpME5VdWVoQmllVHQ5UmRuVFJGZHdBd0ZqZHotYWdOMnpWbGdaVUxLZzBkZ1NmRzU4SXVFNkYxLTVRMUdPTVcxRnMzNk1sNUtPMlFiamRHUXcwbDNMRWc?oc=5",
-      "source": "Facebook",
-      "kind": "headline",
-      "weird": false,
-      "filter": "Life",
-      "section": "Happening Now",
-      "text": "A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees!"
-    },
-    {
       "id": "35ca7186777f",
       "category": "Weather & Disasters",
       "tag": "EVENT",
@@ -2216,21 +2231,6 @@
       "filter": "Life",
       "section": "Happening Now",
       "text": "Trump\u2019s indecision on Iran: A gathering storm for American national security"
-    },
-    {
-      "id": "c1e57b39e39d",
-      "category": "Weather & Disasters",
-      "tag": "EVENT",
-      "line": "What's the weather this week in the US? Southern California flood threat tops Monday to Wednesday",
-      "digest": "What's the weather this week in the US? Southern California flood threat tops Monday to Wednesday",
-      "title": "What's the weather this week in the US? Southern California flood threat tops Monday to Wednesday",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNG1vWHd2UTFIZXBkOHRfdEM2bjRER01KVmVYYW8xV1pXMWFzVWd0TDB0QzZ1S1NnVFdnSm4wWG0wOC1CMjlTWXkzcm0zeEJyRFJ4VTFZamZqNXlYM0JnQlNiNG5aQkpZd21hdUNDRG5ObWhOYmlIQzVRelhzVld2UHNXeFl2RE9tVVZ2bW9XN3djQ2RBRjhuMjg2dGVZNVpGOVB2MUhCVWJaUWs?oc=5",
-      "source": "Nacionale",
-      "kind": "headline",
-      "weird": false,
-      "filter": "Life",
-      "section": "Happening Now",
-      "text": "What's the weather this week in the US? Southern California flood threat tops Monday to Wednesday"
     },
     {
       "id": "5f07c53bde1a",
@@ -2473,19 +2473,19 @@
       "text": "Gas Prices Plunge Ahead of Thanksgiving \u2014 Just as President Trump Predicted"
     },
     {
-      "id": "48c7183a8ca8",
+      "id": "f44a3d1062d8",
       "category": "Gas & Grocery",
       "tag": "UPDATED",
-      "line": "US consumer confidence soars with elections in the rearview mirror and gas prices declining",
-      "digest": "US consumer confidence soars with elections in the rearview mirror and gas prices declining",
-      "title": "US consumer confidence soars with elections in the rearview mirror and gas prices declining",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOV9ZM3B5QmJ0RENNb0gzb2VfZ3FHTDNPT09vLU9QNDA0ZjI2Zlp6Ym1wM1pYckx5ME9NcDdVTktxOHVFY05FLXBLYzd2UjkzUjlQZ2xqd2ZHaWNfUGFZTzR6dGQwa3Nodkc3bDZHc090UHp6RWhZZ01LWWVqV250dzBEbm96bWNJM1pCX3dQSFNFS1Nza0Jn?oc=5",
-      "source": "Boston Herald",
+      "line": "Higher gas prices could return to North Carolina as 41-cent gas tax ends, Relief at Pump Act expires",
+      "digest": "Higher gas prices could return to North Carolina as 41-cent gas tax ends, Relief at Pump Act expires",
+      "title": "Higher gas prices could return to North Carolina as 41-cent gas tax ends, Relief at Pump Act expires",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEFZa2E4SE1YWjVDYm4xLTZJdEMza2NrTzgyX1g0ZWMybmpfZkVZVm9YbU1kbjFsYk84MmF1TDhQUGtHRWdsRkQ0cVZObXJlNHVjNDR1STBOMGFEeDhIdlRVWnB2S1FPMFZPcHIwbzdXaFJnOFgzVGdOZThHSjJvQVNOTXhMTGdjcnBwc1NYUVNaZ0tlQ3E3UHl0aE1ueVJMZURGeGxGYTBPN1ZQdWpEQk1qNnd5QklRS2400gHAAUFVX3lxTE92bGRQZDBxNlpWLUdma2dqbHBleThWSDRualZHZ2xLdHpHQU1HaEFuVmZjVnlUNjNGUDRLYldlWFRjTEIxOS1IOFMyN0cwYm43Tk5iLXR4dWJoQndGRF95R1Y0d2otOVcyLXB4OTc0MmFXNHBkaWhGM1hnM25oV3FQRGVUYUp3OU9CRWNFQk9sb2JKQmNGVnBvOXdnODhwOFlvZUcwZEdhQ1M2X0I5SDdZTXlhellRd2p6bEY5VHFQQQ?oc=5",
+      "source": "ABC11 News",
       "kind": "headline",
       "weird": false,
       "filter": "Life",
       "section": "Fixed",
-      "text": "US consumer confidence soars with elections in the rearview mirror and gas prices declining"
+      "text": "Higher gas prices could return to North Carolina as 41-cent gas tax ends, Relief at Pump Act expires"
     },
     {
       "id": "7fe7e1eea10c",
@@ -3106,7 +3106,158 @@
       "text": "Cyber Monday is today"
     }
   ],
-  "written": [],
+  "written": [
+    {
+      "id": "108f091cac39",
+      "category": "Markets",
+      "tag": "ADDED",
+      "line": "Markets: Wall Street is coming off the S&P 500's best week since April 2025 and wants a sequel. Futures had the Dow up 0.2%, the S&P 0.3%, and the Nasdaq 100 0.5% before the bell as AI worries cool off. The kicker? Jensen Huang is headed to Congress this week to answer questions about a suspected Chinese agent.",
+      "digest": "Markets: Wall Street is coming off the S&P 500's best week since April 2025 and wants a sequel. Futures had the Dow up 0.2%, the S&P 0.3%, and the Nasdaq 100 0.5% before the bell as AI worries cool off. The kicker? Jensen Huang is headed to Congress this week to answer questions about a suspected Chinese agent.",
+      "text": "Markets: Wall Street is coming off the S&P 500's best week since April 2025 and wants a sequel. Futures had the Dow up 0.2%, the S&P 0.3%, and the Nasdaq 100 0.5% before the bell as AI worries cool off. The kicker? Jensen Huang is headed to Congress this week to answer questions about a suspected Chinese agent.",
+      "title": "Markets: Wall Street is coming off the S&P 500's best week since April 2025 and wants a sequel. Futures had the Dow up 0.2%, the S&P 0.3%, and the Nasdaq 100 0.5% before the bell as AI worries cool off. The kicker? Jensen Huang is headed to Congress this week to answer questions about a suspected Chinese agent.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "source": "Yahoo Finance",
+      "kind": "written",
+      "section": "Markets",
+      "filter": "Markets",
+      "featured": true
+    },
+    {
+      "id": "79e53191aa42",
+      "category": "Markets",
+      "tag": "ADDED",
+      "line": "Markets: Bitcoin is sitting around $59,000 and on pace for its worst month since 2022, down about 23% in November. Stocks got a comeback week. Bitcoin got a character arc.",
+      "digest": "Markets: Bitcoin is sitting around $59,000 and on pace for its worst month since 2022, down about 23% in November. Stocks got a comeback week. Bitcoin got a character arc.",
+      "text": "Markets: Bitcoin is sitting around $59,000 and on pace for its worst month since 2022, down about 23% in November. Stocks got a comeback week. Bitcoin got a character arc.",
+      "title": "Markets: Bitcoin is sitting around $59,000 and on pace for its worst month since 2022, down about 23% in November. Stocks got a comeback week. Bitcoin got a character arc.",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "source": "CoinDesk",
+      "kind": "written",
+      "section": "Markets",
+      "filter": "Markets",
+      "featured": true
+    },
+    {
+      "id": "f7e93355cfc4",
+      "category": "Life",
+      "tag": "ADDED",
+      "line": "Leveling Up: The couch. Black Friday online spending hit a record $13.1 billion, up 11% and above forecast, while store foot traffic fell 2.2%. Cyber Monday is projected at $15 billion+ today. Your living room is the mall now.",
+      "digest": "Leveling Up: The couch. Black Friday online spending hit a record $13.1 billion, up 11% and above forecast, while store foot traffic fell 2.2%. Cyber Monday is projected at $15 billion+ today. Your living room is the mall now.",
+      "text": "Leveling Up: The couch. Black Friday online spending hit a record $13.1 billion, up 11% and above forecast, while store foot traffic fell 2.2%. Cyber Monday is projected at $15 billion+ today. Your living room is the mall now.",
+      "title": "Leveling Up: The couch. Black Friday online spending hit a record $13.1 billion, up 11% and above forecast, while store foot traffic fell 2.2%. Cyber Monday is projected at $15 billion+ today. Your living room is the mall now.",
+      "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+      "source": "Reuters via Investing.com",
+      "kind": "written",
+      "section": "Leveling Up",
+      "filter": "Life",
+      "featured": true
+    },
+    {
+      "id": "de24c208a255",
+      "category": "Sports",
+      "tag": "ADDED",
+      "line": "Leveling Up: Underdogs on Rivalry Weekend. Auburn went into Tuscaloosa and beat No. 6 Alabama 30-23, maybe knocking the Tide out of the playoff, and Washington took down No. 12 Oregon in double overtime. Favorites got cooked like leftover turkey.",
+      "digest": "Leveling Up: Underdogs on Rivalry Weekend. Auburn went into Tuscaloosa and beat No. 6 Alabama 30-23, maybe knocking the Tide out of the playoff, and Washington took down No. 12 Oregon in double overtime. Favorites got cooked like leftover turkey.",
+      "text": "Leveling Up: Underdogs on Rivalry Weekend. Auburn went into Tuscaloosa and beat No. 6 Alabama 30-23, maybe knocking the Tide out of the playoff, and Washington took down No. 12 Oregon in double overtime. Favorites got cooked like leftover turkey.",
+      "title": "Leveling Up: Underdogs on Rivalry Weekend. Auburn went into Tuscaloosa and beat No. 6 Alabama 30-23, maybe knocking the Tide out of the playoff, and Washington took down No. 12 Oregon in double overtime. Favorites got cooked like leftover turkey.",
+      "url": "https://apnews.com/article/college-football-today-82b6c889477a3cd57705dfdc45334a85",
+      "source": "AP",
+      "kind": "written",
+      "section": "Leveling Up",
+      "filter": "Sports",
+      "featured": true
+    },
+    {
+      "id": "e4c0e1e16a57",
+      "category": "Sports",
+      "tag": "ADDED",
+      "line": "Took a Hit: The Ravens. Their go-ahead field goal got blocked with 16 seconds left, Houston hit a 57-yarder in overtime, and Baltimore lost 26-23. That's seven straight losses, the second-longest skid in team history. 4-8 heading into the bye..",
+      "digest": "Took a Hit: The Ravens. Their go-ahead field goal got blocked with 16 seconds left, Houston hit a 57-yarder in overtime, and Baltimore lost 26-23. That's seven straight losses, the second-longest skid in team history. 4-8 heading into the bye..",
+      "text": "Took a Hit: The Ravens. Their go-ahead field goal got blocked with 16 seconds left, Houston hit a 57-yarder in overtime, and Baltimore lost 26-23. That's seven straight losses, the second-longest skid in team history. 4-8 heading into the bye..",
+      "title": "Took a Hit: The Ravens. Their go-ahead field goal got blocked with 16 seconds left, Houston hit a 57-yarder in overtime, and Baltimore lost 26-23. That's seven straight losses, the second-longest skid in team history. 4-8 heading into the bye..",
+      "url": "https://www.baltimoreravens.com/news/ravens-fall-texans-week-12-nfl-overtime-playoff-hopes-afc-wild-card-race",
+      "source": "BaltimoreRavens.com",
+      "kind": "written",
+      "section": "Took a Hit",
+      "filter": "Sports",
+      "featured": true
+    },
+    {
+      "id": "d639a717277c",
+      "category": "Entertainment",
+      "tag": "ADDED",
+      "line": "Took a Hit: Disney's Hexed. Deadline's actual words: \"cursed with $32M\" over five days of Thanksgiving. Meanwhile Hunger Games: Sunrise on the Reaping pulled $83.5M. The whole holiday box office was down 48% from 2024's record. Thank God for Katniss's family tree.",
+      "digest": "Took a Hit: Disney's Hexed. Deadline's actual words: \"cursed with $32M\" over five days of Thanksgiving. Meanwhile Hunger Games: Sunrise on the Reaping pulled $83.5M. The whole holiday box office was down 48% from 2024's record. Thank God for Katniss's family tree.",
+      "text": "Took a Hit: Disney's Hexed. Deadline's actual words: \"cursed with $32M\" over five days of Thanksgiving. Meanwhile Hunger Games: Sunrise on the Reaping pulled $83.5M. The whole holiday box office was down 48% from 2024's record. Thank God for Katniss's family tree.",
+      "title": "Took a Hit: Disney's Hexed. Deadline's actual words: \"cursed with $32M\" over five days of Thanksgiving. Meanwhile Hunger Games: Sunrise on the Reaping pulled $83.5M. The whole holiday box office was down 48% from 2024's record. Thank God for Katniss's family tree.",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+      "source": "Deadline",
+      "kind": "written",
+      "section": "Took a Hit",
+      "filter": "Entertainment",
+      "featured": true
+    },
+    {
+      "id": "d69d63ec79bd",
+      "category": "Life",
+      "tag": "ADDED",
+      "line": "Happening Now: Southern California's aftershock season. A magnitude 5.0 quake hit just off Manhattan Beach Saturday morning, knocking bottles off store shelves, and authorities say to expect more aftershocks. No serious injuries reported. Stay prayed up, LA.",
+      "digest": "Happening Now: Southern California's aftershock season. A magnitude 5.0 quake hit just off Manhattan Beach Saturday morning, knocking bottles off store shelves, and authorities say to expect more aftershocks. No serious injuries reported. Stay prayed up, LA.",
+      "text": "Happening Now: Southern California's aftershock season. A magnitude 5.0 quake hit just off Manhattan Beach Saturday morning, knocking bottles off store shelves, and authorities say to expect more aftershocks. No serious injuries reported. Stay prayed up, LA.",
+      "title": "Happening Now: Southern California's aftershock season. A magnitude 5.0 quake hit just off Manhattan Beach Saturday morning, knocking bottles off store shelves, and authorities say to expect more aftershocks. No serious injuries reported. Stay prayed up, LA.",
+      "url": "https://apnews.com/article/earthquake-california-manhattan-beach-75fff8c44da8aa851c23e531baecce80",
+      "source": "AP",
+      "kind": "written",
+      "section": "Happening Now",
+      "filter": "Life",
+      "featured": true
+    },
+    {
+      "id": "8afc88412927",
+      "category": "News & Politics",
+      "tag": "ADDED",
+      "line": "Still Broken: The Starlink story. The Washington Post reported Iran used Starlink in attacks on U.S. forces. SpaceX says \"it never happened\" and wants a retraction. The Pentagon disputed part of the report but didn't deny the main claim, and Trump said \"it's possible.\" Clear as mud.",
+      "digest": "Still Broken: The Starlink story. The Washington Post reported Iran used Starlink in attacks on U.S. forces. SpaceX says \"it never happened\" and wants a retraction. The Pentagon disputed part of the report but didn't deny the main claim, and Trump said \"it's possible.\" Clear as mud.",
+      "text": "Still Broken: The Starlink story. The Washington Post reported Iran used Starlink in attacks on U.S. forces. SpaceX says \"it never happened\" and wants a retraction. The Pentagon disputed part of the report but didn't deny the main claim, and Trump said \"it's possible.\" Clear as mud.",
+      "title": "Still Broken: The Starlink story. The Washington Post reported Iran used Starlink in attacks on U.S. forces. SpaceX says \"it never happened\" and wants a retraction. The Pentagon disputed part of the report but didn't deny the main claim, and Trump said \"it's possible.\" Clear as mud.",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "source": "CNBC",
+      "kind": "written",
+      "section": "Still Broken",
+      "filter": "News & Politics",
+      "featured": true
+    },
+    {
+      "id": "77f068eb5107",
+      "category": "Tech & Science",
+      "tag": "ADDED",
+      "line": "Took a Hit: Robot taxis in Massachusetts. Gov. Healey's economic development chief pitched letting companies like Waymo run driverless cars. Labor leaders shot it down, and the idea never made it into the bill. Boston drivers stay undefeated.",
+      "digest": "Took a Hit: Robot taxis in Massachusetts. Gov. Healey's economic development chief pitched letting companies like Waymo run driverless cars. Labor leaders shot it down, and the idea never made it into the bill. Boston drivers stay undefeated.",
+      "text": "Took a Hit: Robot taxis in Massachusetts. Gov. Healey's economic development chief pitched letting companies like Waymo run driverless cars. Labor leaders shot it down, and the idea never made it into the bill. Boston drivers stay undefeated.",
+      "title": "Took a Hit: Robot taxis in Massachusetts. Gov. Healey's economic development chief pitched letting companies like Waymo run driverless cars. Labor leaders shot it down, and the idea never made it into the bill. Boston drivers stay undefeated.",
+      "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-waymo-labor-autonomous-vehicles-tech/",
+      "source": "Boston Globe",
+      "kind": "written",
+      "section": "Took a Hit",
+      "filter": "Tech & Science",
+      "featured": true
+    },
+    {
+      "id": "0d28d72ab47d",
+      "category": "News & Politics",
+      "tag": "ADDED",
+      "line": "What's New: Trump told Axios that Israel shouldn't launch new strikes on Iran until Israel forms a new government. Meanwhile Iran's currency fell past 3 million rials to the dollar, a record low.",
+      "digest": "What's New: Trump told Axios that Israel shouldn't launch new strikes on Iran until Israel forms a new government. Meanwhile Iran's currency fell past 3 million rials to the dollar, a record low.",
+      "text": "What's New: Trump told Axios that Israel shouldn't launch new strikes on Iran until Israel forms a new government. Meanwhile Iran's currency fell past 3 million rials to the dollar, a record low.",
+      "title": "What's New: Trump told Axios that Israel shouldn't launch new strikes on Iran until Israel forms a new government. Meanwhile Iran's currency fell past 3 million rials to the dollar, a record low.",
+      "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+      "source": "Axios",
+      "kind": "written",
+      "section": "What's New",
+      "filter": "News & Politics",
+      "featured": true
+    }
+  ],
   "highlights": [
     {
       "id": "dbe93eaec3e7",
@@ -3163,10 +3314,10 @@
       "text": "Scientists Discover a Surprising Way Exercise May Help Build Stronger Bones"
     },
     {
-      "id": "34af8ffc6ca7",
-      "digest": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral",
-      "title": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral",
-      "text": "WWE Star Michin Slams 'Manipulative Editing\u2019 After Controversial Clip Goes Viral"
+      "id": "75449f3b99b7",
+      "digest": "New music: Why Viral Music Metrics Miss Quiet US Fans",
+      "title": "Why Viral Music Metrics Miss Quiet US Fans",
+      "text": "New music: Why Viral Music Metrics Miss Quiet US Fans"
     }
   ],
   "anilist": {
