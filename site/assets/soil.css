@@ -1,0 +1,91 @@
+.soil{--accent:#2f6b4f}
+.soil-top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.search{position:relative}
+#q{width:100%;font-size:17px;min-height:48px;border-radius:999px;padding:10px 18px}
+.results{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto;z-index:30}
+.results li{padding:10px 12px;border-radius:10px;cursor:pointer;min-height:44px}
+.results li span{color:var(--muted);font-style:italic;font-size:14px}
+.results li[aria-selected="true"],.results li:hover{background:var(--surface-2)}
+.results li.none{cursor:default;color:var(--muted)}
+.fams{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+.fams .chip{flex:0 0 auto}
+.soil-head{padding:20px 0 8px}
+.soil-head h1{margin:6px 0 0;font-size:clamp(28px,6vw,40px)}
+.latin{display:block;font-size:16px;font-weight:500;color:var(--muted);font-style:italic;margin-top:4px}
+.config{display:flex;flex-direction:column;gap:10px;margin:8px 0 18px}
+.cfg-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cfg-label{font:700 12px var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);width:64px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pills button{min-width:56px;min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--surface);font:700 17px var(--font);color:var(--ink);cursor:pointer;padding:0 14px}
+.pills button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.seg button{min-height:40px}
+.seg[hidden]{display:none}
+.seg.dim{opacity:.45}
+.custom-d{display:inline-flex;gap:8px;align-items:center;font-size:14px}.custom-d input{width:90px}
+.recipe{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:22px;padding:20px;scroll-margin-top:140px}
+.jar svg{width:100%;height:auto;display:block}
+.recipe-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.recipe-head h2{margin:0;font-size:22px}.recipe-head p{margin:4px 0 0;font-size:14px}
+.total{font-weight:600;margin:14px 0 6px;font-size:15px}
+.lines{list-style:none;margin:0;padding:0}
+.lines li{display:grid;grid-template-columns:18px minmax(110px,auto) 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.lines .sw{width:18px;height:18px;border-radius:5px;border:1px solid rgba(0,0,0,.25)}
+.lines .amt{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.lines .ing{font-size:16px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.lines .ing small{color:var(--muted);font-weight:600}
+.have-box{margin-top:14px;background:var(--surface-2);border-radius:12px;padding:10px 12px}
+.have-box summary{font-weight:700;cursor:pointer;min-height:32px}
+.have{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.have-item{display:inline-flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);padding:8px 12px;border-radius:999px;font-weight:600;font-size:14px;min-height:40px;cursor:pointer}
+.have-item input{width:18px;height:18px;accent-color:var(--accent)}
+.sub{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 6px}
+.adjust{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.care{padding:18px 20px;margin-top:18px}
+.care h2{margin:0 0 10px;font-size:20px}
+.care dl{display:grid;gap:10px;margin:0}
+.care dl div{display:grid;grid-template-columns:120px 1fr;gap:10px}
+.care dt{font-weight:700}.care dd{margin:0}
+.tip{background:#eef6ef;border-radius:10px;padding:10px 12px;margin:12px 0 0;font-size:15px}
+.label-sec{margin-top:26px}
+.label{background:#fffdf8;border:3px solid var(--accent);border-radius:12px;padding:16px 18px;max-width:460px;color:#1f1d1a}
+.lbl-top{display:flex;justify-content:space-between;gap:10px;font-size:20px}.lbl-top span{font-size:13px;color:#5d5850}
+.lbl-mix{color:#5d5850;font-size:14px;margin:2px 0 10px}
+.lbl-bar{display:flex;height:18px;border:1.5px solid #1f1d1a;border-radius:4px;overflow:hidden}
+.label ul{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;font-size:14px}
+.lbl-foot{font-size:12px;color:#5d5850;border-top:1px dashed #cfc7b8;padding-top:8px}
+.label-btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.label-btns .btn{min-height:46px;padding:0 18px}
+#disclaimer{margin-top:24px}
+.guide{margin-top:34px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.tiles figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tiles svg{display:block;width:100%;height:auto}
+.tiles figcaption{padding:10px 12px;font-size:14px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.checks .card{padding:12px 14px}.checks h3{margin:0 0 4px;font-size:16px}.checks p{margin:0;font-size:14px}
+.browse{margin-top:34px}
+.browse-list{columns:3 200px;font-size:15px}
+.browse-list a{display:block;padding:4px 0;color:var(--ink)}
+@media (max-width:640px){
+  .recipe{grid-template-columns:84px 1fr;gap:12px;padding:12px}
+  .jar-col{position:sticky;top:150px;align-self:start}.jar{width:84px}
+  .recipe-head h2{font-size:18px}
+  .lines .amt{font-size:19px}
+  .lines li{gap:2px 10px}
+  .cfg-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px}
+  .cfg-label{width:auto;flex:0 0 auto;font-size:11px}
+  .pills{flex-wrap:nowrap}
+  .pills button{min-width:46px;min-height:44px;font-size:16px;padding:0 10px;flex:0 0 auto}
+  .seg{flex-wrap:nowrap;flex:0 0 auto}
+  .config{gap:8px}
+  .soil-head{padding:12px 0 4px}
+  .care dl div{grid-template-columns:1fr;gap:0}
+  .checks{grid-template-columns:1fr}
+  .lines li{grid-template-columns:14px 1fr}.lines .ing{grid-column:2;font-size:14px}
+  .have-box,.sub,.adjust{grid-column:1/-1}
+}
+@media print{
+  body *{visibility:hidden}
+  .label,.label *{visibility:visible}
+  .label{position:absolute;left:0;top:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

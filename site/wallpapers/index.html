@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks</title>
+<meta name="description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<link rel="canonical" href="https://theroundtable-byte.github.io/real-life-v2026/wallpapers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nookworks">
+<meta property="og:title" content="Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks">
+<meta property="og:description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<meta property="og:url" content="https://theroundtable-byte.github.io/real-life-v2026/wallpapers/">
+<meta property="og:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-wallpapers.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks">
+<meta name="twitter:description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<meta name="twitter:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-wallpapers.png">
+<meta name="theme-color" content="#0e0f13">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/wallpapers.css"><link rel="alternate" type="application/rss+xml" title="Nookworks wallpaper drops" href="feed.xml">
+</head>
+<body class="theme-dark">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap"><a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 16 4l12 10v14H4z" fill="#2f6b4f"/><rect x="9" y="15" width="6" height="6" fill="#ffd166"/><rect x="9" y="15" width="3" height="3" fill="#f4a261"/><rect x="18" y="17" width="6" height="11" fill="#c96f4a"/><path d="M21 9c3 0 4 2 4 4-3 0-4-2-4-4z" fill="#8fd19e"/></svg><span>Nookworks</span></a><nav class="nav" aria-label="Main"><a href="../">Home</a><a href="../wallpapers/" aria-current="page">Wallpapers</a><a href="../soil/">Soil Mix</a><a href="../paint/">Paint &amp; Light</a></nav></div></header>
+<div class="drop-banner" role="note">
+  <div class="wrap">
+    <span class="drop-pill">Drop 001</span>
+    <span><strong id="drop-count">15</strong> new wallpapers · Nov 30, 2026</span>
+    <a href="#changelog">Changelog</a>
+    <a href="feed.xml" class="rss"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M2 2a12 12 0 0 1 12 12h-2.5A9.5 9.5 0 0 0 2 4.5zm0 5a7 7 0 0 1 7 7H6.5A4.5 4.5 0 0 0 2 9.5zM3.5 11a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3" fill="currentColor"/></svg>RSS feed</a>
+  </div>
+</div>
+<main id="main">
+  <section class="wrap wp-hero">
+    <h1>Pixel wallpapers that stay sharp</h1>
+    <p class="muted">Each wallpaper is drawn on a small canvas and scaled up in whole steps, so every pixel stays a crisp square. Preview it under your dock, taskbar or lock-screen clock before you download. No ads, no sign-up, no waiting.</p>
+  </section>
+  <section class="wrap" aria-labelledby="col-h">
+    <h2 id="col-h" class="kicker">Collections</h2>
+    <div id="collections" class="collections"></div>
+  </section>
+
+  <div class="filterbar" role="search" aria-label="Filter wallpapers">
+    <div class="wrap fb-row">
+      <label class="sr-only" for="q">Search wallpapers</label>
+      <input id="q" type="search" placeholder="Search: rain, cat, #000000, neon…" autocomplete="off">
+      <div id="device" class="seg" role="group" aria-label="Device">
+        <button data-v="all" aria-pressed="true">All</button>
+        <button data-v="desktop" aria-pressed="false">Desktop</button>
+        <button data-v="ultrawide" aria-pressed="false">Ultrawide</button>
+        <button data-v="mobile" aria-pressed="false">Mobile</button>
+        <button data-v="pack" aria-pressed="false">Setup Packs</button>
+      </div>
+      <button id="oled" class="chip oled-chip" aria-pressed="false" title="Only wallpapers built on pure #000000 black"><span class="dot" aria-hidden="true"></span>OLED true black</button>
+      <div id="swatches" class="swatches" role="group" aria-label="Main color"></div>
+    </div>
+    <div class="wrap fb-row fb-row2">
+      <div id="moods" class="moods" role="group" aria-label="Mood"></div>
+      <span id="count" class="muted count" aria-live="polite"></span>
+      <button id="clear" class="btn small" hidden>Clear filters</button>
+    </div>
+  </div>
+
+  <section id="gallery" class="wrap" aria-label="Wallpapers">
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden><p>No wallpapers match those filters.</p><button id="empty-clear" class="btn">Clear filters</button></div>
+  </section>
+
+  <section id="changelog" class="wrap changelog" aria-labelledby="cl-h">
+    <h2 id="cl-h">Changelog</h2>
+    <ol>
+      <li><strong>Drop 001 · Nov 30, 2026</strong>: The first 15 wallpapers. There are 4 Setup Packs (desktop + phone), 4 true-black OLED pieces and 3 ultrawide scenes, grouped into Late Night Rain Vol. 1, Warm Lamps &amp; Wood, True Black, Far Out and Open Air.</li>
+    </ol>
+    <p class="muted">New drops show up here and in the <a href="feed.xml">RSS feed</a>.</p>
+    <h3>How the sizes work</h3>
+    <p class="muted">Every wallpaper is a small master canvas: 320×180 for desktop, 430×180 for ultrawide and 180×390 for phones. Downloads are made in your browser by scaling that canvas by a whole number, with smoothing off. When your screen is an exact multiple (320×180 to 1080p, 1440p and 4K, or 430×180 to 3440×1440), you get the full image with nothing cut off. Otherwise you choose between <strong>Fill</strong>, which uses the smallest whole-number scale that covers the screen and trims the edges (drag the crop box to pick what stays), and <strong>Fit</strong>, which uses the largest whole-number scale that fits and adds bars in the art's own edge color. Pixels are never stretched by a fraction, so they never blur.</p>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" hidden>
+  <div id="d-scrim" class="scrim"></div>
+  <div id="d-panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="panel-head">
+      <div><h2 id="d-title">Wallpaper</h2><p id="d-sub" class="muted"></p></div>
+      <button id="d-close" class="btn small" aria-label="Close">✕ Close</button>
+    </div>
+    <div class="panel-body">
+      <div class="panel-left">
+        <div class="stage-tools">
+          <div id="d-overlay" class="seg" role="group" aria-label="Preview overlay">
+            <button data-v="none">Plain</button><button data-v="macos">macOS</button><button data-v="windows">Windows</button><button data-v="ios">iPhone</button><button data-v="android">Android</button>
+          </div>
+          <div id="d-mode" class="seg" role="group" aria-label="Scaling mode">
+            <button data-v="fill" title="Smallest whole-number scale that covers the screen, edges trimmed">Fill</button><button data-v="fit" title="Largest whole-number scale that fits, with bars">Fit</button>
+          </div>
+        </div>
+        <div class="stage-wrap">
+          <div id="d-stage" class="stage" data-overlay="none">
+            <canvas id="d-canvas" role="img" aria-label="Wallpaper preview at the selected size"></canvas>
+            <div class="ov ov-macos" aria-hidden="true">
+              <div class="mac-bar"><span class="mac-logo"></span><b>Finder</b><span>File</span><span>Edit</span><span>View</span><span>Go</span><span class="mac-right ov-time-ampm"></span></div>
+              <div class="mac-dock"><i style="--c:#4aa3ff"></i><i style="--c:#ff6b6b"></i><i style="--c:#ffd166"></i><i style="--c:#06d6a0"></i><i style="--c:#c77dff"></i><i style="--c:#f1f1f1"></i><i style="--c:#ff9f1c"></i></div>
+            </div>
+            <div class="ov ov-windows" aria-hidden="true">
+              <div class="win-bar"><span class="win-icons"><i class="win-start"></i><i style="--c:#ffd166"></i><i style="--c:#4aa3ff"></i><i style="--c:#06d6a0"></i><i style="--c:#ff6b6b"></i></span><span class="win-clock"><span class="ov-time-ampm"></span></span></div>
+            </div>
+            <div class="ov ov-ios" aria-hidden="true">
+              <div class="ios-date ov-date"></div><div class="ios-time ov-time"></div>
+              <div class="ios-btns"><i></i><i></i></div><div class="ios-home"></div>
+            </div>
+            <div class="ov ov-android" aria-hidden="true">
+              <div class="and-status"><span class="ov-time"></span><span>▾ ▮</span></div>
+              <div class="and-time ov-time"></div><div class="and-date ov-date"></div>
+              <div class="and-btns"><i></i><i class="fp"></i><i></i></div>
+            </div>
+          </div>
+        </div>
+        <p class="muted small">Showing <strong id="d-target"></strong>. <span id="d-explain"></span></p>
+        <div id="d-cropper" class="cropper">
+          <div class="crop-head"><h3>Crop &amp; focal point</h3>
+            <div class="zoom"><button id="d-zoom-out" class="btn small" aria-label="Zoom out">−</button><span id="d-zoom" aria-live="polite">8×</span><button id="d-zoom-in" class="btn small" aria-label="Zoom in">+</button></div>
+          </div>
+          <div id="d-map" class="map"><img id="d-map-img" alt="Full master canvas"><div id="d-box" class="box" tabindex="0" role="slider" aria-label="Crop area. Use arrow keys to move." aria-valuetext="crop area"></div></div>
+          <p id="d-crop-hint" class="muted small"></p>
+        </div>
+      </div>
+      <div class="panel-right">
+        <h3>Download</h3>
+        <div id="d-sizes" class="sizes"></div>
+        <form id="d-custom" class="custom">
+          <label for="d-preset" class="small muted">Other screen</label>
+          <select id="d-preset"><option value="">Pick a device…</option></select>
+          <div class="custom-row"><label class="sr-only" for="d-cw">Width</label><input id="d-cw" type="number" inputmode="numeric" min="64" max="8192" placeholder="Width"><span>×</span><label class="sr-only" for="d-ch">Height</label><input id="d-ch" type="number" inputmode="numeric" min="64" max="8192" placeholder="Height"><button class="btn small" type="submit">Preview</button></div>
+        </form>
+        <button id="d-dl" class="btn primary wide">Download PNG</button>
+        <div id="d-pack" class="pack" hidden></div>
+        <h3>Palette <span class="muted small">(click to copy)</span></h3>
+        <div id="d-palette" class="palette"></div>
+        <h3>Behind the pixels</h3>
+        <dl id="d-btp" class="btp"></dl>
+        <p id="d-note"></p>
+        <p id="d-process" class="muted small"></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-foot"><div class="wrap"><span>Nookworks: little tools for the spaces you live in. No ads, no accounts, no tracking.</span><span><a href="../wallpapers/feed.xml">Wallpaper RSS</a> · <a href="../soil-mix/">Soil mix by plant</a> · <a href="../sitemap.xml">Sitemap</a></span></div></footer>
+<script src="../assets/wallpapers.js" defer></script>
+</body>
+</html>

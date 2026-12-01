@@ -1,0 +1,19 @@
+.plant-page{padding-top:18px}
+.crumbs{font-size:14px;color:var(--muted)}.crumbs a{color:var(--muted)}
+.pp-grid{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px}
+.plant-page h1{font-size:clamp(28px,5vw,42px);margin:6px 0 2px}
+.plant-page .latin{font-style:italic;color:var(--muted);margin:0 0 10px}
+.plant-page .lead{font-size:18px}
+.plant-page h2{margin-top:28px;font-size:20px}
+.tbl{border-collapse:collapse;width:100%;font-size:15px;background:var(--surface);border-radius:12px;overflow:hidden}
+.tbl th,.tbl td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl thead th{background:var(--surface-2);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.tbl .sw{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px;border:1px solid rgba(0,0,0,.2)}
+.scroll{overflow-x:auto}
+.pp-jar{position:sticky;top:20px;align-self:start}.pp-jar svg{width:100%;height:auto}
+.care-list{padding-left:18px}
+.plant-index{columns:2 320px;column-gap:28px}
+.plant-index section{break-inside:avoid}
+.plant-index h2{font-size:18px;margin:18px 0 6px}
+.plant-index ul{margin:0;padding-left:18px}
+@media (max-width:700px){.pp-grid{grid-template-columns:1fr}.pp-jar{order:-1;width:140px;position:static}}

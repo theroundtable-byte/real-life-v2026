@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Houseplant Soil Mix Calculator: exact cups for your pot · Nookworks</title>
+<meta name="description" content="Turn vague advice like &quot;chunky aroid mix&quot; into exact cups and quarts for your pot size, pot material and home humidity. 47 houseplants, ingredient swaps, a visual mix jar, care tips and a printable recipe label.">
+<link rel="canonical" href="https://theroundtable-byte.github.io/real-life-v2026/soil/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nookworks">
+<meta property="og:title" content="Houseplant Soil Mix Calculator: exact cups for your pot · Nookworks">
+<meta property="og:description" content="Turn vague advice like &quot;chunky aroid mix&quot; into exact cups and quarts for your pot size, pot material and home humidity. 47 houseplants, ingredient swaps, a visual mix jar, care tips and a printable recipe label.">
+<meta property="og:url" content="https://theroundtable-byte.github.io/real-life-v2026/soil/">
+<meta property="og:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-soil.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Houseplant Soil Mix Calculator: exact cups for your pot · Nookworks">
+<meta name="twitter:description" content="Turn vague advice like &quot;chunky aroid mix&quot; into exact cups and quarts for your pot size, pot material and home humidity. 47 houseplants, ingredient swaps, a visual mix jar, care tips and a printable recipe label.">
+<meta name="twitter:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-soil.png">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/soil.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap"><a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 16 4l12 10v14H4z" fill="#2f6b4f"/><rect x="9" y="15" width="6" height="6" fill="#ffd166"/><rect x="9" y="15" width="3" height="3" fill="#f4a261"/><rect x="18" y="17" width="6" height="11" fill="#c96f4a"/><path d="M21 9c3 0 4 2 4 4-3 0-4-2-4-4z" fill="#8fd19e"/></svg><span>Nookworks</span></a><nav class="nav" aria-label="Main"><a href="../">Home</a><a href="../wallpapers/">Wallpapers</a><a href="../soil/" aria-current="page">Soil Mix</a><a href="../paint/">Paint &amp; Light</a></nav></div></header>
+<main id="main" class="soil">
+  <div class="soil-top">
+    <div class="wrap">
+      <div class="search">
+        <label for="q" class="sr-only">Find a plant</label>
+        <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" placeholder="Type a plant: Monstera, Alocasia, Ficus, Cactus…" autocomplete="off">
+        <ul id="results" class="results" role="listbox" hidden></ul>
+      </div>
+      <div id="fams" class="fams" role="group" aria-label="Plant families"></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header class="soil-head">
+      <p class="kicker">Soil mix calculator · <span id="plant-count">47</span> plants</p>
+      <h1><span id="plant-name">Monstera</span> <small id="plant-latin" class="latin"></small></h1>
+    </header>
+
+    <section class="config" aria-label="Pot setup">
+      <div class="cfg-row">
+        <span class="cfg-label" id="pot-l">Pot</span>
+        <div id="pots" class="pills" role="group" aria-labelledby="pot-l">
+          <button data-v="4">4"</button><button data-v="6">6"</button><button data-v="8">8"</button><button data-v="10">10"</button><button data-v="12">12"</button><button data-v="bulk">Bulk bin</button><button data-v="custom">Other</button>
+        </div>
+      </div>
+      <div class="cfg-row">
+        <span class="cfg-label">Shape</span>
+        <div id="shape" class="seg" role="group" aria-label="Pot shape"><button data-v="standard">Standard</button><button data-v="deep">Deep</button><button data-v="shallow">Shallow bowl</button></div>
+        <div id="gal" class="seg" role="group" aria-label="Bin size" hidden><button data-v="1">1 gal</button><button data-v="2">2 gal</button><button data-v="3">3 gal</button><button data-v="5">5 gal</button></div>
+        <span id="custom-wrap" class="custom-d" hidden><label for="custom-d">Top diameter (in)</label><input id="custom-d" type="number" inputmode="decimal" min="2" max="36" step="0.5" value="7"></span>
+      </div>
+      <div class="cfg-row">
+        <span class="cfg-label">Pot type</span>
+        <div id="mat" class="seg" role="group" aria-label="Pot material"><button data-v="plastic">Nursery plastic</button><button data-v="terracotta">Terracotta</button><button data-v="glazed">Glazed ceramic</button></div>
+      </div>
+      <div class="cfg-row">
+        <span class="cfg-label">Air</span>
+        <div id="hum" class="seg" role="group" aria-label="Home humidity"><button data-v="dry">Dry &lt;40%</button><button data-v="avg">Average</button><button data-v="humid">Humid &gt;60%</button></div>
+      </div>
+    </section>
+
+    <section id="recipe" class="recipe card" aria-labelledby="mix-name">
+      <div class="jar-col"><div id="jar" class="jar"></div></div>
+      <div class="lines-col">
+        <div class="recipe-head">
+          <div><h2 id="mix-name">Mix</h2><p id="mix-blurb" class="muted"></p></div>
+          <div id="units" class="seg" role="group" aria-label="Units"><button data-v="cups">Cups</button><button data-v="quarts">Quarts</button><button data-v="liters">Liters</button><button data-v="pct">%</button></div>
+        </div>
+        <p id="total" class="total"></p>
+        <ul id="lines" class="lines" aria-live="polite"></ul>
+        <details class="have-box" open>
+          <summary>Use what you have <span class="muted">(uncheck what you're missing)</span></summary>
+          <div id="have" class="have"></div>
+          <button id="reset-have" class="btn small">I have everything</button>
+        </details>
+        <h3 class="sub">Why this mix changed</h3>
+        <ul id="adjust" class="adjust"></ul>
+      </div>
+    </section>
+
+    <section class="care card" aria-labelledby="care-h">
+      <h2 id="care-h">Quick care</h2>
+      <dl>
+        <div><dt>💧 Water</dt><dd id="care-water"></dd></div>
+        <div><dt>⚗️ pH</dt><dd id="care-ph"></dd></div>
+        <div><dt>🐛 Watch for</dt><dd id="care-pests"></dd></div>
+      </dl>
+      <p id="care-tip" class="tip"></p>
+      <p class="small"><a id="seo-link" href="../soil-mix/">Permanent page</a></p>
+    </section>
+
+    <section class="label-sec" aria-labelledby="label-h">
+      <h2 id="label-h">Recipe label</h2>
+      <p class="muted">Print it, save it as an image, or share a link so you remember what's in the pot.</p>
+      <div id="label" class="label"></div>
+      <div class="label-btns"><button id="print" class="btn">Print</button><button id="save" class="btn">Save image</button><button id="share" class="btn primary">Share link</button></div>
+    </section>
+
+    <p id="disclaimer" class="note"></p>
+
+    <section class="guide" aria-labelledby="guide-h">
+      <h2 id="guide-h">What good drainage looks like</h2>
+      <p class="muted">At the garden center, grade matters as much as the ingredient. Here's what to look for:</p>
+      <div class="tiles">
+        <figure><div data-tile="fine"></div><figcaption><strong>Fine bark</strong> (under ¼"). Breaks down fast and holds water. Fine for ferns. In an aroid mix it turns into mush.</figcaption></figure>
+        <figure><div data-tile="coarse"></div><figcaption><strong>Medium/coarse bark</strong> (¼–½"). Leaves big air pockets. This is the "chunky" in a chunky mix.</figcaption></figure>
+        <figure><div data-tile="perlite"></div><figcaption><strong>Coarse perlite</strong>. Light, white and popcorn-like. Pick "coarse" or "chunky" over fine, dusty bags.</figcaption></figure>
+        <figure><div data-tile="pumice"></div><figcaption><strong>Pumice</strong> (⅛–⅜"). Heavier, gray-tan stone. It doesn't float or break down, which makes it great for succulents.</figcaption></figure>
+      </div>
+      <div class="checks">
+        <div class="card"><h3>✓ Good sign</h3><p>Water poured on top starts draining from the bottom within seconds, and the mix still feels springy when you squeeze it.</p></div>
+        <div class="card"><h3>✗ Too dense</h3><p>Water pools on top, or the mix packs into a muddy ball. Add bark or perlite next time.</p></div>
+      </div>
+    </section>
+
+    <section class="browse" aria-labelledby="browse-h">
+      <h2 id="browse-h">Soil mix by plant</h2>
+      <div class="browse-list"><a href="../soil-mix/alocasia-black-velvet/">Alocasia Black Velvet</a><a href="../soil-mix/alocasia-polly/">Alocasia Polly</a><a href="../soil-mix/aloe-vera/">Aloe Vera</a><a href="../soil-mix/syngonium/">Arrowhead Plant</a><a href="../soil-mix/asparagus-fern/">Asparagus Fern</a><a href="../soil-mix/peperomia-obtusifolia/">Baby Rubber Plant</a><a href="../soil-mix/bird-of-paradise/">Bird of Paradise</a><a href="../soil-mix/birds-nest-fern/">Bird&#x27;s Nest Fern</a><a href="../soil-mix/boston-fern/">Boston Fern</a><a href="../soil-mix/bunny-ear-cactus/">Bunny Ear Cactus</a><a href="../soil-mix/calathea-medallion/">Calathea Medallion</a><a href="../soil-mix/calathea-orbifolia/">Calathea Orbifolia</a><a href="../soil-mix/chinese-evergreen/">Chinese Evergreen</a><a href="../soil-mix/pilea-peperomioides/">Chinese Money Plant</a><a href="../soil-mix/christmas-cactus/">Christmas Cactus</a><a href="../soil-mix/dendrobium/">Dendrobium Orchid</a><a href="../soil-mix/dracaena-marginata/">Dragon Tree</a><a href="../soil-mix/dieffenbachia/">Dumb Cane</a><a href="../soil-mix/echeveria/">Echeveria</a><a href="../soil-mix/fiddle-leaf-fig/">Fiddle Leaf Fig</a><a href="../soil-mix/golden-barrel-cactus/">Golden Barrel Cactus</a><a href="../soil-mix/golden-pothos/">Golden Pothos</a><a href="../soil-mix/haworthia/">Haworthia (Zebra Plant)</a><a href="../soil-mix/heartleaf-philodendron/">Heartleaf Philodendron</a><a href="../soil-mix/hoya-carnosa/">Hoya (Wax Plant)</a><a href="../soil-mix/jade-plant/">Jade Plant</a><a href="../soil-mix/maidenhair-fern/">Maidenhair Fern</a><a href="../soil-mix/rhaphidophora-tetrasperma/">Mini Monstera</a><a href="../soil-mix/money-tree/">Money Tree</a><a href="../soil-mix/monstera-deliciosa/">Monstera</a><a href="../soil-mix/phalaenopsis/">Moth Orchid</a><a href="../soil-mix/fittonia/">Nerve Plant</a><a href="../soil-mix/peace-lily/">Peace Lily</a><a href="../soil-mix/philodendron-pink-princess/">Pink Princess Philodendron</a><a href="../soil-mix/ponytail-palm/">Ponytail Palm</a><a href="../soil-mix/maranta-prayer-plant/">Prayer Plant</a><a href="../soil-mix/rubber-plant/">Rubber Plant</a><a href="../soil-mix/scindapsus-pictus/">Satin Pothos</a><a href="../soil-mix/snake-plant/">Snake Plant</a><a href="../soil-mix/spider-plant/">Spider Plant</a><a href="../soil-mix/string-of-pearls/">String of Pearls</a><a href="../soil-mix/stromanthe-triostar/">Stromanthe Triostar</a><a href="../soil-mix/umbrella-plant/">Umbrella Plant</a><a href="../soil-mix/monstera-albo/">Variegated Monstera (Albo)</a><a href="../soil-mix/anthurium-clarinervium/">Velvet Cardboard Anthurium</a><a href="../soil-mix/weeping-fig/">Weeping Fig</a><a href="../soil-mix/zz-plant/">ZZ Plant</a></div>
+    </section>
+  </div>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-foot"><div class="wrap"><span>Nookworks: little tools for the spaces you live in. No ads, no accounts, no tracking.</span><span><a href="../wallpapers/feed.xml">Wallpaper RSS</a> · <a href="../soil-mix/">Soil mix by plant</a> · <a href="../sitemap.xml">Sitemap</a></span></div></footer>
+<script src="../assets/soil.js" defer></script>
+</body>
+</html>

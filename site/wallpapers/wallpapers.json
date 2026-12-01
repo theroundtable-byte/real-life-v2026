@@ -1,0 +1,1566 @@
+{
+ "drop": {
+  "id": "drop-001",
+  "title": "Drop 001",
+  "date": "2026-11-30",
+  "summary": "The launch set: 15 wallpapers across rain, cozy rooms, true black, retro sci-fi and the outdoors."
+ },
+ "collections": [
+  {
+   "id": "late-night-rain",
+   "title": "Late Night Rain Vol. 1",
+   "blurb": "Neon puddles, rooftops and a storm you watch from inside.",
+   "ids": [
+    "neon-rain-alley",
+    "neon-rain-alley-mobile",
+    "rooftop-rain-dusk",
+    "window-seat-storm",
+    "window-seat-storm-mobile"
+   ]
+  },
+  {
+   "id": "warm-lamps",
+   "title": "Warm Lamps & Wood",
+   "blurb": "Amber light, wooden desks and a sleeping cat.",
+   "ids": [
+    "window-seat-storm",
+    "window-seat-storm-mobile",
+    "lamplit-desk"
+   ]
+  },
+  {
+   "id": "true-black",
+   "title": "True Black",
+   "blurb": "Pure #000000 backgrounds for OLED screens.",
+   "ids": [
+    "lone-moon",
+    "lone-moon-mobile",
+    "aurora-ridge",
+    "constellation"
+   ]
+  },
+  {
+   "id": "far-out",
+   "title": "Far Out",
+   "blurb": "Ringed planets and a synth sunset.",
+   "ids": [
+    "ringed-outpost",
+    "synth-sunset"
+   ]
+  },
+  {
+   "id": "open-air",
+   "title": "Open Air",
+   "blurb": "Still water, pines and desert dusk.",
+   "ids": [
+    "pine-lake-morning",
+    "pine-lake-morning-mobile",
+    "desert-mesa"
+   ]
+  }
+ ],
+ "wallpapers": [
+  {
+   "id": "neon-rain-alley",
+   "title": "Neon Rain Alley",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#090823",
+     "share": 0.1591
+    },
+    {
+     "hex": "#04051a",
+     "share": 0.1447
+    },
+    {
+     "hex": "#020312",
+     "share": 0.1063
+    },
+    {
+     "hex": "#070f2f",
+     "share": 0.0858
+    },
+    {
+     "hex": "#170a32",
+     "share": 0.0845
+    },
+    {
+     "hex": "#010109",
+     "share": 0.0816
+    },
+    {
+     "hex": "#0c1741",
+     "share": 0.0797
+    },
+    {
+     "hex": "#1a1950",
+     "share": 0.0545
+    },
+    {
+     "hex": "#272365",
+     "share": 0.038
+    },
+    {
+     "hex": "#2f0d45",
+     "share": 0.0361
+    },
+    {
+     "hex": "#073a67",
+     "share": 0.0279
+    },
+    {
+     "hex": "#393585",
+     "share": 0.0209
+    },
+    {
+     "hex": "#500f65",
+     "share": 0.0205
+    },
+    {
+     "hex": "#574da6",
+     "share": 0.0126
+    },
+    {
+     "hex": "#0b6c9c",
+     "share": 0.0124
+    },
+    {
+     "hex": "#7e1387",
+     "share": 0.0108
+    },
+    {
+     "hex": "#aa2bbd",
+     "share": 0.0076
+    },
+    {
+     "hex": "#31c2df",
+     "share": 0.0074
+    },
+    {
+     "hex": "#9f711f",
+     "share": 0.0052
+    },
+    {
+     "hex": "#ea6ae4",
+     "share": 0.0043
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "black",
+    "purple"
+   ],
+   "tags": [
+    "rainy night",
+    "cyberpunk",
+    "city",
+    "neon"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 20,
+   "pairId": "neon-rain",
+   "note": "A yellow umbrella is the only warm color in the alley, so your eye lands on it even with icons all over the desktop.",
+   "src": "masters/neon-rain-alley.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "neon-rain-alley-mobile",
+   "title": "Neon Rain Alley (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#020216",
+     "share": 0.139
+    },
+    {
+     "hex": "#050629",
+     "share": 0.1339
+    },
+    {
+     "hex": "#06041f",
+     "share": 0.1294
+    },
+    {
+     "hex": "#01010e",
+     "share": 0.1074
+    },
+    {
+     "hex": "#010007",
+     "share": 0.0813
+    },
+    {
+     "hex": "#070d38",
+     "share": 0.0797
+    },
+    {
+     "hex": "#170334",
+     "share": 0.0696
+    },
+    {
+     "hex": "#0b154a",
+     "share": 0.0651
+    },
+    {
+     "hex": "#2d044b",
+     "share": 0.0334
+    },
+    {
+     "hex": "#1f1666",
+     "share": 0.0331
+    },
+    {
+     "hex": "#043361",
+     "share": 0.0224
+    },
+    {
+     "hex": "#570567",
+     "share": 0.0175
+    },
+    {
+     "hex": "#3e2989",
+     "share": 0.0168
+    },
+    {
+     "hex": "#391d10",
+     "share": 0.0154
+    },
+    {
+     "hex": "#824d08",
+     "share": 0.013
+    },
+    {
+     "hex": "#096296",
+     "share": 0.0127
+    },
+    {
+     "hex": "#8f1097",
+     "share": 0.0113
+    },
+    {
+     "hex": "#1db7dc",
+     "share": 0.0081
+    },
+    {
+     "hex": "#d339cc",
+     "share": 0.0058
+    },
+    {
+     "hex": "#d09326",
+     "share": 0.0051
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "black",
+    "purple"
+   ],
+   "tags": [
+    "rainy night",
+    "cyberpunk",
+    "city",
+    "neon"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 20,
+   "pairId": "neon-rain",
+   "note": "Zoomed in on the walker. The upper part is dark rain and rooftops, so the lock-screen clock stays easy to read.",
+   "src": "masters/neon-rain-alley-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "rooftop-rain-dusk",
+   "title": "Rooftop Rain at Dusk",
+   "aspect": "ultrawide",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#0f1528",
+     "share": 0.07
+    },
+    {
+     "hex": "#6c4d7c",
+     "share": 0.0687
+    },
+    {
+     "hex": "#4b4173",
+     "share": 0.0683
+    },
+    {
+     "hex": "#986079",
+     "share": 0.0643
+    },
+    {
+     "hex": "#151a31",
+     "share": 0.0637
+    },
+    {
+     "hex": "#7b5880",
+     "share": 0.0626
+    },
+    {
+     "hex": "#09101f",
+     "share": 0.0618
+    },
+    {
+     "hex": "#594677",
+     "share": 0.0571
+    },
+    {
+     "hex": "#1c1f38",
+     "share": 0.0555
+    },
+    {
+     "hex": "#b56a74",
+     "share": 0.0554
+    },
+    {
+     "hex": "#433968",
+     "share": 0.0551
+    },
+    {
+     "hex": "#24243f",
+     "share": 0.0504
+    },
+    {
+     "hex": "#f69166",
+     "share": 0.0491
+    },
+    {
+     "hex": "#c9726e",
+     "share": 0.0434
+    },
+    {
+     "hex": "#2b2a4b",
+     "share": 0.0433
+    },
+    {
+     "hex": "#030813",
+     "share": 0.0399
+    },
+    {
+     "hex": "#353259",
+     "share": 0.0357
+    },
+    {
+     "hex": "#e37d65",
+     "share": 0.0352
+    },
+    {
+     "hex": "#533948",
+     "share": 0.0109
+    },
+    {
+     "hex": "#7c515a",
+     "share": 0.0094
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "purple",
+    "red",
+    "pink"
+   ],
+   "tags": [
+    "rainy night",
+    "city",
+    "dusk",
+    "skyline"
+   ],
+   "canvasSize": [
+    430,
+    180
+   ],
+   "paletteCount": 20,
+   "pairId": null,
+   "note": "Built for 21:9. The skyline sits in a band through the middle, so a taskbar or dock doesn't cover it.",
+   "src": "masters/rooftop-rain-dusk.png",
+   "exports": [
+    "3440x1440",
+    "2560x1080",
+    "5120x2160"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 430x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "window-seat-storm",
+   "title": "Window Seat Storm",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#091833",
+     "share": 0.1401
+    },
+    {
+     "hex": "#1b0f08",
+     "share": 0.0973
+    },
+    {
+     "hex": "#26150c",
+     "share": 0.0909
+    },
+    {
+     "hex": "#0c0807",
+     "share": 0.0817
+    },
+    {
+     "hex": "#2a1c24",
+     "share": 0.0767
+    },
+    {
+     "hex": "#12264b",
+     "share": 0.0757
+    },
+    {
+     "hex": "#040f1e",
+     "share": 0.069
+    },
+    {
+     "hex": "#583f2c",
+     "share": 0.0578
+    },
+    {
+     "hex": "#362010",
+     "share": 0.0509
+    },
+    {
+     "hex": "#442d1f",
+     "share": 0.0473
+    },
+    {
+     "hex": "#171216",
+     "share": 0.0449
+    },
+    {
+     "hex": "#243e6e",
+     "share": 0.042
+    },
+    {
+     "hex": "#3b3340",
+     "share": 0.0265
+    },
+    {
+     "hex": "#7b5231",
+     "share": 0.0231
+    },
+    {
+     "hex": "#68310a",
+     "share": 0.0197
+    },
+    {
+     "hex": "#96480e",
+     "share": 0.0168
+    },
+    {
+     "hex": "#be6d26",
+     "share": 0.015
+    },
+    {
+     "hex": "#506a98",
+     "share": 0.0138
+    },
+    {
+     "hex": "#f19f3c",
+     "share": 0.0077
+    },
+    {
+     "hex": "#b4c2da",
+     "share": 0.003
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "blue",
+    "black",
+    "pink"
+   ],
+   "tags": [
+    "cozy room",
+    "rainy night",
+    "cat",
+    "storm"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 20,
+   "pairId": "window-seat",
+   "note": "Warm lamp inside, cold storm outside. The cat is right in the middle, clear of a Windows taskbar or macOS dock.",
+   "src": "masters/window-seat-storm.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "window-seat-storm-mobile",
+   "title": "Window Seat Storm (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#07152e",
+     "share": 0.1257
+    },
+    {
+     "hex": "#190d07",
+     "share": 0.1065
+    },
+    {
+     "hex": "#091c3e",
+     "share": 0.0855
+    },
+    {
+     "hex": "#071022",
+     "share": 0.0711
+    },
+    {
+     "hex": "#231209",
+     "share": 0.0702
+    },
+    {
+     "hex": "#110a06",
+     "share": 0.0687
+    },
+    {
+     "hex": "#030a17",
+     "share": 0.0687
+    },
+    {
+     "hex": "#281816",
+     "share": 0.0575
+    },
+    {
+     "hex": "#142953",
+     "share": 0.0524
+    },
+    {
+     "hex": "#3d2517",
+     "share": 0.0489
+    },
+    {
+     "hex": "#20396b",
+     "share": 0.0425
+    },
+    {
+     "hex": "#4f3624",
+     "share": 0.0385
+    },
+    {
+     "hex": "#080504",
+     "share": 0.0374
+    },
+    {
+     "hex": "#1b243a",
+     "share": 0.0348
+    },
+    {
+     "hex": "#37538a",
+     "share": 0.0235
+    },
+    {
+     "hex": "#73350c",
+     "share": 0.0226
+    },
+    {
+     "hex": "#3b323d",
+     "share": 0.019
+    },
+    {
+     "hex": "#a25316",
+     "share": 0.0138
+    },
+    {
+     "hex": "#637daf",
+     "share": 0.0088
+    },
+    {
+     "hex": "#b5c5de",
+     "share": 0.0037
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "orange",
+    "black"
+   ],
+   "tags": [
+    "cozy room",
+    "rainy night",
+    "cat",
+    "storm"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 20,
+   "pairId": "window-seat",
+   "note": "A tall window gives the clock lots of dark sky. The cat sits above the flashlight and camera buttons.",
+   "src": "masters/window-seat-storm-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "lamplit-desk",
+   "title": "Lamplit Desk",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#0f1c25",
+     "share": 0.1373
+    },
+    {
+     "hex": "#0b151f",
+     "share": 0.1127
+    },
+    {
+     "hex": "#1f120a",
+     "share": 0.0884
+    },
+    {
+     "hex": "#02101e",
+     "share": 0.0868
+    },
+    {
+     "hex": "#43230e",
+     "share": 0.084
+    },
+    {
+     "hex": "#1a2328",
+     "share": 0.0811
+    },
+    {
+     "hex": "#130d09",
+     "share": 0.0773
+    },
+    {
+     "hex": "#2f180a",
+     "share": 0.055
+    },
+    {
+     "hex": "#06080a",
+     "share": 0.047
+    },
+    {
+     "hex": "#2f2c26",
+     "share": 0.0428
+    },
+    {
+     "hex": "#5d2e0f",
+     "share": 0.0411
+    },
+    {
+     "hex": "#814a1b",
+     "share": 0.0325
+    },
+    {
+     "hex": "#031a35",
+     "share": 0.0277
+    },
+    {
+     "hex": "#564024",
+     "share": 0.0228
+    },
+    {
+     "hex": "#a5692c",
+     "share": 0.0211
+    },
+    {
+     "hex": "#e4b261",
+     "share": 0.0171
+    },
+    {
+     "hex": "#262114",
+     "share": 0.0134
+    },
+    {
+     "hex": "#183343",
+     "share": 0.012
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "orange",
+    "black"
+   ],
+   "tags": [
+    "cozy room",
+    "desk",
+    "night",
+    "warm"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "The left side is a quiet dark wall, so there's room for desktop icons.",
+   "src": "masters/lamplit-desk.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "lone-moon",
+   "title": "Lone Moon",
+   "aspect": "desktop",
+   "isOled": true,
+   "trueBlackShare": 0.94,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.9399
+    },
+    {
+     "hex": "#ccc9c3",
+     "share": 0.0234
+    },
+    {
+     "hex": "#eeeadd",
+     "share": 0.0221
+    },
+    {
+     "hex": "#9d9c9c",
+     "share": 0.0113
+    },
+    {
+     "hex": "#5c5b58",
+     "share": 0.0018
+    },
+    {
+     "hex": "#2a2a28",
+     "share": 0.0016
+    }
+   ],
+   "colorFamilies": [
+    "black"
+   ],
+   "tags": [
+    "minimal",
+    "oled",
+    "moon",
+    "night"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 6,
+   "pairId": "lone-moon",
+   "note": "Six colors on pure black, so almost every pixel is switched off on an OLED screen. The moon sits in the middle, away from icons and the dock.",
+   "src": "masters/lone-moon.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 6 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "lone-moon-mobile",
+   "title": "Lone Moon (Phone)",
+   "aspect": "mobile",
+   "isOled": true,
+   "trueBlackShare": 0.955,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.9554
+    },
+    {
+     "hex": "#cbc8c0",
+     "share": 0.0186
+    },
+    {
+     "hex": "#efe9dc",
+     "share": 0.0151
+    },
+    {
+     "hex": "#9a9997",
+     "share": 0.0083
+    },
+    {
+     "hex": "#51504d",
+     "share": 0.0016
+    },
+    {
+     "hex": "#252523",
+     "share": 0.0009
+    }
+   ],
+   "colorFamilies": [
+    "black"
+   ],
+   "tags": [
+    "minimal",
+    "oled",
+    "moon",
+    "night"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 6,
+   "pairId": "lone-moon",
+   "note": "The moon sits low so the clock and widgets float over empty black.",
+   "src": "masters/lone-moon-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 6 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "aurora-ridge",
+   "title": "Aurora Ridge",
+   "aspect": "ultrawide",
+   "isOled": true,
+   "trueBlackShare": 0.819,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.819
+    },
+    {
+     "hex": "#24c631",
+     "share": 0.0337
+    },
+    {
+     "hex": "#049985",
+     "share": 0.0314
+    },
+    {
+     "hex": "#50238f",
+     "share": 0.0311
+    },
+    {
+     "hex": "#0b9833",
+     "share": 0.0286
+    },
+    {
+     "hex": "#087873",
+     "share": 0.0271
+    },
+    {
+     "hex": "#027742",
+     "share": 0.0224
+    },
+    {
+     "hex": "#0d4124",
+     "share": 0.0067
+    }
+   ],
+   "colorFamilies": [
+    "black",
+    "green"
+   ],
+   "tags": [
+    "minimal",
+    "oled",
+    "aurora",
+    "nature",
+    "mountains"
+   ],
+   "canvasSize": [
+    430,
+    180
+   ],
+   "paletteCount": 8,
+   "pairId": null,
+   "note": "The aurora bands run through the middle and the ridge is pure black, so the top and bottom stay switched off.",
+   "src": "masters/aurora-ridge.png",
+   "exports": [
+    "3440x1440",
+    "2560x1080",
+    "5120x2160"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 430x180, reduced to 8 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "constellation",
+   "title": "Little Constellation",
+   "aspect": "mobile",
+   "isOled": true,
+   "trueBlackShare": 0.988,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.988
+    },
+    {
+     "hex": "#66758a",
+     "share": 0.0064
+    },
+    {
+     "hex": "#e7eff8",
+     "share": 0.0056
+    }
+   ],
+   "colorFamilies": [
+    "black"
+   ],
+   "tags": [
+    "minimal",
+    "oled",
+    "stars",
+    "night"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 3,
+   "pairId": null,
+   "note": "Seven stars and dotted lines. The top third is empty so the clock and notifications have room.",
+   "src": "masters/constellation.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 3 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "ringed-outpost",
+   "title": "Ringed Outpost",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#0c112f",
+     "share": 0.1111
+    },
+    {
+     "hex": "#0e1334",
+     "share": 0.0843
+    },
+    {
+     "hex": "#ba4419",
+     "share": 0.0741
+    },
+    {
+     "hex": "#0b1435",
+     "share": 0.0729
+    },
+    {
+     "hex": "#0e1330",
+     "share": 0.072
+    },
+    {
+     "hex": "#412b42",
+     "share": 0.0702
+    },
+    {
+     "hex": "#0c1232",
+     "share": 0.0588
+    },
+    {
+     "hex": "#993618",
+     "share": 0.0579
+    },
+    {
+     "hex": "#d3571e",
+     "share": 0.056
+    },
+    {
+     "hex": "#684046",
+     "share": 0.0501
+    },
+    {
+     "hex": "#762a18",
+     "share": 0.0486
+    },
+    {
+     "hex": "#53211c",
+     "share": 0.0472
+    },
+    {
+     "hex": "#965e43",
+     "share": 0.0427
+    },
+    {
+     "hex": "#341717",
+     "share": 0.0333
+    },
+    {
+     "hex": "#c18b58",
+     "share": 0.0306
+    },
+    {
+     "hex": "#29283c",
+     "share": 0.0295
+    },
+    {
+     "hex": "#4e5468",
+     "share": 0.0176
+    },
+    {
+     "hex": "#d6b78c",
+     "share": 0.0151
+    },
+    {
+     "hex": "#7f8492",
+     "share": 0.013
+    },
+    {
+     "hex": "#121016",
+     "share": 0.0089
+    },
+    {
+     "hex": "#0c1130",
+     "share": 0.0056
+    },
+    {
+     "hex": "#0b1131",
+     "share": 0.0006
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "red",
+    "orange",
+    "pink"
+   ],
+   "tags": [
+    "retro sci-fi",
+    "space",
+    "planet",
+    "desert"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 22,
+   "pairId": null,
+   "note": "Feels like an 80s paperback cover. The giant ringed planet fills the upper left and the base sits lower right.",
+   "src": "masters/ringed-outpost.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 22 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "synth-sunset",
+   "title": "Synth Sunset",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#270753",
+     "share": 0.1393
+    },
+    {
+     "hex": "#310961",
+     "share": 0.1323
+    },
+    {
+     "hex": "#410c7a",
+     "share": 0.1114
+    },
+    {
+     "hex": "#1e0752",
+     "share": 0.1052
+    },
+    {
+     "hex": "#17043c",
+     "share": 0.0979
+    },
+    {
+     "hex": "#601192",
+     "share": 0.0782
+    },
+    {
+     "hex": "#9d1797",
+     "share": 0.067
+    },
+    {
+     "hex": "#4d0961",
+     "share": 0.0532
+    },
+    {
+     "hex": "#d624a0",
+     "share": 0.0529
+    },
+    {
+     "hex": "#7d1077",
+     "share": 0.0455
+    },
+    {
+     "hex": "#fb9733",
+     "share": 0.0403
+    },
+    {
+     "hex": "#19043d",
+     "share": 0.0372
+    },
+    {
+     "hex": "#f5415c",
+     "share": 0.0335
+    },
+    {
+     "hex": "#1d0545",
+     "share": 0.0062
+    }
+   ],
+   "colorFamilies": [
+    "purple",
+    "pink"
+   ],
+   "tags": [
+    "retro sci-fi",
+    "synthwave",
+    "sunset",
+    "neon"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 14,
+   "pairId": null,
+   "note": "Classic striped sun over a neon grid floor. The perfectly centered layout looks good on a centered taskbar or dock.",
+   "src": "masters/synth-sunset.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 14 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "pine-lake-morning",
+   "title": "Pine Lake Morning",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#5d7da7",
+     "share": 0.1146
+    },
+    {
+     "hex": "#071616",
+     "share": 0.0799
+    },
+    {
+     "hex": "#7e9abd",
+     "share": 0.0732
+    },
+    {
+     "hex": "#a0b4cc",
+     "share": 0.0681
+    },
+    {
+     "hex": "#1f271f",
+     "share": 0.0678
+    },
+    {
+     "hex": "#f4bb9f",
+     "share": 0.0637
+    },
+    {
+     "hex": "#486c96",
+     "share": 0.0556
+    },
+    {
+     "hex": "#122b36",
+     "share": 0.0534
+    },
+    {
+     "hex": "#cab8bb",
+     "share": 0.0516
+    },
+    {
+     "hex": "#708aaf",
+     "share": 0.0514
+    },
+    {
+     "hex": "#253e4b",
+     "share": 0.0495
+    },
+    {
+     "hex": "#38422c",
+     "share": 0.049
+    },
+    {
+     "hex": "#335d87",
+     "share": 0.0325
+    },
+    {
+     "hex": "#fad4af",
+     "share": 0.0306
+    },
+    {
+     "hex": "#374f62",
+     "share": 0.0291
+    },
+    {
+     "hex": "#9197ae",
+     "share": 0.0256
+    },
+    {
+     "hex": "#d4a99e",
+     "share": 0.0249
+    },
+    {
+     "hex": "#ada4b2",
+     "share": 0.0243
+    },
+    {
+     "hex": "#685344",
+     "share": 0.0217
+    },
+    {
+     "hex": "#5a6a7f",
+     "share": 0.0168
+    },
+    {
+     "hex": "#6c1e1b",
+     "share": 0.0111
+    },
+    {
+     "hex": "#a08369",
+     "share": 0.0057
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "neutral",
+    "orange",
+    "black"
+   ],
+   "tags": [
+    "nature",
+    "lake",
+    "morning",
+    "calm"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 22,
+   "pairId": "pine-lake",
+   "note": "Soft peach sky and still water. The red canoe is the one pop of color.",
+   "src": "masters/pine-lake-morning.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 22 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "pine-lake-morning-mobile",
+   "title": "Pine Lake Morning (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#6181ac",
+     "share": 0.1071
+    },
+    {
+     "hex": "#0b191c",
+     "share": 0.0728
+    },
+    {
+     "hex": "#252523",
+     "share": 0.0717
+    },
+    {
+     "hex": "#54749f",
+     "share": 0.0679
+    },
+    {
+     "hex": "#f3b799",
+     "share": 0.065
+    },
+    {
+     "hex": "#7f99bc",
+     "share": 0.0572
+    },
+    {
+     "hex": "#416996",
+     "share": 0.0569
+    },
+    {
+     "hex": "#b7b1bc",
+     "share": 0.0533
+    },
+    {
+     "hex": "#738aaf",
+     "share": 0.053
+    },
+    {
+     "hex": "#98aec9",
+     "share": 0.0527
+    },
+    {
+     "hex": "#d4b1a9",
+     "share": 0.0454
+    },
+    {
+     "hex": "#3c3d2d",
+     "share": 0.0382
+    },
+    {
+     "hex": "#2a5b8a",
+     "share": 0.0346
+    },
+    {
+     "hex": "#203a48",
+     "share": 0.0341
+    },
+    {
+     "hex": "#f9cca5",
+     "share": 0.031
+    },
+    {
+     "hex": "#9c9aaf",
+     "share": 0.03
+    },
+    {
+     "hex": "#374b5b",
+     "share": 0.0296
+    },
+    {
+     "hex": "#174b7a",
+     "share": 0.0257
+    },
+    {
+     "hex": "#701f1b",
+     "share": 0.0241
+    },
+    {
+     "hex": "#6c5140",
+     "share": 0.0236
+    },
+    {
+     "hex": "#55667b",
+     "share": 0.018
+    },
+    {
+     "hex": "#b7906e",
+     "share": 0.0081
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "neutral",
+    "orange",
+    "teal"
+   ],
+   "tags": [
+    "nature",
+    "lake",
+    "morning",
+    "calm"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 22,
+   "pairId": "pine-lake",
+   "note": "Closer in on the dock and canoe. The sky up top stays light and simple for a dark clock.",
+   "src": "masters/pine-lake-morning-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 22 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "desert-mesa",
+   "title": "Desert Mesa Dusk",
+   "aspect": "ultrawide",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#973465",
+     "share": 0.0903
+    },
+    {
+     "hex": "#bc3d62",
+     "share": 0.08
+    },
+    {
+     "hex": "#f35739",
+     "share": 0.0782
+    },
+    {
+     "hex": "#471b31",
+     "share": 0.0778
+    },
+    {
+     "hex": "#7e3066",
+     "share": 0.0756
+    },
+    {
+     "hex": "#35172f",
+     "share": 0.0755
+    },
+    {
+     "hex": "#581f30",
+     "share": 0.0611
+    },
+    {
+     "hex": "#6a2431",
+     "share": 0.0589
+    },
+    {
+     "hex": "#7d2a30",
+     "share": 0.0557
+    },
+    {
+     "hex": "#f97c31",
+     "share": 0.0532
+    },
+    {
+     "hex": "#cc4257",
+     "share": 0.051
+    },
+    {
+     "hex": "#e04a48",
+     "share": 0.0468
+    },
+    {
+     "hex": "#932f30",
+     "share": 0.0441
+    },
+    {
+     "hex": "#532762",
+     "share": 0.0403
+    },
+    {
+     "hex": "#1d0f29",
+     "share": 0.0373
+    },
+    {
+     "hex": "#fb9c36",
+     "share": 0.0309
+    },
+    {
+     "hex": "#56213d",
+     "share": 0.0246
+    },
+    {
+     "hex": "#ad3830",
+     "share": 0.0187
+    }
+   ],
+   "colorFamilies": [
+    "red",
+    "pink",
+    "orange",
+    "purple"
+   ],
+   "tags": [
+    "nature",
+    "desert",
+    "dusk",
+    "warm"
+   ],
+   "canvasSize": [
+    430,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Sandstone buttes across a 21:9 band. Warm on top, dark scrub below.",
+   "src": "masters/desert-mesa.png",
+   "exports": [
+    "3440x1440",
+    "2560x1080",
+    "5120x2160"
+   ],
+   "drop": "drop-001",
+   "added": "2026-11-30",
+   "process": "AI-generated base image, area-averaged down to 430x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  }
+ ]
+}

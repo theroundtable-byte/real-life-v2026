@@ -1,0 +1,275 @@
+{
+  "drop": {
+    "id": "drop-001",
+    "title": "Drop 001",
+    "date": "2026-11-30",
+    "summary": "The launch set: 15 wallpapers across rain, cozy rooms, true black, retro sci-fi and the outdoors."
+  },
+  "collections": [
+    {
+      "id": "late-night-rain",
+      "title": "Late Night Rain Vol. 1",
+      "blurb": "Neon puddles, rooftops and a storm you watch from inside.",
+      "ids": [
+        "neon-rain-alley",
+        "neon-rain-alley-mobile",
+        "rooftop-rain-dusk",
+        "window-seat-storm",
+        "window-seat-storm-mobile"
+      ]
+    },
+    {
+      "id": "warm-lamps",
+      "title": "Warm Lamps & Wood",
+      "blurb": "Amber light, wooden desks and a sleeping cat.",
+      "ids": [
+        "window-seat-storm",
+        "window-seat-storm-mobile",
+        "lamplit-desk"
+      ]
+    },
+    {
+      "id": "true-black",
+      "title": "True Black",
+      "blurb": "Pure #000000 backgrounds for OLED screens.",
+      "ids": [
+        "lone-moon",
+        "lone-moon-mobile",
+        "aurora-ridge",
+        "constellation"
+      ]
+    },
+    {
+      "id": "far-out",
+      "title": "Far Out",
+      "blurb": "Ringed planets and a synth sunset.",
+      "ids": [
+        "ringed-outpost",
+        "synth-sunset"
+      ]
+    },
+    {
+      "id": "open-air",
+      "title": "Open Air",
+      "blurb": "Still water, pines and desert dusk.",
+      "ids": [
+        "pine-lake-morning",
+        "pine-lake-morning-mobile",
+        "desert-mesa"
+      ]
+    }
+  ],
+  "pieces": [
+    {
+      "id": "neon-rain-alley",
+      "title": "Neon Rain Alley",
+      "aspect": "desktop",
+      "colors": 20,
+      "pairId": "neon-rain",
+      "tags": [
+        "rainy night",
+        "cyberpunk",
+        "city",
+        "neon"
+      ],
+      "note": "A yellow umbrella is the only warm color in the alley, so your eye lands on it even with icons all over the desktop."
+    },
+    {
+      "id": "neon-rain-alley-mobile",
+      "title": "Neon Rain Alley (Phone)",
+      "aspect": "mobile",
+      "colors": 20,
+      "pairId": "neon-rain",
+      "tags": [
+        "rainy night",
+        "cyberpunk",
+        "city",
+        "neon"
+      ],
+      "note": "Zoomed in on the walker. The upper part is dark rain and rooftops, so the lock-screen clock stays easy to read."
+    },
+    {
+      "id": "rooftop-rain-dusk",
+      "title": "Rooftop Rain at Dusk",
+      "aspect": "ultrawide",
+      "colors": 20,
+      "fy": 0.45,
+      "tags": [
+        "rainy night",
+        "city",
+        "dusk",
+        "skyline"
+      ],
+      "note": "Built for 21:9. The skyline sits in a band through the middle, so a taskbar or dock doesn't cover it."
+    },
+    {
+      "id": "window-seat-storm",
+      "title": "Window Seat Storm",
+      "aspect": "desktop",
+      "colors": 20,
+      "pairId": "window-seat",
+      "tags": [
+        "cozy room",
+        "rainy night",
+        "cat",
+        "storm"
+      ],
+      "note": "Warm lamp inside, cold storm outside. The cat is right in the middle, clear of a Windows taskbar or macOS dock."
+    },
+    {
+      "id": "window-seat-storm-mobile",
+      "title": "Window Seat Storm (Phone)",
+      "aspect": "mobile",
+      "colors": 20,
+      "pairId": "window-seat",
+      "tags": [
+        "cozy room",
+        "rainy night",
+        "cat",
+        "storm"
+      ],
+      "note": "A tall window gives the clock lots of dark sky. The cat sits above the flashlight and camera buttons."
+    },
+    {
+      "id": "lamplit-desk",
+      "title": "Lamplit Desk",
+      "aspect": "desktop",
+      "colors": 18,
+      "tags": [
+        "cozy room",
+        "desk",
+        "night",
+        "warm"
+      ],
+      "note": "The left side is a quiet dark wall, so there's room for desktop icons."
+    },
+    {
+      "id": "lone-moon",
+      "title": "Lone Moon",
+      "aspect": "desktop",
+      "colors": 6,
+      "pairId": "lone-moon",
+      "oled": true,
+      "tags": [
+        "minimal",
+        "oled",
+        "moon",
+        "night"
+      ],
+      "note": "Six colors on pure black, so almost every pixel is switched off on an OLED screen. The moon sits in the middle, away from icons and the dock."
+    },
+    {
+      "id": "lone-moon-mobile",
+      "title": "Lone Moon (Phone)",
+      "aspect": "mobile",
+      "colors": 6,
+      "pairId": "lone-moon",
+      "oled": true,
+      "tags": [
+        "minimal",
+        "oled",
+        "moon",
+        "night"
+      ],
+      "note": "The moon sits low so the clock and widgets float over empty black."
+    },
+    {
+      "id": "aurora-ridge",
+      "title": "Aurora Ridge",
+      "aspect": "ultrawide",
+      "colors": 10,
+      "oled": true,
+      "fy": 0.52,
+      "tags": [
+        "minimal",
+        "oled",
+        "aurora",
+        "nature",
+        "mountains"
+      ],
+      "note": "The aurora bands run through the middle and the ridge is pure black, so the top and bottom stay switched off."
+    },
+    {
+      "id": "constellation",
+      "title": "Little Constellation",
+      "aspect": "mobile",
+      "colors": 5,
+      "oled": true,
+      "tags": [
+        "minimal",
+        "oled",
+        "stars",
+        "night"
+      ],
+      "note": "Seven stars and dotted lines. The top third is empty so the clock and notifications have room."
+    },
+    {
+      "id": "ringed-outpost",
+      "title": "Ringed Outpost",
+      "aspect": "desktop",
+      "colors": 22,
+      "tags": [
+        "retro sci-fi",
+        "space",
+        "planet",
+        "desert"
+      ],
+      "note": "Feels like an 80s paperback cover. The giant ringed planet fills the upper left and the base sits lower right."
+    },
+    {
+      "id": "synth-sunset",
+      "title": "Synth Sunset",
+      "aspect": "desktop",
+      "colors": 14,
+      "tags": [
+        "retro sci-fi",
+        "synthwave",
+        "sunset",
+        "neon"
+      ],
+      "note": "Classic striped sun over a neon grid floor. The perfectly centered layout looks good on a centered taskbar or dock."
+    },
+    {
+      "id": "pine-lake-morning",
+      "title": "Pine Lake Morning",
+      "aspect": "desktop",
+      "colors": 22,
+      "pairId": "pine-lake",
+      "tags": [
+        "nature",
+        "lake",
+        "morning",
+        "calm"
+      ],
+      "note": "Soft peach sky and still water. The red canoe is the one pop of color."
+    },
+    {
+      "id": "pine-lake-morning-mobile",
+      "title": "Pine Lake Morning (Phone)",
+      "aspect": "mobile",
+      "colors": 22,
+      "pairId": "pine-lake",
+      "tags": [
+        "nature",
+        "lake",
+        "morning",
+        "calm"
+      ],
+      "note": "Closer in on the dock and canoe. The sky up top stays light and simple for a dark clock."
+    },
+    {
+      "id": "desert-mesa",
+      "title": "Desert Mesa Dusk",
+      "aspect": "ultrawide",
+      "colors": 18,
+      "fy": 0.55,
+      "tags": [
+        "nature",
+        "desert",
+        "dusk",
+        "warm"
+      ],
+      "note": "Sandstone buttes across a 21:9 band. Warm on top, dark scrub below."
+    }
+  ]
+}

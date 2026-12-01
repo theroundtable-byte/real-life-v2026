@@ -1,0 +1,101 @@
+<main id="main" class="paint">
+  <div class="paint-bar">
+    <div class="wrap bar-row">
+      <div class="bar-group"><span class="bar-label" id="light-l">Light</span><div id="lights" class="seg" role="group" aria-labelledby="light-l"></div></div>
+      <div class="bar-group"><span class="bar-label" id="view-l">View</span><div id="views" class="seg" role="group" aria-labelledby="view-l"><button data-v="single">Single room</button><button data-v="split">Split compare</button><button data-v="flow">Whole-home flow</button></div></div>
+    </div>
+  </div>
+  <div class="wrap paint-grid">
+    <div class="paint-main">
+      <header class="paint-head">
+        <h1>See paint in your light before you buy</h1>
+        <p class="muted">Test colors on a shaded room under north daylight, afternoon sun and warm or cool bulbs, and spot undertone clashes before you buy sample pots.</p>
+      </header>
+      <div id="cmp-tools" class="cmp-tools" hidden>
+        <div id="cmpkind" class="seg" role="group" aria-label="Compare what"><button data-v="colors">Two colors</button><button data-v="lights">Two lights</button></div>
+        <div id="cmp-color-wrap" class="cmp-color">Right side: <span id="cmp-color-sw" class="mini-sw"></span><strong id="cmp-color-name"></strong> <span class="muted small">(hit "Compare" on any swatch to change it)</span></div>
+        <div id="cmp-light-wrap" hidden><span class="small muted">Right side light:</span> <div id="cmp-light" class="seg" role="group" aria-label="Right side light"></div></div>
+      </div>
+      <div id="stage" class="stage">
+        <div id="stage-single" class="stage-single">
+          <div id="roomA" class="room-layer"><span id="tagA" class="tag-l"></span></div>
+          <div id="roomB" class="room-layer room-b" hidden><span id="tagB" class="tag-r"></span></div>
+          <button id="divider" class="divider" role="slider" aria-label="Split position" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50" hidden><span aria-hidden="true">⟷</span></button>
+        </div>
+        <div id="stage-flow" class="stage-flow" hidden>
+          <figure id="flow1" class="room-layer"><figcaption>Living room</figcaption></figure>
+          <figure id="flow2" class="room-layer"><figcaption>Hallway (dimmer, accent at the end)</figcaption></figure>
+          <figure id="flow3" class="room-layer"><figcaption>Next room (accent becomes the main wall)</figcaption></figure>
+        </div>
+      </div>
+      <div class="slots" role="group" aria-label="Choose which surface to paint">
+        <button class="slot" id="slot-wall" data-slot="wall"><span class="slot-sw"></span><span><small>Primary wall</small><strong class="slot-name"></strong></span></button>
+        <button class="slot" id="slot-trim" data-slot="trim"><span class="slot-sw"></span><span><small>Trim &amp; ceiling</small><strong class="slot-name"></strong></span></button>
+        <button class="slot" id="slot-accent" data-slot="accent"><span class="slot-sw"></span><span><small>Accent wall</small><strong class="slot-name"></strong></span></button>
+        <button class="slot" id="slot-floor" data-slot="floor"><span class="slot-sw"></span><span><small>Floor &amp; decor</small><strong class="slot-name"></strong></span></button>
+      </div>
+      <div class="floor-row">
+        <div id="floors" class="seg" role="group" aria-label="Floor"><button data-v="oak">Oak</button><button data-v="walnut">Walnut</button><button data-v="slate">Slate / stone</button></div>
+        <button id="green" class="chip" aria-pressed="true">🪴 Greenery</button>
+      </div>
+      <section class="takeaway" aria-labelledby="tk-h">
+        <h2 id="tk-h">What happens in this light</h2>
+        <ul id="takeaways" aria-live="polite"></ul>
+      </section>
+      <section class="inspector card" aria-labelledby="ins-name">
+        <div class="ins-swatches">
+          <div><div id="ins-chip" class="ins-box"></div><small>Paint chip (flat)</small></div>
+          <div><div id="ins-wall" class="ins-box"></div><small id="ins-wall-label">On the wall</small></div>
+        </div>
+        <div class="ins-data">
+          <p class="kicker" id="ins-slot">Primary wall</p>
+          <h2 id="ins-name">Color</h2>
+          <dl>
+            <div><dt>Hex</dt><dd id="ins-hex"></dd></div>
+            <div><dt>Simulated</dt><dd id="ins-sim"></dd></div>
+            <div><dt>LRV</dt><dd><span id="ins-lrv"></span><span class="lrv-track"><span id="ins-lrv-bar"></span></span></dd></div>
+            <div><dt>Family</dt><dd id="ins-fam"></dd></div>
+            <div><dt>Undertone</dt><dd id="ins-ut"></dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="notes-grid">
+        <div class="card"><h3>Sheen notes</h3><ul>
+          <li><strong>Walls:</strong> matte or eggshell. Matte hides bumps and looks softest. Eggshell wipes clean in busy rooms.</li>
+          <li><strong>Trim &amp; doors:</strong> satin or semi-gloss. They hold up to scuffs and frame the wall color.</li>
+          <li><strong>Ceilings:</strong> flat. It hides roller marks and reflects light evenly.</li>
+          <li>Glossier finishes reflect more light, so the same color can look a touch lighter and show its undertone more.</li></ul></div>
+        <div class="card"><h3>Sample &amp; lighting notes</h3><ul>
+          <li>A color that looks clean in a bright room can feel heavy in a dim hallway. Less light means you see more of the undertone and less of the color.</li>
+          <li>Check samples at 9 AM, 3 PM and at night with your real bulbs on.</li>
+          <li>Paint a large sample or use peel-and-stick, and put it next to the trim and floor, not on top of the old color.</li>
+          <li>Two whites side by side show their undertones much more than one white alone.</li></ul></div>
+      </section>
+      <p class="note caveat"><strong>Calibration caveat:</strong> Screens vary in color and brightness, and real rooms add glare, reflections and bounce light from floors and furniture. Use this to narrow your choices and catch undertone clashes, then confirm with a physical peel-and-stick or painted sample on your own wall. Color names and hex values here are our own generic picks, not matches for any brand's paint. LRVs are estimated from the hex color (relative luminance × 100), not taken from a manufacturer.</p>
+      <details class="how">
+        <summary>How the simulation works</summary>
+        <ol>
+          <li><strong>Light cast in linear RGB.</strong> Each hex color is converted from sRGB to linear light. Then it's multiplied by the light source's tint (bluer for north daylight, amber for 2700K) and an intensity for that time of day or bulb.</li>
+          <li><strong>Undertone shift.</strong> Each color has an undertone direction (green, violet, yellow and so on). When light is low or cool, the color is nudged a little in that direction and slightly muted. That's how a color turns earthy or chalky instead of just darker.</li>
+          <li><strong>Room depth.</strong> Flat fills sit under a shading layer that uses multiply blending for corner, ceiling and furniture shadows. A screen-blended light layer adds the window glow, sun patch and lamp pools.</li>
+        </ol>
+      </details>
+    </div>
+    <aside id="picker" class="picker card" aria-labelledby="pk-h">
+      <h2 id="pk-h">Colors</h2>
+      <p class="small muted">Pick a surface below the room, then tap a color.</p>
+      <label for="pq" class="sr-only">Search colors</label>
+      <input id="pq" type="search" placeholder="Search: white, green, slate, #…" autocomplete="off">
+      <div id="picker-groups" class="picker-groups"></div>
+      <form id="custom" class="custom">
+        <h3>Test your own hex</h3>
+        <div class="custom-row"><label for="cx" class="sr-only">Hex code</label><input id="cx" type="text" placeholder="#C9B8A6" maxlength="7" autocomplete="off" spellcheck="false">
+        <label for="cfam" class="sr-only">Undertone family</label><select id="cfam"><option value="warm">Warm</option><option value="cool">Cool</option><option value="green-gray">Green-gray</option><option value="terracotta">Terracotta</option><option value="violet">Violet</option><option value="pink">Pink</option><option value="neutral">Neutral</option></select></div>
+        <label for="cname" class="sr-only">Name (optional)</label><input id="cname" type="text" placeholder="Name (optional)" maxlength="40">
+        <button class="btn primary" type="submit">Apply to selected surface</button>
+        <p class="small muted">Paste any brand's published hex value and choose the undertone family it leans toward.</p>
+      </form>
+    </aside>
+  </div>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
