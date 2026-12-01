@@ -155,11 +155,12 @@ async function generate(newSeed = true) {
   const ctl = new AbortController(); const kill = setTimeout(() => ctl.abort(), 180000);
   try {
     let r, tries = 0;
-    for (;;) { $('#gen-busy-t').textContent = 'Painting pixels…'; // the free tier sometimes answers 503 "at its limit, retry after 10s": wait as told and retry a few times
+    for (;;) { $('#gen-busy-t').textContent = 'Painting pixels…'; // the free tier sometimes answers 503 "at its limit": wait and retry twice
       r = await fetch(url, { signal: ctl.signal, mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' });
-      if (r.status !== 503 || ++tries > 4) break;
-      const wait = Math.min(20, Math.max(5, +(r.headers.get('retry-after') || 10)));
-      for (let k = wait; k > 0; k--) { $('#gen-busy-t').textContent = `The free service is busy. Retrying in ${k}s… (try ${tries + 1} of 5)`; await new Promise(res => setTimeout(res, 1000)); if (ctl.signal.aborted) throw Object.assign(new Error('timeout'), { name: 'AbortError' }); }
+      if (r.status !== 503 || ++tries > 2) break;
+      // a busy answer still counts toward the 1-picture-per-45s allowance, so wait out the full window before retrying
+      const wait = Math.max(COOLDOWN, Math.min(90, +(r.headers.get('retry-after') || 0)));
+      for (let k = wait; k > 0; k--) { $('#gen-busy-t').textContent = `The free service is busy. Retrying in ${k}s… (try ${tries + 1} of 3)`; await new Promise(res => setTimeout(res, 1000)); if (ctl.signal.aborted) throw Object.assign(new Error('timeout'), { name: 'AbortError' }); }
     }
     if (r.status === 402 || r.status === 429 || r.status === 503) {
       const ra = +(r.headers.get('retry-after') || 0); startCooldown(Math.min(300, Math.max(ra || COOLDOWN, 20)));
