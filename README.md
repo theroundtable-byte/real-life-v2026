@@ -38,3 +38,8 @@ git add -A && git commit -m "..." && git push   # deploy.yml publishes site/ on 
 ## History
 
 The previous satirical news site (Real Life v2026) and its generator are preserved in the `news-site-archive` tag and branch.
+
+## Drop 002 additions (Nov 30, 2026)
+- `tools/wallpapers_src.json`: 46 pieces, each with a `category` (15 categories) and a `drop`. The optional `patch` list holds hand touch-ups applied after quantizing (it was used to remove a badge-like detail on `sunset-coupe`).
+- `site/assets/pixelgen.js`: "Make your own". It sends the prompt to the keyless Pollinations.ai Classic endpoint (`image.pollinations.ai/prompt/...&safe=true`) and pixelates the result in the browser: crop, area-average to 320×180 / 180×390 / 430×180 (or half that for "Chunky"), a k-means or fixed palette with no dithering, and stray-pixel cleanup. A local photo upload goes through the same pipeline. Safeguards: an explicit-content blocklist, a brand/character nudge, a 45 s cooldown, and friendly messages for 402/429/503 and Turnstile responses.
+- `tools/plant_lookup.py` writes `site/soil/lookup.json`: 650 genera, 120 families and 200 common names, each mapped to a mix archetype. The soil page checks this table first, then the free GBIF species API (CORS-enabled), then falls back to a group picker.
