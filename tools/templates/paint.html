@@ -17,10 +17,10 @@
         <div id="cmp-light-wrap" hidden><span class="small muted">Right side light:</span> <div id="cmp-light" class="seg" role="group" aria-label="Right side light"></div></div>
       </div>
       <div id="stage" class="stage">
-        <div id="stage-single" class="stage-single">
+        <div id="stage-single" class="stage-single" draggable="false">
           <div id="roomA" class="room-layer"><span id="tagA" class="tag-l"></span></div>
           <div id="roomB" class="room-layer room-b" hidden><span id="tagB" class="tag-r"></span></div>
-          <button id="divider" class="divider" role="slider" aria-label="Split position" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50" hidden><span aria-hidden="true">⟷</span></button>
+          <div id="divider" class="divider" role="slider" tabindex="0" draggable="false" aria-label="Split position" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50" hidden><span aria-hidden="true">⟷</span></div>
         </div>
         <div id="stage-flow" class="stage-flow" hidden>
           <figure id="flow1" class="room-layer"><figcaption>Living room</figcaption></figure>

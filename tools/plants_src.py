@@ -17,6 +17,10 @@ ingredients = {
 }
 
 archetypes = {
+ "carnivorous": {"name": "Carnivorous plant mix", "blurb": "Nutrient-free and acidic. Carnivores get their food from bugs and burn in regular potting soil.",
+   "parts": {"peat": 1, "perlite": 1}, "avoid": ["soil", "castings"],
+   "water": "Keep it wet, ideally in a tray of rain, distilled or RO water. No tap water and no fertilizer.", "ph": "3.5–5.0",
+   "pests": "Aphids and fungus gnats now and then. Mineral buildup from tap water is the usual killer."},
  "chunky-aroid": {"name": "Chunky aroid & epiphyte mix", "blurb": "Airy, chunky and quick to drain, for plants whose roots climb trees in the wild.",
    "parts": {"bark": 3, "perlite": 2, "coco": 2, "castings": 1, "charcoal": 0.5},
    "water": "Water when the top 2 inches are dry.", "ph": "5.5–6.5",

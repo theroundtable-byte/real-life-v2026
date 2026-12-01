@@ -1,275 +1,845 @@
 {
-  "drop": {
-    "id": "drop-001",
-    "title": "Drop 001",
-    "date": "2026-11-30",
-    "summary": "The launch set: 15 wallpapers across rain, cozy rooms, true black, retro sci-fi and the outdoors."
+ "drop": {
+  "id": "drop-002",
+  "title": "Drop 002",
+  "date": "2026-11-30",
+  "summary": "The everything mix: 31 new wallpapers of cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and TV-style scenes."
+ },
+ "collections": [
+  {
+   "id": "late-night-rain",
+   "title": "Late Night Rain Vol. 1",
+   "blurb": "Neon puddles, rooftops and a storm you watch from inside.",
+   "ids": [
+    "neon-rain-alley",
+    "neon-rain-alley-mobile",
+    "rooftop-rain-dusk",
+    "window-seat-storm",
+    "window-seat-storm-mobile"
+   ]
   },
-  "collections": [
-    {
-      "id": "late-night-rain",
-      "title": "Late Night Rain Vol. 1",
-      "blurb": "Neon puddles, rooftops and a storm you watch from inside.",
-      "ids": [
-        "neon-rain-alley",
-        "neon-rain-alley-mobile",
-        "rooftop-rain-dusk",
-        "window-seat-storm",
-        "window-seat-storm-mobile"
-      ]
-    },
-    {
-      "id": "warm-lamps",
-      "title": "Warm Lamps & Wood",
-      "blurb": "Amber light, wooden desks and a sleeping cat.",
-      "ids": [
-        "window-seat-storm",
-        "window-seat-storm-mobile",
-        "lamplit-desk"
-      ]
-    },
-    {
-      "id": "true-black",
-      "title": "True Black",
-      "blurb": "Pure #000000 backgrounds for OLED screens.",
-      "ids": [
-        "lone-moon",
-        "lone-moon-mobile",
-        "aurora-ridge",
-        "constellation"
-      ]
-    },
-    {
-      "id": "far-out",
-      "title": "Far Out",
-      "blurb": "Ringed planets and a synth sunset.",
-      "ids": [
-        "ringed-outpost",
-        "synth-sunset"
-      ]
-    },
-    {
-      "id": "open-air",
-      "title": "Open Air",
-      "blurb": "Still water, pines and desert dusk.",
-      "ids": [
-        "pine-lake-morning",
-        "pine-lake-morning-mobile",
-        "desert-mesa"
-      ]
-    }
-  ],
-  "pieces": [
-    {
-      "id": "neon-rain-alley",
-      "title": "Neon Rain Alley",
-      "aspect": "desktop",
-      "colors": 20,
-      "pairId": "neon-rain",
-      "tags": [
-        "rainy night",
-        "cyberpunk",
-        "city",
-        "neon"
-      ],
-      "note": "A yellow umbrella is the only warm color in the alley, so your eye lands on it even with icons all over the desktop."
-    },
-    {
-      "id": "neon-rain-alley-mobile",
-      "title": "Neon Rain Alley (Phone)",
-      "aspect": "mobile",
-      "colors": 20,
-      "pairId": "neon-rain",
-      "tags": [
-        "rainy night",
-        "cyberpunk",
-        "city",
-        "neon"
-      ],
-      "note": "Zoomed in on the walker. The upper part is dark rain and rooftops, so the lock-screen clock stays easy to read."
-    },
-    {
-      "id": "rooftop-rain-dusk",
-      "title": "Rooftop Rain at Dusk",
-      "aspect": "ultrawide",
-      "colors": 20,
-      "fy": 0.45,
-      "tags": [
-        "rainy night",
-        "city",
-        "dusk",
-        "skyline"
-      ],
-      "note": "Built for 21:9. The skyline sits in a band through the middle, so a taskbar or dock doesn't cover it."
-    },
-    {
-      "id": "window-seat-storm",
-      "title": "Window Seat Storm",
-      "aspect": "desktop",
-      "colors": 20,
-      "pairId": "window-seat",
-      "tags": [
-        "cozy room",
-        "rainy night",
-        "cat",
-        "storm"
-      ],
-      "note": "Warm lamp inside, cold storm outside. The cat is right in the middle, clear of a Windows taskbar or macOS dock."
-    },
-    {
-      "id": "window-seat-storm-mobile",
-      "title": "Window Seat Storm (Phone)",
-      "aspect": "mobile",
-      "colors": 20,
-      "pairId": "window-seat",
-      "tags": [
-        "cozy room",
-        "rainy night",
-        "cat",
-        "storm"
-      ],
-      "note": "A tall window gives the clock lots of dark sky. The cat sits above the flashlight and camera buttons."
-    },
-    {
-      "id": "lamplit-desk",
-      "title": "Lamplit Desk",
-      "aspect": "desktop",
-      "colors": 18,
-      "tags": [
-        "cozy room",
-        "desk",
-        "night",
-        "warm"
-      ],
-      "note": "The left side is a quiet dark wall, so there's room for desktop icons."
-    },
-    {
-      "id": "lone-moon",
-      "title": "Lone Moon",
-      "aspect": "desktop",
-      "colors": 6,
-      "pairId": "lone-moon",
-      "oled": true,
-      "tags": [
-        "minimal",
-        "oled",
-        "moon",
-        "night"
-      ],
-      "note": "Six colors on pure black, so almost every pixel is switched off on an OLED screen. The moon sits in the middle, away from icons and the dock."
-    },
-    {
-      "id": "lone-moon-mobile",
-      "title": "Lone Moon (Phone)",
-      "aspect": "mobile",
-      "colors": 6,
-      "pairId": "lone-moon",
-      "oled": true,
-      "tags": [
-        "minimal",
-        "oled",
-        "moon",
-        "night"
-      ],
-      "note": "The moon sits low so the clock and widgets float over empty black."
-    },
-    {
-      "id": "aurora-ridge",
-      "title": "Aurora Ridge",
-      "aspect": "ultrawide",
-      "colors": 10,
-      "oled": true,
-      "fy": 0.52,
-      "tags": [
-        "minimal",
-        "oled",
-        "aurora",
-        "nature",
-        "mountains"
-      ],
-      "note": "The aurora bands run through the middle and the ridge is pure black, so the top and bottom stay switched off."
-    },
-    {
-      "id": "constellation",
-      "title": "Little Constellation",
-      "aspect": "mobile",
-      "colors": 5,
-      "oled": true,
-      "tags": [
-        "minimal",
-        "oled",
-        "stars",
-        "night"
-      ],
-      "note": "Seven stars and dotted lines. The top third is empty so the clock and notifications have room."
-    },
-    {
-      "id": "ringed-outpost",
-      "title": "Ringed Outpost",
-      "aspect": "desktop",
-      "colors": 22,
-      "tags": [
-        "retro sci-fi",
-        "space",
-        "planet",
-        "desert"
-      ],
-      "note": "Feels like an 80s paperback cover. The giant ringed planet fills the upper left and the base sits lower right."
-    },
-    {
-      "id": "synth-sunset",
-      "title": "Synth Sunset",
-      "aspect": "desktop",
-      "colors": 14,
-      "tags": [
-        "retro sci-fi",
-        "synthwave",
-        "sunset",
-        "neon"
-      ],
-      "note": "Classic striped sun over a neon grid floor. The perfectly centered layout looks good on a centered taskbar or dock."
-    },
-    {
-      "id": "pine-lake-morning",
-      "title": "Pine Lake Morning",
-      "aspect": "desktop",
-      "colors": 22,
-      "pairId": "pine-lake",
-      "tags": [
-        "nature",
-        "lake",
-        "morning",
-        "calm"
-      ],
-      "note": "Soft peach sky and still water. The red canoe is the one pop of color."
-    },
-    {
-      "id": "pine-lake-morning-mobile",
-      "title": "Pine Lake Morning (Phone)",
-      "aspect": "mobile",
-      "colors": 22,
-      "pairId": "pine-lake",
-      "tags": [
-        "nature",
-        "lake",
-        "morning",
-        "calm"
-      ],
-      "note": "Closer in on the dock and canoe. The sky up top stays light and simple for a dark clock."
-    },
-    {
-      "id": "desert-mesa",
-      "title": "Desert Mesa Dusk",
-      "aspect": "ultrawide",
-      "colors": 18,
-      "fy": 0.55,
-      "tags": [
-        "nature",
-        "desert",
-        "dusk",
-        "warm"
-      ],
-      "note": "Sandstone buttes across a 21:9 band. Warm on top, dark scrub below."
-    }
-  ]
+  {
+   "id": "warm-lamps",
+   "title": "Warm Lamps & Wood",
+   "blurb": "Amber light, wooden desks and a sleeping cat.",
+   "ids": [
+    "window-seat-storm",
+    "window-seat-storm-mobile",
+    "lamplit-desk"
+   ]
+  },
+  {
+   "id": "true-black",
+   "title": "True Black",
+   "blurb": "Pure #000000 backgrounds for OLED screens.",
+   "ids": [
+    "lone-moon",
+    "lone-moon-mobile",
+    "aurora-ridge",
+    "constellation",
+    "moon-cat-mobile",
+    "astronaut-drift-mobile",
+    "nebula-spiral"
+   ]
+  },
+  {
+   "id": "far-out",
+   "title": "Far Out",
+   "blurb": "Ringed planets and a synth sunset.",
+   "ids": [
+    "ringed-outpost",
+    "synth-sunset"
+   ]
+  },
+  {
+   "id": "open-air",
+   "title": "Open Air",
+   "blurb": "Still water, pines and desert dusk.",
+   "ids": [
+    "pine-lake-morning",
+    "pine-lake-morning-mobile",
+    "desert-mesa"
+   ]
+  },
+  {
+   "id": "road-trip",
+   "title": "Road Trip",
+   "blurb": "Coastal switchbacks, a camper van and back roads.",
+   "ids": [
+    "sunset-coupe",
+    "camper-cove-mobile",
+    "autumn-road",
+    "desert-mesa",
+    "neon-garage"
+   ]
+  },
+  {
+   "id": "player-one",
+   "title": "Player One",
+   "blurb": "CRTs, arcades and handhelds.",
+   "ids": [
+    "crt-bedroom",
+    "arcade-row",
+    "handheld-desk-mobile",
+    "synth-sunset"
+   ]
+  },
+  {
+   "id": "anime-tv",
+   "title": "Anime & TV Nights",
+   "blurb": "Original anime-style and retro-TV-style scenes.",
+   "ids": [
+    "anime-platform",
+    "anime-summer-ride-mobile",
+    "mecha-hangar",
+    "sitcom-set",
+    "starship-bridge"
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "neon-rain-alley",
+   "title": "Neon Rain Alley",
+   "aspect": "desktop",
+   "colors": 20,
+   "pairId": "neon-rain",
+   "tags": [
+    "rainy night",
+    "cyberpunk",
+    "city",
+    "neon"
+   ],
+   "note": "A yellow umbrella is the only warm color in the alley, so your eye lands on it even with icons all over the desktop.",
+   "category": "Cities",
+   "drop": "drop-001"
+  },
+  {
+   "id": "neon-rain-alley-mobile",
+   "title": "Neon Rain Alley (Phone)",
+   "aspect": "mobile",
+   "colors": 20,
+   "pairId": "neon-rain",
+   "tags": [
+    "rainy night",
+    "cyberpunk",
+    "city",
+    "neon"
+   ],
+   "note": "Zoomed in on the walker. The upper part is dark rain and rooftops, so the lock-screen clock stays easy to read.",
+   "category": "Cities",
+   "drop": "drop-001"
+  },
+  {
+   "id": "rooftop-rain-dusk",
+   "title": "Rooftop Rain at Dusk",
+   "aspect": "ultrawide",
+   "colors": 20,
+   "fy": 0.45,
+   "tags": [
+    "rainy night",
+    "city",
+    "dusk",
+    "skyline"
+   ],
+   "note": "Built for 21:9. The skyline sits in a band through the middle, so a taskbar or dock doesn't cover it.",
+   "category": "Cities",
+   "drop": "drop-001"
+  },
+  {
+   "id": "window-seat-storm",
+   "title": "Window Seat Storm",
+   "aspect": "desktop",
+   "colors": 20,
+   "pairId": "window-seat",
+   "tags": [
+    "cozy room",
+    "rainy night",
+    "cat",
+    "storm"
+   ],
+   "note": "Warm lamp inside, cold storm outside. The cat is right in the middle, clear of a Windows taskbar or macOS dock.",
+   "category": "Cozy",
+   "drop": "drop-001"
+  },
+  {
+   "id": "window-seat-storm-mobile",
+   "title": "Window Seat Storm (Phone)",
+   "aspect": "mobile",
+   "colors": 20,
+   "pairId": "window-seat",
+   "tags": [
+    "cozy room",
+    "rainy night",
+    "cat",
+    "storm"
+   ],
+   "note": "A tall window gives the clock lots of dark sky. The cat sits above the flashlight and camera buttons.",
+   "category": "Cozy",
+   "drop": "drop-001"
+  },
+  {
+   "id": "lamplit-desk",
+   "title": "Lamplit Desk",
+   "aspect": "desktop",
+   "colors": 18,
+   "tags": [
+    "cozy room",
+    "desk",
+    "night",
+    "warm"
+   ],
+   "note": "The left side is a quiet dark wall, so there's room for desktop icons.",
+   "category": "Cozy",
+   "drop": "drop-001"
+  },
+  {
+   "id": "lone-moon",
+   "title": "Lone Moon",
+   "aspect": "desktop",
+   "colors": 6,
+   "pairId": "lone-moon",
+   "oled": true,
+   "tags": [
+    "minimal",
+    "oled",
+    "moon",
+    "night"
+   ],
+   "note": "Six colors on pure black, so almost every pixel is switched off on an OLED screen. The moon sits in the middle, away from icons and the dock.",
+   "category": "Minimal & OLED",
+   "drop": "drop-001"
+  },
+  {
+   "id": "lone-moon-mobile",
+   "title": "Lone Moon (Phone)",
+   "aspect": "mobile",
+   "colors": 6,
+   "pairId": "lone-moon",
+   "oled": true,
+   "tags": [
+    "minimal",
+    "oled",
+    "moon",
+    "night"
+   ],
+   "note": "The moon sits low so the clock and widgets float over empty black.",
+   "category": "Minimal & OLED",
+   "drop": "drop-001"
+  },
+  {
+   "id": "aurora-ridge",
+   "title": "Aurora Ridge",
+   "aspect": "ultrawide",
+   "colors": 10,
+   "oled": true,
+   "fy": 0.52,
+   "tags": [
+    "minimal",
+    "oled",
+    "aurora",
+    "nature",
+    "mountains"
+   ],
+   "note": "The aurora bands run through the middle and the ridge is pure black, so the top and bottom stay switched off.",
+   "category": "Minimal & OLED",
+   "drop": "drop-001"
+  },
+  {
+   "id": "constellation",
+   "title": "Little Constellation",
+   "aspect": "mobile",
+   "colors": 5,
+   "oled": true,
+   "tags": [
+    "minimal",
+    "oled",
+    "stars",
+    "night"
+   ],
+   "note": "Seven stars and dotted lines. The top third is empty so the clock and notifications have room.",
+   "category": "Minimal & OLED",
+   "drop": "drop-001"
+  },
+  {
+   "id": "ringed-outpost",
+   "title": "Ringed Outpost",
+   "aspect": "desktop",
+   "colors": 22,
+   "tags": [
+    "retro sci-fi",
+    "space",
+    "planet",
+    "desert"
+   ],
+   "note": "Feels like an 80s paperback cover. The giant ringed planet fills the upper left and the base sits lower right.",
+   "category": "Space",
+   "drop": "drop-001"
+  },
+  {
+   "id": "synth-sunset",
+   "title": "Synth Sunset",
+   "aspect": "desktop",
+   "colors": 14,
+   "tags": [
+    "retro sci-fi",
+    "synthwave",
+    "sunset",
+    "neon"
+   ],
+   "note": "Classic striped sun over a neon grid floor. The perfectly centered layout looks good on a centered taskbar or dock.",
+   "category": "Retro Tech & Gaming",
+   "drop": "drop-001"
+  },
+  {
+   "id": "pine-lake-morning",
+   "title": "Pine Lake Morning",
+   "aspect": "desktop",
+   "colors": 22,
+   "pairId": "pine-lake",
+   "tags": [
+    "nature",
+    "lake",
+    "morning",
+    "calm"
+   ],
+   "note": "Soft peach sky and still water. The red canoe is the one pop of color.",
+   "category": "Landscapes",
+   "drop": "drop-001"
+  },
+  {
+   "id": "pine-lake-morning-mobile",
+   "title": "Pine Lake Morning (Phone)",
+   "aspect": "mobile",
+   "colors": 22,
+   "pairId": "pine-lake",
+   "tags": [
+    "nature",
+    "lake",
+    "morning",
+    "calm"
+   ],
+   "note": "Closer in on the dock and canoe. The sky up top stays light and simple for a dark clock.",
+   "category": "Landscapes",
+   "drop": "drop-001"
+  },
+  {
+   "id": "desert-mesa",
+   "title": "Desert Mesa Dusk",
+   "aspect": "ultrawide",
+   "colors": 18,
+   "fy": 0.55,
+   "tags": [
+    "nature",
+    "desert",
+    "dusk",
+    "warm"
+   ],
+   "note": "Sandstone buttes across a 21:9 band. Warm on top, dark scrub below.",
+   "category": "Landscapes",
+   "drop": "drop-001"
+  },
+  {
+   "id": "sunset-coupe",
+   "title": "Sunset Coupe",
+   "aspect": "desktop",
+   "colors": 20,
+   "category": "Cars",
+   "tags": [
+    "cars",
+    "sunset",
+    "coast",
+    "road"
+   ],
+   "note": "A generic red coupe (no badges) on a coastal switchback. The sun sits right of center, so it stays clear of desktop icons.",
+   "drop": "drop-002",
+   "patch": [
+    [
+     148,
+     129,
+     "#9f151f"
+    ],
+    [
+     149,
+     129,
+     "#9f151f"
+    ],
+    [
+     149,
+     130,
+     "#9f151f"
+    ]
+   ]
+  },
+  {
+   "id": "neon-garage",
+   "title": "Neon Garage",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Cars",
+   "tags": [
+    "cars",
+    "neon",
+    "night",
+    "garage"
+   ],
+   "note": "A no-name 70s muscle car under pink and teal tube lights. The wet floor doubles the neon.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "camper-cove-mobile",
+   "title": "Camper Cove (Phone)",
+   "aspect": "mobile",
+   "colors": 18,
+   "category": "Cars",
+   "tags": [
+    "cars",
+    "van",
+    "ocean",
+    "road trip"
+   ],
+   "note": "A mint camper van above a turquoise cove. Lots of open sky up top for the clock.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "sunflower-field",
+   "title": "Sunflower Field",
+   "aspect": "desktop",
+   "colors": 16,
+   "category": "Plants & Flowers",
+   "tags": [
+    "flowers",
+    "summer",
+    "farm",
+    "sunny"
+   ],
+   "note": "Bright and cheerful: big sunflowers, puffy clouds and a tiny red barn.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "cherry-blossom-mobile",
+   "title": "Cherry Blossom Path (Phone)",
+   "aspect": "mobile",
+   "colors": 16,
+   "category": "Plants & Flowers",
+   "tags": [
+    "flowers",
+    "spring",
+    "pink",
+    "calm"
+   ],
+   "note": "Blossom branches frame the top, and the path leads your eye down past the widgets.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "greenhouse",
+   "title": "Sunny Greenhouse",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Plants & Flowers",
+   "tags": [
+    "plants",
+    "houseplants",
+    "green",
+    "sunny"
+   ],
+   "note": "Monstera, ferns, pothos and cacti in afternoon light. Plant-shelf goals.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "snow-fox",
+   "title": "Snow Fox",
+   "aspect": "desktop",
+   "colors": 14,
+   "category": "Animals",
+   "tags": [
+    "animals",
+    "fox",
+    "winter",
+    "snow"
+   ],
+   "note": "A red fox in a birch forest at blue hour, with one warm cabin window glowing.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "moon-cat-mobile",
+   "title": "Moon Cat (Phone)",
+   "aspect": "mobile",
+   "colors": 10,
+   "category": "Animals",
+   "tags": [
+    "animals",
+    "cat",
+    "moon",
+    "oled",
+    "minimal"
+   ],
+   "note": "A rooftop cat watching a full moon on near-total true black.",
+   "drop": "drop-002",
+   "oled": true
+  },
+  {
+   "id": "koi-pond-mobile",
+   "title": "Koi Pond (Phone)",
+   "aspect": "mobile",
+   "colors": 16,
+   "category": "Animals",
+   "tags": [
+    "animals",
+    "fish",
+    "pond",
+    "calm"
+   ],
+   "note": "Top-down koi and lily pads. A busy pattern that looks good behind app icons.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "ramen-stall",
+   "title": "Rainy Night Ramen",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Food",
+   "tags": [
+    "food",
+    "ramen",
+    "rainy night",
+    "cozy"
+   ],
+   "note": "A steaming bowl at a lantern-lit stall while it pours outside.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "bakery-window",
+   "title": "Bakery Window",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Food",
+   "tags": [
+    "food",
+    "bakery",
+    "morning",
+    "warm"
+   ],
+   "note": "Croissants, cinnamon rolls and a strawberry cake behind the glass.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "jungle-falls",
+   "title": "Jungle Falls",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Landscapes",
+   "tags": [
+    "nature",
+    "waterfall",
+    "jungle",
+    "tropical"
+   ],
+   "note": "A tall waterfall, a misty rainbow and two macaws keeping watch.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "autumn-road",
+   "title": "Autumn Back Road",
+   "aspect": "ultrawide",
+   "colors": 16,
+   "category": "Landscapes",
+   "tags": [
+    "nature",
+    "autumn",
+    "countryside",
+    "road"
+   ],
+   "note": "Rolling fall hills on a 21:9 canvas, with the road and farmhouse in the middle band.",
+   "drop": "drop-002",
+   "fy": 0.55
+  },
+  {
+   "id": "lantern-alley-mobile",
+   "title": "Lantern Alley (Phone)",
+   "aspect": "mobile",
+   "colors": 18,
+   "category": "Cities",
+   "tags": [
+    "city",
+    "lanterns",
+    "dusk",
+    "street"
+   ],
+   "note": "Stacked paper lanterns and a glowing vending machine. The signs are left blank on purpose.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "canal-town",
+   "title": "Canal Town",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Cities",
+   "tags": [
+    "city",
+    "canal",
+    "golden hour",
+    "europe"
+   ],
+   "note": "Gabled houses, an arched bridge and bikes, all reflected in the canal.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "astronaut-drift-mobile",
+   "title": "Astronaut Drift (Phone)",
+   "aspect": "mobile",
+   "colors": 10,
+   "category": "Space",
+   "tags": [
+    "space",
+    "astronaut",
+    "oled",
+    "minimal"
+   ],
+   "note": "A tethered astronaut drifting over a blue planet. The background is true black.",
+   "drop": "drop-002",
+   "oled": true
+  },
+  {
+   "id": "nebula-spiral",
+   "title": "Nebula Spiral",
+   "aspect": "desktop",
+   "colors": 14,
+   "category": "Space",
+   "tags": [
+    "space",
+    "galaxy",
+    "nebula",
+    "oled"
+   ],
+   "note": "A violet spiral galaxy and nebula fading out to pure #000000 at the edges.",
+   "drop": "drop-002",
+   "oled": true
+  },
+  {
+   "id": "coral-reef",
+   "title": "Coral Reef",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Ocean",
+   "tags": [
+    "ocean",
+    "underwater",
+    "turtle",
+    "fish"
+   ],
+   "note": "A sea turtle over a busy reef, with sun rays coming down from the surface.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "storm-lighthouse-mobile",
+   "title": "Storm Lighthouse (Phone)",
+   "aspect": "mobile",
+   "colors": 14,
+   "category": "Ocean",
+   "tags": [
+    "ocean",
+    "lighthouse",
+    "storm",
+    "night"
+   ],
+   "note": "The beam sweeps the clouds and the waves crash below. Moody and dramatic.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "sunset-court",
+   "title": "Sunset Court",
+   "aspect": "desktop",
+   "colors": 16,
+   "category": "Sports",
+   "tags": [
+    "sports",
+    "basketball",
+    "sunset",
+    "city"
+   ],
+   "note": "A neighborhood court at golden hour, with the ball waiting at the free-throw line.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "golden-wave",
+   "title": "Golden Wave",
+   "aspect": "ultrawide",
+   "colors": 16,
+   "category": "Sports",
+   "tags": [
+    "sports",
+    "surfing",
+    "ocean",
+    "sunset"
+   ],
+   "note": "A surfer in the barrel at sunset, stretched across 21:9.",
+   "drop": "drop-002",
+   "fy": 0.5
+  },
+  {
+   "id": "vinyl-corner",
+   "title": "Vinyl Corner",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Music",
+   "tags": [
+    "music",
+    "vinyl",
+    "cozy",
+    "night"
+   ],
+   "note": "A turntable, record crates and string lights. Lo-fi beats not included.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "stage-lights-mobile",
+   "title": "Stage Lights (Phone)",
+   "aspect": "mobile",
+   "colors": 14,
+   "category": "Music",
+   "tags": [
+    "music",
+    "guitar",
+    "concert",
+    "neon"
+   ],
+   "note": "A hollow-body guitar waiting under three spotlights.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "crt-bedroom",
+   "title": "CRT Bedroom",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Retro Tech & Gaming",
+   "tags": [
+    "gaming",
+    "retro",
+    "90s",
+    "crt"
+   ],
+   "note": "A 90s bedroom: a glowing CRT, corded controllers and glow-in-the-dark stars. The game on screen is made up.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "arcade-row",
+   "title": "Arcade Row",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Retro Tech & Gaming",
+   "tags": [
+    "gaming",
+    "arcade",
+    "neon",
+    "retro"
+   ],
+   "note": "Cabinets glowing in a dark arcade, plus a claw machine full of plushies.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "handheld-desk-mobile",
+   "title": "Handheld Desk (Phone)",
+   "aspect": "mobile",
+   "colors": 16,
+   "category": "Retro Tech & Gaming",
+   "tags": [
+    "gaming",
+    "retro",
+    "handheld",
+    "cassette"
+   ],
+   "note": "A top-down flat lay: a generic handheld, a cartridge, a cassette and candy.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "anime-platform",
+   "title": "Platform at Sunset",
+   "aspect": "desktop",
+   "colors": 18,
+   "category": "Anime Style",
+   "tags": [
+    "anime",
+    "sunset",
+    "train",
+    "slice of life"
+   ],
+   "note": "An original anime-style slice-of-life scene: waiting for the last train under a huge orange sky.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "anime-summer-ride-mobile",
+   "title": "Summer Ride (Phone)",
+   "aspect": "mobile",
+   "colors": 16,
+   "category": "Anime Style",
+   "tags": [
+    "anime",
+    "summer",
+    "ocean",
+    "bike"
+   ],
+   "note": "Original anime-style summer: a downhill ride toward the sea under giant clouds.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "mecha-hangar",
+   "title": "Hangar Giant",
+   "aspect": "desktop",
+   "colors": 16,
+   "category": "Anime Style",
+   "tags": [
+    "anime",
+    "mecha",
+    "robot",
+    "sci-fi"
+   ],
+   "note": "An original one-eyed work mech in a hangar bay. It isn't based on any franchise design.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "sitcom-set",
+   "title": "Sitcom Living Room",
+   "aspect": "desktop",
+   "colors": 16,
+   "category": "TV Style",
+   "tags": [
+    "tv",
+    "retro",
+    "70s",
+    "living room"
+   ],
+   "note": "An original 70s-style sitcom set: plaid couch, wood paneling and a console TV. Cue the laugh track.",
+   "drop": "drop-002"
+  },
+  {
+   "id": "starship-bridge",
+   "title": "Starship Bridge",
+   "aspect": "desktop",
+   "colors": 16,
+   "category": "TV Style",
+   "tags": [
+    "tv",
+    "sci-fi",
+    "retro",
+    "space"
+   ],
+   "note": "An original retro-TV-style starship bridge with blinking consoles and a ringed planet on the viewscreen.",
+   "drop": "drop-002"
+  }
+ ],
+ "drops": [
+  {
+   "id": "drop-001",
+   "title": "Drop 001",
+   "date": "2026-11-30",
+   "summary": "The launch set: 15 wallpapers of rain, cozy rooms, true black, retro sci-fi and the outdoors."
+  },
+  {
+   "id": "drop-002",
+   "title": "Drop 002",
+   "date": "2026-11-30",
+   "summary": "The everything mix: 31 new wallpapers of cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and TV-style scenes."
+  }
+ ]
 }

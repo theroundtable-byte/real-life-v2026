@@ -16,6 +16,23 @@
       <h1><span id="plant-name">Monstera</span> <small id="plant-latin" class="latin"></small></h1>
     </header>
 
+    <details id="own" class="own card">
+      <summary><span aria-hidden="true">🌱</span> Not on the list? <span class="muted">Enter your own plant</span></summary>
+      <form id="own-form" class="own-form" autocomplete="off">
+        <label for="own-q" class="sr-only">Your plant's name</label>
+        <input id="own-q" type="text" maxlength="60" placeholder="Common or Latin name, e.g. string of hearts, Hoya kerrii, Venus flytrap" enterkeyhint="go">
+        <button class="btn primary" type="submit">Get a mix</button>
+      </form>
+      <p class="small muted own-how">We match your plant to its genus or family using a built-in table of 650 genera. If that doesn't find it, we check the free <a href="https://www.gbif.org/" target="_blank" rel="noopener">GBIF</a> plant database. Still no luck? You pick the group that sounds closest.</p>
+    </details>
+
+    <section id="est" class="est" aria-live="polite" hidden>
+      <p class="est-badge"><span aria-hidden="true">≈</span> Estimate based on its group</p>
+      <p id="est-why" class="est-why"></p>
+      <p id="est-ask" class="small est-ask">Not right? Pick the group that sounds closest:</p>
+      <div id="groups" class="groups" role="group" aria-label="Plant group"></div>
+    </section>
+
     <section class="config" aria-label="Pot setup">
       <div class="cfg-row">
         <span class="cfg-label" id="pot-l">Pot</span>

@@ -9,14 +9,19 @@
 .cmp-tools [hidden]{display:none}
 .mini-sw{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-3px;margin-right:4px;border:1px solid rgba(0,0,0,.2)}
 .stage{border-radius:16px;overflow:hidden;background:#222;box-shadow:var(--shadow)}
-.stage-single{position:relative;aspect-ratio:1000/620;user-select:none}
+html,body{overscroll-behavior-x:none}
+.stage{overscroll-behavior:contain}
+.stage-single{position:relative;aspect-ratio:1000/620;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}
+.stage-single.is-split{touch-action:pan-y;cursor:ew-resize}
+.stage-single.dragging{touch-action:none}
+.stage-single svg,.stage-single img{-webkit-user-drag:none;user-select:none;pointer-events:none}
 .room-layer{position:absolute;inset:0;margin:0}
 .room-layer svg{display:block;width:100%;height:100%}
 .room [data-p],.room [data-s],.room [data-g] ellipse{transition:fill .45s ease,stroke .45s ease}
 .room .lights *{transition:opacity .45s ease}
 .tag-l,.tag-r{position:absolute;top:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;z-index:2}
 .tag-l{left:10px}.tag-r{right:10px}
-.divider{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;border:0;padding:0;cursor:ew-resize;z-index:3;box-shadow:0 0 0 1px rgba(0,0,0,.3)}
+.divider{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;border:0;padding:0;cursor:ew-resize;z-index:3;touch-action:none;-webkit-user-drag:none;outline-offset:3px;box-shadow:0 0 0 1px rgba(0,0,0,.3)}
 .divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:#222;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .stage-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#111}
 .stage-flow .room-layer{position:relative;aspect-ratio:1000/620}
@@ -69,3 +74,6 @@
   .bar-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .bar-group{flex:0 0 auto}
 }
+
+.divider::before{content:'';position:absolute;top:0;bottom:0;left:-22px;right:-22px}
+.divider:focus-visible span{outline:3px solid var(--focus)}

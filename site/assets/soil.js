@@ -43,7 +43,7 @@ function recipe() {
   for (const k of Object.keys(pct)) {
     if (!st.off.has(k)) continue;
     const share = pct[k]; delete pct[k];
-    const alt = D.ingredients[k].alts.find(x => !st.off.has(x));
+    const alt = D.ingredients[k].alts.find(x => !st.off.has(x) && !(a.avoid || []).includes(x));
     if (alt) { pct[alt] = (pct[alt] || 0) + share; notes.push(`No ${D.ingredients[k].short.toLowerCase()}? Its share goes to ${D.ingredients[alt].short.toLowerCase()}.`); }
     else { const rest = Object.keys(pct); const t = rest.reduce((x, y) => x + pct[y], 0); rest.forEach(r => pct[r] += share * pct[r] / t); notes.push(`No ${D.ingredients[k].short.toLowerCase()}, and none of its substitutes are checked, so its share is spread across the rest.`); }
   }
@@ -53,7 +53,7 @@ function recipe() {
   const list = Object.entries(pct).filter(([, v]) => v > 0.05).sort((x, y) => order.indexOf(x[0]) - order.indexOf(y[0]));
   return { list, notes, arch: a };
 }
-const plant = () => D.plants.find(p => p.slug === st.plant);
+const plant = () => (st.plant === 'custom' && st.cp) ? st.cp : D.plants.find(p => p.slug === st.plant);
 function frac(x) { // nearest 1/4
   const q = Math.round(x * 4) / 4; const w = Math.floor(q), f = q - w;
   const fs = { 0: '', 0.25: '¼', 0.5: '½', 0.75: '¾' }[f];
@@ -114,14 +114,15 @@ function render() {
   });
   // ingredient checklist (everything the base recipe + substitutes could use)
   const base = Object.keys(arch.parts);
-  const used = new Set([...base, ...base.flatMap(k => D.ingredients[k].alts.slice(0, 2))]);
+  const used = new Set([...base, ...base.flatMap(k => D.ingredients[k].alts.filter(x => !(arch.avoid || []).includes(x)).slice(0, 2))]);
   const have = $('#have'); have.innerHTML = '';
   [...used].forEach(k => have.insertAdjacentHTML('beforeend', `<label class="have-item"><input type="checkbox" data-k="${k}" ${st.off.has(k) ? '' : 'checked'}><span>${esc(D.ingredients[k].short)}</span></label>`));
   $$('#have input').forEach(cb => cb.addEventListener('change', () => { cb.checked ? st.off.delete(cb.dataset.k) : st.off.add(cb.dataset.k); render(); }));
   $('#adjust').innerHTML = notes.length ? notes.map(n => `<li>${esc(n)}</li>`).join('') : '<li>No adjustments. This is the base recipe.</li>';
   $('#care-water').textContent = arch.water; $('#care-ph').textContent = arch.ph; $('#care-pests').textContent = arch.pests;
   $('#care-tip').textContent = p.tip || ''; $('#care-tip').hidden = !p.tip;
-  $('#seo-link').href = `../soil-mix/${p.slug}/`; $('#seo-link').textContent = `Permanent page for ${p.name} soil mix`;
+  $('#seo-link').hidden = !!p.custom; if (!p.custom) { $('#seo-link').href = `../soil-mix/${p.slug}/`; $('#seo-link').textContent = `Permanent page for ${p.name} soil mix`; }
+  renderEst(p);
   // label
   const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
   $('#label').innerHTML = `<div class="lbl-top"><strong>${esc(p.name)}</strong><span>${esc(date)}</span></div><div class="lbl-mix">${esc(arch.name)}</div>
@@ -143,6 +144,7 @@ function render() {
 }
 function toQuery() {
   const q = new URLSearchParams({ plant: st.plant, pot: st.pot, shape: st.shape, mat: st.mat, hum: st.hum, unit: st.unit });
+  if (st.plant === 'custom' && st.cp) { q.set('name', st.cp.name); q.set('g', st.cp.archetype); if (st.cp.latin) q.set('latin', st.cp.latin); if (st.cp.why) q.set('why', st.cp.why); }
   if (st.pot === 'bulk') q.set('gal', st.gal); if (st.pot === 'custom') q.set('d', st.custom);
   if (st.off.size) q.set('skip', [...st.off].join(','));
   return q.toString();
@@ -150,6 +152,7 @@ function toQuery() {
 function fromQuery() {
   const q = new URLSearchParams(location.search);
   if (q.get('plant') && D.plants.some(p => p.slug === q.get('plant'))) st.plant = q.get('plant');
+  if (q.get('plant') === 'custom' && q.get('name') && D.archetypes[q.get('g')]) { st.plant = 'custom'; st.cp = makeCustom(q.get('name').slice(0, 60), q.get('g'), (q.get('latin') || '').slice(0, 80), (q.get('why') || 'picked').slice(0, 120)); }
   const pot = q.get('pot'); if (pot) st.pot = pot === 'bulk' || pot === 'custom' ? pot : (+pot || 6);
   if (q.get('d')) st.custom = Math.min(36, Math.max(2, +q.get('d') || 7));
   if (SHAPES[q.get('shape')]) st.shape = q.get('shape'); if (MATERIALS[q.get('mat')]) st.mat = q.get('mat');
@@ -166,22 +169,102 @@ function buildSearch() {
     const t = q.value.trim().toLowerCase();
     let list = D.plants.filter(p => (!st.family || p.family === st.family) && (!t || (p.name + ' ' + p.latin + ' ' + p.family).toLowerCase().includes(t)));
     if (!t && !st.family) { box.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-    box.innerHTML = list.length ? list.map((p, i) => `<li role="option" id="opt-${i}" data-slug="${p.slug}" aria-selected="false"><strong>${esc(p.name)}</strong> <span>${esc(p.latin)}</span></li>`).join('') : '<li class="none">No match. Try a family chip above.</li>';
+    box.innerHTML = (list.length ? list.map((p, i) => `<li role="option" id="opt-${i}" data-slug="${p.slug}" aria-selected="false"><strong>${esc(p.name)}</strong> <span>${esc(p.latin)}</span></li>`).join('') : '<li class="none">Not one of our profiled plants.</li>')
+      + (t.length > 1 ? `<li role="option" id="opt-own" class="own-opt" data-own="${esc(q.value.trim())}" aria-selected="false">＋ Get a mix for “${esc(q.value.trim())}” <span>(estimate by plant group)</span></li>` : '');
     box.hidden = false; q.setAttribute('aria-expanded', 'true'); idx = -1;
   };
-  const pick = (slug) => { st.plant = slug; st.off.clear(); box.hidden = true; q.setAttribute('aria-expanded', 'false'); st.family = null; render(); q.blur(); $('#recipe').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const pick = (slug) => { st.plant = slug; st.cp = null; st.off.clear(); box.hidden = true; q.setAttribute('aria-expanded', 'false'); st.family = null; render(); q.blur(); $('#recipe').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   q.addEventListener('input', show); q.addEventListener('focus', () => { if (q.value) show(); });
   q.addEventListener('keydown', (e) => {
     const opts = $$('li[role=option]', box);
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!opts.length) return; idx = (idx + (e.key === 'ArrowDown' ? 1 : -1) + opts.length) % opts.length; opts.forEach((o, i) => o.setAttribute('aria-selected', String(i === idx))); q.setAttribute('aria-activedescendant', opts[idx].id); opts[idx].scrollIntoView({ block: 'nearest' }); }
-    if (e.key === 'Enter') { e.preventDefault(); const o = opts[idx] || opts[0]; if (o) pick(o.dataset.slug); }
+    if (e.key === 'Enter') { e.preventDefault(); const o = opts[idx] || opts[0]; if (o) o.dataset.own !== undefined ? own(o.dataset.own) : pick(o.dataset.slug); }
     if (e.key === 'Escape') { box.hidden = true; }
   });
-  box.addEventListener('click', (e) => { const li = e.target.closest('li[data-slug]'); if (li) pick(li.dataset.slug); });
+  box.addEventListener('click', (e) => { const li = e.target.closest('li[data-slug]'); if (li) pick(li.dataset.slug); const o = e.target.closest('li[data-own]'); if (o) own(o.dataset.own); });
+  const own = (txt) => { box.hidden = true; q.setAttribute('aria-expanded', 'false'); q.blur(); lookupPlant(txt); };
   document.addEventListener('click', (e) => { if (!e.target.closest('.search')) box.hidden = true; });
   const chips = $('#fams');
   FAMILIES.forEach(f => chips.insertAdjacentHTML('beforeend', `<button class="chip fam-chip" data-f="${esc(f)}" aria-pressed="false">${esc(f)}</button>`));
   $$('.fam-chip').forEach(b => b.addEventListener('click', () => { st.family = st.family === b.dataset.f ? null : b.dataset.f; $$('.fam-chip').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f === st.family))); q.focus(); show(); }));
+}
+
+/* ---------- your own plant ---------- */
+const GROUPS = [
+  ['gritty', 'Succulent or cactus'], ['chunky-aroid', 'Aroid or climber'], ['fern', 'Fern'], ['orchid', 'Orchid or epiphyte'],
+  ['carnivorous', 'Carnivorous'], ['airy-moist', 'Thin-leaf tropical'], ['woody', 'Tree, shrub or ficus'],
+  ['arid-tropical', 'Tough & drought-proof'], ['everyday', 'Not sure: everyday mix'],
+];
+const GROUP_NAME = Object.fromEntries(GROUPS);
+let L = null;
+const loadLookup = () => L ? Promise.resolve(L) : fetch('lookup.json').then(r => r.json()).then(j => (L = j));
+const SMALL = new Set(['of', 'the', 'and', 'in', 'a', 'on', 'de', 'for']);
+const titleCase = (s) => s.replace(/\s+/g, ' ').trim().split(' ').map((w, i) => (i && SMALL.has(w.toLowerCase())) ? w.toLowerCase() : w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+function makeCustom(name, arch, latin, why) {
+  const g = (latin || '').split(/\s+/).filter(w => w !== '×' && w !== 'x')[0] || '';
+  const note = L && L.notes && L.notes[g.toLowerCase()];
+  return { slug: 'custom', custom: true, name: titleCase(name), latin: latin || '', archetype: arch, why, family: 'Your plant',
+    tip: note || `${GROUP_NAME[arch] || 'This group'} plants usually do well in this mix. Watch how fast the pot dries for the first few weeks and adjust.` };
+}
+function renderEst(p) {
+  const box = $('#est'); box.hidden = !p.custom; if (!p.custom) return;
+  const a = D.archetypes[p.archetype];
+  $('#est-why').innerHTML = `<strong>${esc(p.name)}</strong> isn't one of our ${D.plants.length} profiled plants. ${esc(p.why || '')} So it gets the <strong>${esc(a.name)}</strong>. Treat the amounts as a starting point, not a species-specific recipe.`;
+  $('#groups').innerHTML = GROUPS.map(([k, l]) => `<button class="chip" data-g="${k}" aria-pressed="${k === p.archetype}">${esc(l)}</button>`).join('');
+  $$('#groups button').forEach(b => b.addEventListener('click', () => {
+    st.cp = makeCustom(p.name, b.dataset.g, p.latin, `You picked "${GROUP_NAME[b.dataset.g]}".`); st.off.clear(); render();
+  }));
+}
+const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`"“”]/g, '').replace(/[^a-z×\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+async function gbif(name) {
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
+  const get = (u) => fetch(u, { signal: ctl.signal }).then(r => r.ok ? r.json() : null);
+  try {
+    const m = await get(`https://api.gbif.org/v1/species/match?kingdom=Plantae&name=${encodeURIComponent(name)}`);
+    if (m && m.matchType && m.matchType !== 'NONE' && m.kingdom === 'Plantae' && (m.genus || m.family)) return { genus: m.genus, family: m.family, sci: m.species || m.canonicalName || m.genus };
+    const v = await get(`https://api.gbif.org/v1/species/search?datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&qField=VERNACULAR&limit=5&q=${encodeURIComponent(name)}`);
+    const hit = v && (v.results || []).find(r => r.kingdom === 'Plantae' && (r.genus || r.family));
+    if (hit) return { genus: hit.genus, family: hit.family, sci: hit.species || hit.canonicalName || hit.genus };
+  } catch (e) { return { error: true }; } finally { clearTimeout(t); }
+  return null;
+}
+async function lookupPlant(raw) {
+  const name = String(raw || '').trim().slice(0, 60); if (name.length < 2) { toast('Type a plant name first'); return; }
+  const n = norm(name);
+  // 1) one of our profiled plants after all?
+  const known = D.plants.find(p => norm(p.name) === n || norm(p.latin) === n || norm(p.latin).startsWith(n + ' '));
+  if (known) { st.plant = known.slug; st.cp = null; st.off.clear(); render(); $('#recipe').scrollIntoView({ behavior: 'smooth', block: 'start' }); toast(`${known.name} is on our list`); return; }
+  const est = $('#est'); est.hidden = false; est.classList.add('loading'); $('#est-why').textContent = `Looking up ${name}…`; $('#groups').innerHTML = '';
+  try { await loadLookup(); } catch (e) { L = { genera: {}, families: {}, species: {}, common: {}, notes: {} }; }
+  const cn = L.common[n] || L.common[n.replace(/s$/, '')] || L.common[n.replace(/ plant$/, '')];
+  const sci = cn || name; const words = norm(sci).split(' ').filter(w => w !== '×' && w !== 'x');
+  const genus = words[0] || '', sp = words.slice(0, 2).join(' ');
+  let arch = null, why = '', latin = cn || '';
+  if (L.species[sp]) { arch = L.species[sp]; latin = latin || titleCase(sp).replace(/ (\S+)$/, (m, a) => ' ' + a.toLowerCase()); why = `We know ${latin} specifically.`; }
+  else if (L.genera[genus]) { arch = L.genera[genus]; latin = latin || (words.length > 1 ? titleCase(genus) + ' ' + words.slice(1).join(' ') : titleCase(genus)); why = `${cn ? `"${name}" is ${cn}. ` : ''}Its genus, ${titleCase(genus)}, belongs with the ${GROUP_NAME[arch].toLowerCase()} group.`; }
+  else {
+    $('#est-why').textContent = `Checking the GBIF plant database for ${name}…`;
+    const g = await gbif(cn || name);
+    if (g && !g.error) {
+      const gk = (g.genus || '').toLowerCase(), fk = (g.family || '').toLowerCase();
+      latin = g.sci || '';
+      if (L.genera[gk]) { arch = L.genera[gk]; why = `GBIF matched it to ${g.sci} (genus ${g.genus}), which belongs with the ${GROUP_NAME[arch].toLowerCase()} group.`; }
+      else if (L.families[fk]) { arch = L.families[fk]; why = `GBIF matched it to ${g.sci}, family ${g.family}. Most of that family does well in the ${GROUP_NAME[arch].toLowerCase()} group.`; }
+      else if (g.family) why = `GBIF matched it to ${g.sci} (family ${g.family}), but we don't have a group for that family yet.`;
+    } else if (g && g.error) why = `We couldn't reach the GBIF plant database just now.`;
+  }
+  est.classList.remove('loading');
+  if (!arch) {
+    st.pending = { name, latin };
+    $('#est-why').innerHTML = `${esc(why || `We couldn't place "${name}" in our table or in GBIF.`)} Pick the group that sounds closest and we'll build the mix:`;
+    $('#est-ask').hidden = true;
+    $('#groups').innerHTML = GROUPS.map(([k, l]) => `<button class="chip" data-g="${k}" aria-pressed="false">${esc(l)}</button>`).join('');
+    $$('#groups button').forEach(b => b.addEventListener('click', () => { $('#est-ask').hidden = false; st.plant = 'custom'; st.cp = makeCustom(name, b.dataset.g, latin, `You picked "${GROUP_NAME[b.dataset.g]}".`); st.off.clear(); render(); }));
+    return;
+  }
+  $('#est-ask').hidden = false;
+  st.plant = 'custom'; st.cp = makeCustom(name, arch, latin, why); st.off.clear(); render();
+  $('#own').open = false; $('#est').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 /* ---------- label export ---------- */
@@ -235,9 +318,11 @@ function bind() {
     try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch (e) { prompt('Copy this link:', url); }
   });
   $('#reset-have').addEventListener('click', () => { st.off.clear(); render(); });
+  $('#own-form').addEventListener('submit', (e) => { e.preventDefault(); lookupPlant($('#own-q').value); });
 }
 fetch('plants.json').then(r => r.json()).then(d => {
   D = d; $('#disclaimer').textContent = d.disclaimer;
+  if (new URLSearchParams(location.search).get('plant') === 'custom') loadLookup().catch(() => {}).finally(() => { if (st.cp) { st.cp = makeCustom(st.cp.name, st.cp.archetype, st.cp.latin, st.cp.why); render(); } });
   fromQuery(); $('#custom-d').value = st.custom; buildSearch(); bind(); textureTiles(); render();
   $('#plant-count').textContent = d.plants.length;
 }).catch(() => { $('#recipe').textContent = 'Could not load plant data. Please refresh.'; });

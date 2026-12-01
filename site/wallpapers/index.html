@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks</title>
-<meta name="description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<meta name="description" content="46 original pixel-art wallpapers (cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and more) that stay sharp at 4K, 1440p, ultrawide and phone sizes. Type a prompt to make your own, or pixelate a photo.">
 <link rel="canonical" href="https://theroundtable-byte.github.io/real-life-v2026/wallpapers/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nookworks">
 <meta property="og:title" content="Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks">
-<meta property="og:description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<meta property="og:description" content="46 original pixel-art wallpapers (cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and more) that stay sharp at 4K, 1440p, ultrawide and phone sizes. Type a prompt to make your own, or pixelate a photo.">
 <meta property="og:url" content="https://theroundtable-byte.github.io/real-life-v2026/wallpapers/">
 <meta property="og:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-wallpapers.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pixel Wallpapers: crisp 4K, ultrawide &amp; phone · Nookworks">
-<meta name="twitter:description" content="Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.">
+<meta name="twitter:description" content="46 original pixel-art wallpapers (cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and more) that stay sharp at 4K, 1440p, ultrawide and phone sizes. Type a prompt to make your own, or pixelate a photo.">
 <meta name="twitter:image" content="https://theroundtable-byte.github.io/real-life-v2026/assets/og/og-wallpapers.png">
 <meta name="theme-color" content="#0e0f13">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -26,8 +26,9 @@
 <header class="site-head"><div class="wrap"><a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 16 4l12 10v14H4z" fill="#2f6b4f"/><rect x="9" y="15" width="6" height="6" fill="#ffd166"/><rect x="9" y="15" width="3" height="3" fill="#f4a261"/><rect x="18" y="17" width="6" height="11" fill="#c96f4a"/><path d="M21 9c3 0 4 2 4 4-3 0-4-2-4-4z" fill="#8fd19e"/></svg><span>Nookworks</span></a><nav class="nav" aria-label="Main"><a href="../">Home</a><a href="../wallpapers/" aria-current="page">Wallpapers</a><a href="../soil/">Soil Mix</a><a href="../paint/">Paint &amp; Light</a></nav></div></header>
 <div class="drop-banner" role="note">
   <div class="wrap">
-    <span class="drop-pill">Drop 001</span>
-    <span><strong id="drop-count">15</strong> new wallpapers · Nov 30, 2026</span>
+    <span class="drop-pill">Drop 002</span>
+    <span><strong id="drop-new">31</strong> new · <strong id="drop-count">46</strong> wallpapers total · Nov 30, 2026</span>
+    <a href="#make">Make your own</a>
     <a href="#changelog">Changelog</a>
     <a href="feed.xml" class="rss"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M2 2a12 12 0 0 1 12 12h-2.5A9.5 9.5 0 0 0 2 4.5zm0 5a7 7 0 0 1 7 7H6.5A4.5 4.5 0 0 0 2 9.5zM3.5 11a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3" fill="currentColor"/></svg>RSS feed</a>
   </div>
@@ -37,6 +38,51 @@
     <h1>Pixel wallpapers that stay sharp</h1>
     <p class="muted">Each wallpaper is drawn on a small canvas and scaled up in whole steps, so every pixel stays a crisp square. Preview it under your dock, taskbar or lock-screen clock before you download. No ads, no sign-up, no waiting.</p>
   </section>
+  <section id="make" class="wrap make" aria-labelledby="make-h">
+    <div class="make-card">
+      <div class="make-left">
+        <h2 id="make-h">Make your own pixel wallpaper <span class="new-pill">New</span></h2>
+        <p class="muted">Describe anything, like cars, flowers, anime-style scenes or a TV-night vibe, and get back a crisp pixel wallpaper. Or pixelate one of your own photos.</p>
+        <div id="make-tabs" class="seg make-tabs" role="tablist" aria-label="Source">
+          <button role="tab" data-v="ai" aria-selected="true" aria-pressed="true">✨ Describe it</button><button role="tab" data-v="photo" aria-selected="false" aria-pressed="false">🖼️ Your photo</button>
+        </div>
+        <div id="pane-ai">
+          <form id="gen-form" class="gen-form" autocomplete="off">
+            <label for="gen-q" class="sr-only">Describe your wallpaper</label>
+            <input id="gen-q" type="text" maxlength="120" placeholder="e.g. red sports car on a neon city street" enterkeyhint="go">
+            <button id="gen-go" class="btn primary" type="submit">Generate</button>
+          </form>
+          <div id="gen-ideas" class="ideas" aria-label="Ideas"></div>
+        </div>
+        <div id="pane-photo" hidden>
+          <label class="btn upload" for="up-file"><span aria-hidden="true">⬆</span> Choose a photo</label>
+          <input id="up-file" class="sr-only" type="file" accept="image/*">
+          <p class="small muted">Your photo stays on your device. It's pixelated right here in your browser and never uploaded anywhere.</p>
+        </div>
+        <div class="make-opts">
+          <div class="opt"><span class="opt-l">Screen</span><div id="gen-size" class="seg" role="group" aria-label="Screen"><button data-v="desktop" aria-pressed="true">Desktop</button><button data-v="mobile" aria-pressed="false">Phone</button><button data-v="ultrawide" aria-pressed="false">Ultrawide</button></div></div>
+          <div class="opt"><span class="opt-l">Pixels</span><div id="gen-detail" class="seg" role="group" aria-label="Pixel size"><button data-v="2" aria-pressed="false">Chunky</button><button data-v="1" aria-pressed="true">Standard</button></div></div>
+          <div class="opt opt-pal"><span class="opt-l">Palette</span><div id="gen-pal" class="pals" role="group" aria-label="Palette"></div></div>
+          <label class="opt oled-opt"><input id="gen-oled" type="checkbox"> Snap near-blacks to true #000000 (OLED)</label>
+        </div>
+      </div>
+      <div class="make-right">
+        <div id="gen-stage" class="gen-stage desktop" aria-live="polite">
+          <div id="gen-empty" class="gen-empty"><span aria-hidden="true">▦</span><p>Your pixel wallpaper shows up here.</p></div>
+          <canvas id="gen-canvas" hidden aria-label="Your generated pixel wallpaper"></canvas>
+          <div id="gen-busy" class="gen-busy" hidden><i></i><p id="gen-busy-t">Painting pixels…</p></div>
+          <span id="gen-badge" class="gen-badge" hidden>AI-generated</span>
+        </div>
+        <p id="gen-status" class="gen-status small" role="status"></p>
+        <div class="gen-actions">
+          <button id="gen-open" class="btn primary" disabled>Preview on my screen &amp; download</button>
+          <button id="gen-again" class="btn" disabled>Try another</button>
+        </div>
+        <p class="small muted gen-fine">The "Describe it" pictures come from the free <a href="https://pollinations.ai" target="_blank" rel="noopener">Pollinations.ai</a> image service. There's no account and no key, and it allows about one picture every 45 seconds. Pictures are <strong>AI-generated</strong>, so expect the odd glitch, plus a small Pollinations mark in one corner. Your prompt is sent to Pollinations, so leave out personal info. Please describe original things: no real people, no copyrighted characters and no brand logos. Explicit requests are blocked.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="wrap" aria-labelledby="col-h">
     <h2 id="col-h" class="kicker">Collections</h2>
     <div id="collections" class="collections"></div>
@@ -45,7 +91,7 @@
   <div class="filterbar" role="search" aria-label="Filter wallpapers">
     <div class="wrap fb-row">
       <label class="sr-only" for="q">Search wallpapers</label>
-      <input id="q" type="search" placeholder="Search: rain, cat, #000000, neon…" autocomplete="off">
+      <input id="q" type="search" placeholder="Search: car, cat, ramen, anime, #000000…" autocomplete="off">
       <div id="device" class="seg" role="group" aria-label="Device">
         <button data-v="all" aria-pressed="true">All</button>
         <button data-v="desktop" aria-pressed="false">Desktop</button>
@@ -57,7 +103,7 @@
       <div id="swatches" class="swatches" role="group" aria-label="Main color"></div>
     </div>
     <div class="wrap fb-row fb-row2">
-      <div id="moods" class="moods" role="group" aria-label="Mood"></div>
+      <div id="moods" class="moods" role="group" aria-label="Category"></div>
       <span id="count" class="muted count" aria-live="polite"></span>
       <button id="clear" class="btn small" hidden>Clear filters</button>
     </div>
@@ -71,6 +117,7 @@
   <section id="changelog" class="wrap changelog" aria-labelledby="cl-h">
     <h2 id="cl-h">Changelog</h2>
     <ol>
+      <li><strong>Drop 002 · Nov 30, 2026</strong>: The everything mix. 31 new wallpapers bring the total to 46, sorted into 15 categories: Cars, Plants &amp; Flowers, Animals, Food, Landscapes, Cities, Space, Ocean, Sports, Music, Retro Tech &amp; Gaming, Anime Style, TV Style, Cozy and Minimal &amp; OLED. It adds 3 more true-black OLED pieces and 2 more ultrawides, plus new Road Trip, Player One and Anime &amp; TV Nights collections. Also new: <a href="#make">Make your own</a>, which turns a prompt or your own photo into a pixel wallpaper.</li>
       <li><strong>Drop 001 · Nov 30, 2026</strong>: The first 15 wallpapers. There are 4 Setup Packs (desktop + phone), 4 true-black OLED pieces and 3 ultrawide scenes, grouped into Late Night Rain Vol. 1, Warm Lamps &amp; Wood, True Black, Far Out and Open Air.</li>
     </ol>
     <p class="muted">New drops show up here and in the <a href="feed.xml">RSS feed</a>.</p>
@@ -149,6 +196,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <footer class="site-foot"><div class="wrap"><span>Nookworks: little tools for the spaces you live in. No ads, no accounts, no tracking.</span><span><a href="../wallpapers/feed.xml">Wallpaper RSS</a> · <a href="../soil-mix/">Soil mix by plant</a> · <a href="../sitemap.xml">Sitemap</a></span></div></footer>
-<script src="../assets/wallpapers.js" defer></script>
+<script src="../assets/wallpapers.js" defer></script><script src="../assets/pixelgen.js" defer></script>
 </body>
 </html>

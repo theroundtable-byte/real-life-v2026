@@ -122,3 +122,54 @@ body.drawer-open{overflow:hidden}
   .wp-badges{opacity:1;transform:none}
   .wp-badges .badge:nth-child(n+3){display:none}
 }
+
+/* category chips */
+.moods .chip .n{font-size:11px;opacity:.6;font-weight:700;margin-left:2px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* make your own */
+.make{padding-top:16px;padding-bottom:8px}
+.make-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--surface));border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.make h2{margin:0 0 6px;font-size:clamp(20px,2.6vw,26px);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.make-left>p{margin:0 0 12px}
+.new-pill{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#ffd166;color:#1a1300;padding:3px 8px;border-radius:999px}
+.make-tabs{margin-bottom:12px}
+.gen-form{display:flex;gap:8px}
+.gen-form input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);min-height:46px}
+.gen-form .btn{min-width:110px;min-height:46px}
+.ideas{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.ideas .chip{font-size:12.5px;min-height:30px;padding:4px 10px;font-weight:500}
+.upload{min-height:46px;padding:10px 20px;cursor:pointer}
+#up-file:focus-visible+*,.upload:focus-within{outline:3px solid var(--focus)}
+.make-opts{display:grid;gap:10px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.opt{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.opt-l{font-size:13px;font-weight:700;color:var(--muted);width:56px}
+.pals{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0}
+.pal{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:6px 8px;font:600 12px/1.1 var(--font);cursor:pointer}
+.pal[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.pal-sw{display:flex;height:10px;border-radius:3px;overflow:hidden}.pal-sw i{width:8px;height:10px;display:block}
+.oled-opt{font-size:14px;cursor:pointer}.oled-opt input{width:18px;height:18px;accent-color:var(--accent)}
+.make-right{display:flex;flex-direction:column;gap:10px;min-width:0}
+.gen-stage{position:relative;border-radius:12px;overflow:hidden;background:repeating-conic-gradient(#1b1d25 0 25%,#16181f 0 50%) 0 0/24px 24px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin:0 auto;width:100%}
+.gen-stage.desktop{aspect-ratio:16/9}.gen-stage.ultrawide{aspect-ratio:430/180}
+.gen-stage.mobile{aspect-ratio:180/390;width:auto;height:min(460px,70vh);max-width:100%}
+.gen-stage canvas{width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;display:block;object-fit:contain}
+.gen-empty{text-align:center;color:var(--muted);padding:16px}.gen-empty span{font-size:34px;display:block;opacity:.5}.gen-empty p{margin:4px 0 0;font-size:14px}
+.gen-busy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(10,12,18,.55);color:#fff;font-weight:600}
+.gen-busy i{width:28px;height:28px;background:var(--accent);animation:pix 1s steps(4) infinite;box-shadow:32px 0 0 #ffd166,-32px 0 0 #e45aa6}
+@keyframes pix{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+.gen-badge{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;letter-spacing:.03em}
+.gen-status{margin:0;min-height:1.4em}
+.gen-status[data-kind="warn"]{color:#ffb86b}
+.gen-status[data-kind="ok"]{color:var(--accent)}
+.gen-actions{display:flex;gap:8px;flex-wrap:wrap}
+.gen-fine{margin:0;line-height:1.45}
+@media (max-width:860px){
+  .make-card{grid-template-columns:1fr;padding:16px;gap:16px}
+  .gen-form{flex-direction:row}
+  .gen-form .btn{min-width:96px}
+  .ideas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.ideas .chip{flex:0 0 auto}
+  .pals{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px}.pal{flex:0 0 auto}
+  .gen-actions .btn{flex:1 1 auto}
+  .gen-stage.mobile{height:min(420px,60vh)}
+}

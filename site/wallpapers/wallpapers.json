@@ -1,10 +1,24 @@
 {
  "drop": {
-  "id": "drop-001",
-  "title": "Drop 001",
+  "id": "drop-002",
+  "title": "Drop 002",
   "date": "2026-11-30",
-  "summary": "The launch set: 15 wallpapers across rain, cozy rooms, true black, retro sci-fi and the outdoors."
+  "summary": "The everything mix: 31 new wallpapers of cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and TV-style scenes."
  },
+ "drops": [
+  {
+   "id": "drop-001",
+   "title": "Drop 001",
+   "date": "2026-11-30",
+   "summary": "The launch set: 15 wallpapers of rain, cozy rooms, true black, retro sci-fi and the outdoors."
+  },
+  {
+   "id": "drop-002",
+   "title": "Drop 002",
+   "date": "2026-11-30",
+   "summary": "The everything mix: 31 new wallpapers of cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and TV-style scenes."
+  }
+ ],
  "collections": [
   {
    "id": "late-night-rain",
@@ -36,7 +50,10 @@
     "lone-moon",
     "lone-moon-mobile",
     "aurora-ridge",
-    "constellation"
+    "constellation",
+    "moon-cat-mobile",
+    "astronaut-drift-mobile",
+    "nebula-spiral"
    ]
   },
   {
@@ -56,6 +73,41 @@
     "pine-lake-morning",
     "pine-lake-morning-mobile",
     "desert-mesa"
+   ]
+  },
+  {
+   "id": "road-trip",
+   "title": "Road Trip",
+   "blurb": "Coastal switchbacks, a camper van and back roads.",
+   "ids": [
+    "sunset-coupe",
+    "camper-cove-mobile",
+    "autumn-road",
+    "desert-mesa",
+    "neon-garage"
+   ]
+  },
+  {
+   "id": "player-one",
+   "title": "Player One",
+   "blurb": "CRTs, arcades and handhelds.",
+   "ids": [
+    "crt-bedroom",
+    "arcade-row",
+    "handheld-desk-mobile",
+    "synth-sunset"
+   ]
+  },
+  {
+   "id": "anime-tv",
+   "title": "Anime & TV Nights",
+   "blurb": "Original anime-style and retro-TV-style scenes.",
+   "ids": [
+    "anime-platform",
+    "anime-summer-ride-mobile",
+    "mecha-hangar",
+    "sitcom-set",
+    "starship-bridge"
    ]
   }
  ],
@@ -175,6 +227,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cities",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -291,6 +344,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cities",
    "process": "AI-generated base image, area-averaged down to 180x390, reduced to 20 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -408,6 +462,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cities",
    "process": "AI-generated base image, area-averaged down to 430x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -526,6 +581,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cozy",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -642,6 +698,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cozy",
    "process": "AI-generated base image, area-averaged down to 180x390, reduced to 20 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -751,6 +808,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Cozy",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -810,6 +868,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Minimal & OLED",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 6 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
   },
   {
@@ -868,6 +927,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Minimal & OLED",
    "process": "AI-generated base image, area-averaged down to 180x390, reduced to 6 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
   },
   {
@@ -936,6 +996,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Minimal & OLED",
    "process": "AI-generated base image, area-averaged down to 430x180, reduced to 8 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
   },
   {
@@ -982,6 +1043,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Minimal & OLED",
    "process": "AI-generated base image, area-averaged down to 180x390, reduced to 3 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
   },
   {
@@ -1108,6 +1170,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Space",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 22 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -1200,6 +1263,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Retro Tech & Gaming",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 14 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -1326,6 +1390,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Landscapes",
    "process": "AI-generated base image, area-averaged down to 320x180, reduced to 22 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -1451,6 +1516,7 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Landscapes",
    "process": "AI-generated base image, area-averaged down to 180x390, reduced to 22 colors with no dithering, stray pixels cleaned up."
   },
   {
@@ -1560,7 +1626,3191 @@
    ],
    "drop": "drop-001",
    "added": "2026-11-30",
+   "category": "Landscapes",
    "process": "AI-generated base image, area-averaged down to 430x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "sunset-coupe",
+   "title": "Sunset Coupe",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#332e3c",
+     "share": 0.1071
+    },
+    {
+     "hex": "#5e2e74",
+     "share": 0.1047
+    },
+    {
+     "hex": "#252539",
+     "share": 0.0949
+    },
+    {
+     "hex": "#f35a44",
+     "share": 0.0856
+    },
+    {
+     "hex": "#ae376c",
+     "share": 0.071
+    },
+    {
+     "hex": "#403544",
+     "share": 0.0703
+    },
+    {
+     "hex": "#141531",
+     "share": 0.0633
+    },
+    {
+     "hex": "#d34359",
+     "share": 0.0612
+    },
+    {
+     "hex": "#0b0e0e",
+     "share": 0.0553
+    },
+    {
+     "hex": "#843473",
+     "share": 0.0526
+    },
+    {
+     "hex": "#26251b",
+     "share": 0.0486
+    },
+    {
+     "hex": "#fa7d3d",
+     "share": 0.0436
+    },
+    {
+     "hex": "#393984",
+     "share": 0.0278
+    },
+    {
+     "hex": "#504825",
+     "share": 0.0229
+    },
+    {
+     "hex": "#52070e",
+     "share": 0.0224
+    },
+    {
+     "hex": "#6b4b4a",
+     "share": 0.0181
+    },
+    {
+     "hex": "#9d5f35",
+     "share": 0.0143
+    },
+    {
+     "hex": "#9f151f",
+     "share": 0.014
+    },
+    {
+     "hex": "#fca94b",
+     "share": 0.0112
+    },
+    {
+     "hex": "#998384",
+     "share": 0.011
+    }
+   ],
+   "colorFamilies": [
+    "neutral",
+    "red",
+    "blue",
+    "pink"
+   ],
+   "tags": [
+    "cars",
+    "sunset",
+    "coast",
+    "road"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 20,
+   "pairId": null,
+   "note": "A generic red coupe (no badges) on a coastal switchback. The sun sits right of center, so it stays clear of desktop icons.",
+   "src": "masters/sunset-coupe.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Cars",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 20 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "neon-garage",
+   "title": "Neon Garage",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#211924",
+     "share": 0.1576
+    },
+    {
+     "hex": "#18121c",
+     "share": 0.1481
+    },
+    {
+     "hex": "#0d0d17",
+     "share": 0.1459
+    },
+    {
+     "hex": "#020208",
+     "share": 0.0962
+    },
+    {
+     "hex": "#060811",
+     "share": 0.0934
+    },
+    {
+     "hex": "#282430",
+     "share": 0.0794
+    },
+    {
+     "hex": "#0b1d2d",
+     "share": 0.067
+    },
+    {
+     "hex": "#401b31",
+     "share": 0.0545
+    },
+    {
+     "hex": "#123b46",
+     "share": 0.0377
+    },
+    {
+     "hex": "#682348",
+     "share": 0.0243
+    },
+    {
+     "hex": "#41384a",
+     "share": 0.0222
+    },
+    {
+     "hex": "#135f6b",
+     "share": 0.0207
+    },
+    {
+     "hex": "#a23068",
+     "share": 0.0155
+    },
+    {
+     "hex": "#158e9a",
+     "share": 0.0123
+    },
+    {
+     "hex": "#dd4a93",
+     "share": 0.0101
+    },
+    {
+     "hex": "#79687a",
+     "share": 0.0061
+    },
+    {
+     "hex": "#29c6d0",
+     "share": 0.0055
+    },
+    {
+     "hex": "#d3d3e4",
+     "share": 0.0038
+    }
+   ],
+   "colorFamilies": [
+    "purple",
+    "blue",
+    "black",
+    "neutral"
+   ],
+   "tags": [
+    "cars",
+    "neon",
+    "night",
+    "garage"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A no-name 70s muscle car under pink and teal tube lights. The wet floor doubles the neon.",
+   "src": "masters/neon-garage.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Cars",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "camper-cove-mobile",
+   "title": "Camper Cove (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#b8dfda",
+     "share": 0.1628
+    },
+    {
+     "hex": "#bfe4dc",
+     "share": 0.0955
+    },
+    {
+     "hex": "#fdefd0",
+     "share": 0.0846
+    },
+    {
+     "hex": "#4b5531",
+     "share": 0.0684
+    },
+    {
+     "hex": "#d2ac72",
+     "share": 0.0618
+    },
+    {
+     "hex": "#7c7937",
+     "share": 0.0597
+    },
+    {
+     "hex": "#a68f56",
+     "share": 0.0593
+    },
+    {
+     "hex": "#cae8dd",
+     "share": 0.0569
+    },
+    {
+     "hex": "#f8dfbd",
+     "share": 0.0544
+    },
+    {
+     "hex": "#a6b7a2",
+     "share": 0.0499
+    },
+    {
+     "hex": "#686c5f",
+     "share": 0.0499
+    },
+    {
+     "hex": "#839c85",
+     "share": 0.0457
+    },
+    {
+     "hex": "#e1cbb1",
+     "share": 0.0388
+    },
+    {
+     "hex": "#21331d",
+     "share": 0.0296
+    },
+    {
+     "hex": "#6dc6c4",
+     "share": 0.0273
+    },
+    {
+     "hex": "#8bd1cd",
+     "share": 0.0237
+    },
+    {
+     "hex": "#4cb7b5",
+     "share": 0.0217
+    },
+    {
+     "hex": "#f4f6eb",
+     "share": 0.0099
+    }
+   ],
+   "colorFamilies": [
+    "teal",
+    "yellow",
+    "neutral",
+    "green"
+   ],
+   "tags": [
+    "cars",
+    "van",
+    "ocean",
+    "road trip"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A mint camper van above a turquoise cove. Lots of open sky up top for the clock.",
+   "src": "masters/camper-cove-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Cars",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "sunflower-field",
+   "title": "Sunflower Field",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#007ae7",
+     "share": 0.1373
+    },
+    {
+     "hex": "#f3c40d",
+     "share": 0.1048
+    },
+    {
+     "hex": "#0f5123",
+     "share": 0.0882
+    },
+    {
+     "hex": "#3ebefd",
+     "share": 0.0792
+    },
+    {
+     "hex": "#f8fbf4",
+     "share": 0.0772
+    },
+    {
+     "hex": "#44791b",
+     "share": 0.0752
+    },
+    {
+     "hex": "#bddef3",
+     "share": 0.0699
+    },
+    {
+     "hex": "#d09d0a",
+     "share": 0.0646
+    },
+    {
+     "hex": "#099bf9",
+     "share": 0.0603
+    },
+    {
+     "hex": "#52310e",
+     "share": 0.0547
+    },
+    {
+     "hex": "#8e7c0d",
+     "share": 0.0434
+    },
+    {
+     "hex": "#95d2f2",
+     "share": 0.0432
+    },
+    {
+     "hex": "#86ac29",
+     "share": 0.0424
+    },
+    {
+     "hex": "#69a953",
+     "share": 0.025
+    },
+    {
+     "hex": "#31885e",
+     "share": 0.0209
+    },
+    {
+     "hex": "#53a998",
+     "share": 0.0137
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "green",
+    "yellow",
+    "neutral"
+   ],
+   "tags": [
+    "flowers",
+    "summer",
+    "farm",
+    "sunny"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "Bright and cheerful: big sunflowers, puffy clouds and a tiny red barn.",
+   "src": "masters/sunflower-field.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Plants & Flowers",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "cherry-blossom-mobile",
+   "title": "Cherry Blossom Path (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#b0cee8",
+     "share": 0.1398
+    },
+    {
+     "hex": "#cee2ef",
+     "share": 0.0806
+    },
+    {
+     "hex": "#e9c0c2",
+     "share": 0.0787
+    },
+    {
+     "hex": "#544f4a",
+     "share": 0.0751
+    },
+    {
+     "hex": "#e398ac",
+     "share": 0.0666
+    },
+    {
+     "hex": "#837b88",
+     "share": 0.0644
+    },
+    {
+     "hex": "#999e9e",
+     "share": 0.0618
+    },
+    {
+     "hex": "#c1dcee",
+     "share": 0.0612
+    },
+    {
+     "hex": "#655e6d",
+     "share": 0.0603
+    },
+    {
+     "hex": "#fadbdf",
+     "share": 0.0578
+    },
+    {
+     "hex": "#41323a",
+     "share": 0.0575
+    },
+    {
+     "hex": "#cd7b95",
+     "share": 0.0528
+    },
+    {
+     "hex": "#c4b0ab",
+     "share": 0.0513
+    },
+    {
+     "hex": "#9da166",
+     "share": 0.0385
+    },
+    {
+     "hex": "#757c4d",
+     "share": 0.0353
+    },
+    {
+     "hex": "#aac3cd",
+     "share": 0.0184
+    }
+   ],
+   "colorFamilies": [
+    "neutral",
+    "blue",
+    "red"
+   ],
+   "tags": [
+    "flowers",
+    "spring",
+    "pink",
+    "calm"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "Blossom branches frame the top, and the path leads your eye down past the widgets.",
+   "src": "masters/cherry-blossom-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Plants & Flowers",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "greenhouse",
+   "title": "Sunny Greenhouse",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#11330f",
+     "share": 0.1036
+    },
+    {
+     "hex": "#0c1607",
+     "share": 0.085
+    },
+    {
+     "hex": "#274a12",
+     "share": 0.0846
+    },
+    {
+     "hex": "#406219",
+     "share": 0.0645
+    },
+    {
+     "hex": "#716e50",
+     "share": 0.0637
+    },
+    {
+     "hex": "#f2e4a4",
+     "share": 0.0631
+    },
+    {
+     "hex": "#8f8c61",
+     "share": 0.0622
+    },
+    {
+     "hex": "#d4ca87",
+     "share": 0.0612
+    },
+    {
+     "hex": "#b1ac71",
+     "share": 0.06
+    },
+    {
+     "hex": "#54553e",
+     "share": 0.0568
+    },
+    {
+     "hex": "#572d0d",
+     "share": 0.0544
+    },
+    {
+     "hex": "#f9f5d0",
+     "share": 0.0514
+    },
+    {
+     "hex": "#301d08",
+     "share": 0.0495
+    },
+    {
+     "hex": "#353a2c",
+     "share": 0.0412
+    },
+    {
+     "hex": "#617d22",
+     "share": 0.0353
+    },
+    {
+     "hex": "#8e9b31",
+     "share": 0.0239
+    },
+    {
+     "hex": "#8e4a19",
+     "share": 0.0213
+    },
+    {
+     "hex": "#c4bc47",
+     "share": 0.0185
+    }
+   ],
+   "colorFamilies": [
+    "yellow",
+    "green",
+    "neutral",
+    "orange"
+   ],
+   "tags": [
+    "plants",
+    "houseplants",
+    "green",
+    "sunny"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Monstera, ferns, pothos and cacti in afternoon light. Plant-shelf goals.",
+   "src": "masters/greenhouse.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Plants & Flowers",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "snow-fox",
+   "title": "Snow Fox",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#2e4191",
+     "share": 0.1447
+    },
+    {
+     "hex": "#485bb6",
+     "share": 0.1058
+    },
+    {
+     "hex": "#3a4fa6",
+     "share": 0.1034
+    },
+    {
+     "hex": "#0a2051",
+     "share": 0.1023
+    },
+    {
+     "hex": "#5968c3",
+     "share": 0.0884
+    },
+    {
+     "hex": "#7678ce",
+     "share": 0.0817
+    },
+    {
+     "hex": "#1e3172",
+     "share": 0.0714
+    },
+    {
+     "hex": "#0c142e",
+     "share": 0.0619
+    },
+    {
+     "hex": "#9891cf",
+     "share": 0.0552
+    },
+    {
+     "hex": "#50537d",
+     "share": 0.0493
+    },
+    {
+     "hex": "#2e3154",
+     "share": 0.0428
+    },
+    {
+     "hex": "#c1b7d5",
+     "share": 0.0327
+    },
+    {
+     "hex": "#74729a",
+     "share": 0.0323
+    },
+    {
+     "hex": "#913512",
+     "share": 0.0281
+    }
+   ],
+   "colorFamilies": [
+    "blue"
+   ],
+   "tags": [
+    "animals",
+    "fox",
+    "winter",
+    "snow"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 14,
+   "pairId": null,
+   "note": "A red fox in a birch forest at blue hour, with one warm cabin window glowing.",
+   "src": "masters/snow-fox.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Animals",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 14 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "moon-cat-mobile",
+   "title": "Moon Cat (Phone)",
+   "aspect": "mobile",
+   "isOled": true,
+   "trueBlackShare": 0.912,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.9116
+    },
+    {
+     "hex": "#f2e4c1",
+     "share": 0.026
+    },
+    {
+     "hex": "#c9bba1",
+     "share": 0.0226
+    },
+    {
+     "hex": "#d57216",
+     "share": 0.0103
+    },
+    {
+     "hex": "#632f08",
+     "share": 0.0101
+    },
+    {
+     "hex": "#2f2f2f",
+     "share": 0.0099
+    },
+    {
+     "hex": "#958d7f",
+     "share": 0.0094
+    }
+   ],
+   "colorFamilies": [
+    "black"
+   ],
+   "tags": [
+    "animals",
+    "cat",
+    "moon",
+    "oled",
+    "minimal"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 7,
+   "pairId": null,
+   "note": "A rooftop cat watching a full moon on near-total true black.",
+   "src": "masters/moon-cat-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Animals",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 7 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "koi-pond-mobile",
+   "title": "Koi Pond (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#012e3d",
+     "share": 0.1957
+    },
+    {
+     "hex": "#013140",
+     "share": 0.1047
+    },
+    {
+     "hex": "#3d732b",
+     "share": 0.0896
+    },
+    {
+     "hex": "#012937",
+     "share": 0.0885
+    },
+    {
+     "hex": "#043746",
+     "share": 0.0662
+    },
+    {
+     "hex": "#08404f",
+     "share": 0.0642
+    },
+    {
+     "hex": "#528430",
+     "share": 0.0634
+    },
+    {
+     "hex": "#265f28",
+     "share": 0.0599
+    },
+    {
+     "hex": "#032225",
+     "share": 0.0472
+    },
+    {
+     "hex": "#cc4311",
+     "share": 0.0467
+    },
+    {
+     "hex": "#13505c",
+     "share": 0.0391
+    },
+    {
+     "hex": "#d4988c",
+     "share": 0.0327
+    },
+    {
+     "hex": "#144224",
+     "share": 0.0292
+    },
+    {
+     "hex": "#bf4f69",
+     "share": 0.027
+    },
+    {
+     "hex": "#efd7c1",
+     "share": 0.0251
+    },
+    {
+     "hex": "#769842",
+     "share": 0.021
+    }
+   ],
+   "colorFamilies": [
+    "teal",
+    "blue",
+    "green",
+    "orange"
+   ],
+   "tags": [
+    "animals",
+    "fish",
+    "pond",
+    "calm"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "Top-down koi and lily pads. A busy pattern that looks good behind app icons.",
+   "src": "masters/koi-pond-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Animals",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "ramen-stall",
+   "title": "Rainy Night Ramen",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#051327",
+     "share": 0.1269
+    },
+    {
+     "hex": "#110d0a",
+     "share": 0.1221
+    },
+    {
+     "hex": "#040d19",
+     "share": 0.1018
+    },
+    {
+     "hex": "#050608",
+     "share": 0.1012
+    },
+    {
+     "hex": "#1d1610",
+     "share": 0.0998
+    },
+    {
+     "hex": "#081c37",
+     "share": 0.0725
+    },
+    {
+     "hex": "#0e274c",
+     "share": 0.0606
+    },
+    {
+     "hex": "#321b0d",
+     "share": 0.0521
+    },
+    {
+     "hex": "#322d26",
+     "share": 0.0465
+    },
+    {
+     "hex": "#544439",
+     "share": 0.0412
+    },
+    {
+     "hex": "#532811",
+     "share": 0.0314
+    },
+    {
+     "hex": "#816049",
+     "share": 0.0291
+    },
+    {
+     "hex": "#bd8152",
+     "share": 0.0262
+    },
+    {
+     "hex": "#eaaa68",
+     "share": 0.026
+    },
+    {
+     "hex": "#823511",
+     "share": 0.0232
+    },
+    {
+     "hex": "#b34918",
+     "share": 0.0185
+    },
+    {
+     "hex": "#e9611b",
+     "share": 0.012
+    },
+    {
+     "hex": "#24436b",
+     "share": 0.0089
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "black",
+    "blue"
+   ],
+   "tags": [
+    "food",
+    "ramen",
+    "rainy night",
+    "cozy"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A steaming bowl at a lantern-lit stall while it pours outside.",
+   "src": "masters/ramen-stall.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Food",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "bakery-window",
+   "title": "Bakery Window",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#5e3014",
+     "share": 0.0907
+    },
+    {
+     "hex": "#271a0b",
+     "share": 0.0737
+    },
+    {
+     "hex": "#6a524e",
+     "share": 0.0733
+    },
+    {
+     "hex": "#41210c",
+     "share": 0.0662
+    },
+    {
+     "hex": "#dbad7d",
+     "share": 0.0659
+    },
+    {
+     "hex": "#834518",
+     "share": 0.0648
+    },
+    {
+     "hex": "#af8977",
+     "share": 0.0642
+    },
+    {
+     "hex": "#f8d7a1",
+     "share": 0.063
+    },
+    {
+     "hex": "#604f2b",
+     "share": 0.0559
+    },
+    {
+     "hex": "#af4122",
+     "share": 0.0535
+    },
+    {
+     "hex": "#4b3c3f",
+     "share": 0.053
+    },
+    {
+     "hex": "#846765",
+     "share": 0.0529
+    },
+    {
+     "hex": "#c37a35",
+     "share": 0.0476
+    },
+    {
+     "hex": "#38351f",
+     "share": 0.0465
+    },
+    {
+     "hex": "#9a6738",
+     "share": 0.0445
+    },
+    {
+     "hex": "#d2975a",
+     "share": 0.0379
+    },
+    {
+     "hex": "#882418",
+     "share": 0.0362
+    },
+    {
+     "hex": "#898c27",
+     "share": 0.0103
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "neutral",
+    "yellow",
+    "red"
+   ],
+   "tags": [
+    "food",
+    "bakery",
+    "morning",
+    "warm"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Croissants, cinnamon rolls and a strawberry cake behind the glass.",
+   "src": "masters/bakery-window.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Food",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "jungle-falls",
+   "title": "Jungle Falls",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#0e291d",
+     "share": 0.1253
+    },
+    {
+     "hex": "#07120c",
+     "share": 0.1135
+    },
+    {
+     "hex": "#2f323c",
+     "share": 0.0875
+    },
+    {
+     "hex": "#0b3f44",
+     "share": 0.0872
+    },
+    {
+     "hex": "#214717",
+     "share": 0.0791
+    },
+    {
+     "hex": "#1f5e75",
+     "share": 0.0603
+    },
+    {
+     "hex": "#446a1d",
+     "share": 0.0539
+    },
+    {
+     "hex": "#698c35",
+     "share": 0.0537
+    },
+    {
+     "hex": "#95abd2",
+     "share": 0.0534
+    },
+    {
+     "hex": "#d1dff0",
+     "share": 0.0434
+    },
+    {
+     "hex": "#574d56",
+     "share": 0.0424
+    },
+    {
+     "hex": "#687398",
+     "share": 0.0401
+    },
+    {
+     "hex": "#218e9f",
+     "share": 0.0397
+    },
+    {
+     "hex": "#3faecf",
+     "share": 0.0365
+    },
+    {
+     "hex": "#2d633e",
+     "share": 0.0363
+    },
+    {
+     "hex": "#99b534",
+     "share": 0.0236
+    },
+    {
+     "hex": "#b29178",
+     "share": 0.0194
+    },
+    {
+     "hex": "#c61d12",
+     "share": 0.0047
+    }
+   ],
+   "colorFamilies": [
+    "green",
+    "blue",
+    "teal",
+    "neutral"
+   ],
+   "tags": [
+    "nature",
+    "waterfall",
+    "jungle",
+    "tropical"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A tall waterfall, a misty rainbow and two macaws keeping watch.",
+   "src": "masters/jungle-falls.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Landscapes",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "autumn-road",
+   "title": "Autumn Back Road",
+   "aspect": "ultrawide",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#94551d",
+     "share": 0.0897
+    },
+    {
+     "hex": "#fcbe63",
+     "share": 0.0838
+    },
+    {
+     "hex": "#783d17",
+     "share": 0.0756
+    },
+    {
+     "hex": "#f8a05d",
+     "share": 0.0751
+    },
+    {
+     "hex": "#b35814",
+     "share": 0.069
+    },
+    {
+     "hex": "#dd8224",
+     "share": 0.0678
+    },
+    {
+     "hex": "#cd6a18",
+     "share": 0.0625
+    },
+    {
+     "hex": "#361514",
+     "share": 0.0605
+    },
+    {
+     "hex": "#512e1f",
+     "share": 0.0603
+    },
+    {
+     "hex": "#b66d33",
+     "share": 0.0582
+    },
+    {
+     "hex": "#e68c68",
+     "share": 0.0543
+    },
+    {
+     "hex": "#641a13",
+     "share": 0.0541
+    },
+    {
+     "hex": "#b97f7b",
+     "share": 0.0518
+    },
+    {
+     "hex": "#86574d",
+     "share": 0.0495
+    },
+    {
+     "hex": "#8c7081",
+     "share": 0.0487
+    },
+    {
+     "hex": "#9f2d15",
+     "share": 0.039
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "red"
+   ],
+   "tags": [
+    "nature",
+    "autumn",
+    "countryside",
+    "road"
+   ],
+   "canvasSize": [
+    430,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "Rolling fall hills on a 21:9 canvas, with the road and farmhouse in the middle band.",
+   "src": "masters/autumn-road.png",
+   "exports": [
+    "3440x1440",
+    "2560x1080",
+    "5120x2160"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Landscapes",
+   "process": "AI-generated base image, area-averaged down to 430x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "lantern-alley-mobile",
+   "title": "Lantern Alley (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#1a1529",
+     "share": 0.106
+    },
+    {
+     "hex": "#0d0a13",
+     "share": 0.0958
+    },
+    {
+     "hex": "#110f1e",
+     "share": 0.0922
+    },
+    {
+     "hex": "#5a337d",
+     "share": 0.0915
+    },
+    {
+     "hex": "#251b36",
+     "share": 0.09
+    },
+    {
+     "hex": "#05050c",
+     "share": 0.0822
+    },
+    {
+     "hex": "#1f1218",
+     "share": 0.0622
+    },
+    {
+     "hex": "#2d1b24",
+     "share": 0.0611
+    },
+    {
+     "hex": "#a94b71",
+     "share": 0.0567
+    },
+    {
+     "hex": "#e37b47",
+     "share": 0.056
+    },
+    {
+     "hex": "#402436",
+     "share": 0.0546
+    },
+    {
+     "hex": "#342854",
+     "share": 0.044
+    },
+    {
+     "hex": "#633239",
+     "share": 0.0255
+    },
+    {
+     "hex": "#923022",
+     "share": 0.0227
+    },
+    {
+     "hex": "#53201a",
+     "share": 0.0205
+    },
+    {
+     "hex": "#ce4727",
+     "share": 0.0173
+    },
+    {
+     "hex": "#53839a",
+     "share": 0.0129
+    },
+    {
+     "hex": "#9ab6c7",
+     "share": 0.009
+    }
+   ],
+   "colorFamilies": [
+    "purple",
+    "black",
+    "pink",
+    "red"
+   ],
+   "tags": [
+    "city",
+    "lanterns",
+    "dusk",
+    "street"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Stacked paper lanterns and a glowing vending machine. The signs are left blank on purpose.",
+   "src": "masters/lantern-alley-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Cities",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "canal-town",
+   "title": "Canal Town",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#2d2b24",
+     "share": 0.0897
+    },
+    {
+     "hex": "#3f382b",
+     "share": 0.0791
+    },
+    {
+     "hex": "#221f13",
+     "share": 0.0784
+    },
+    {
+     "hex": "#0e1211",
+     "share": 0.0728
+    },
+    {
+     "hex": "#cf8c5f",
+     "share": 0.0673
+    },
+    {
+     "hex": "#ef9f49",
+     "share": 0.0633
+    },
+    {
+     "hex": "#161f24",
+     "share": 0.0595
+    },
+    {
+     "hex": "#9f7675",
+     "share": 0.0579
+    },
+    {
+     "hex": "#5a371a",
+     "share": 0.0563
+    },
+    {
+     "hex": "#fbbf53",
+     "share": 0.056
+    },
+    {
+     "hex": "#3d2813",
+     "share": 0.0557
+    },
+    {
+     "hex": "#744d26",
+     "share": 0.0496
+    },
+    {
+     "hex": "#544536",
+     "share": 0.0477
+    },
+    {
+     "hex": "#925b2a",
+     "share": 0.0457
+    },
+    {
+     "hex": "#21303b",
+     "share": 0.034
+    },
+    {
+     "hex": "#af7b3e",
+     "share": 0.0328
+    },
+    {
+     "hex": "#34464f",
+     "share": 0.0287
+    },
+    {
+     "hex": "#685f58",
+     "share": 0.0255
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "neutral",
+    "blue",
+    "yellow"
+   ],
+   "tags": [
+    "city",
+    "canal",
+    "golden hour",
+    "europe"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Gabled houses, an arched bridge and bikes, all reflected in the canal.",
+   "src": "masters/canal-town.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Cities",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "astronaut-drift-mobile",
+   "title": "Astronaut Drift (Phone)",
+   "aspect": "mobile",
+   "isOled": true,
+   "trueBlackShare": 0.857,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.8575
+    },
+    {
+     "hex": "#e2e7e9",
+     "share": 0.0237
+    },
+    {
+     "hex": "#1e5dae",
+     "share": 0.0237
+    },
+    {
+     "hex": "#08367c",
+     "share": 0.0215
+    },
+    {
+     "hex": "#5196cf",
+     "share": 0.0176
+    },
+    {
+     "hex": "#b9b9b9",
+     "share": 0.0136
+    },
+    {
+     "hex": "#95c4e3",
+     "share": 0.0127
+    },
+    {
+     "hex": "#878788",
+     "share": 0.0121
+    },
+    {
+     "hex": "#1f232a",
+     "share": 0.0091
+    },
+    {
+     "hex": "#565657",
+     "share": 0.0084
+    }
+   ],
+   "colorFamilies": [
+    "black",
+    "blue",
+    "neutral"
+   ],
+   "tags": [
+    "space",
+    "astronaut",
+    "oled",
+    "minimal"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 10,
+   "pairId": null,
+   "note": "A tethered astronaut drifting over a blue planet. The background is true black.",
+   "src": "masters/astronaut-drift-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Space",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 10 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "nebula-spiral",
+   "title": "Nebula Spiral",
+   "aspect": "desktop",
+   "isOled": true,
+   "trueBlackShare": 0.652,
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.6525
+    },
+    {
+     "hex": "#060626",
+     "share": 0.0644
+    },
+    {
+     "hex": "#0e0a3a",
+     "share": 0.0574
+    },
+    {
+     "hex": "#151051",
+     "share": 0.0435
+    },
+    {
+     "hex": "#310d5d",
+     "share": 0.036
+    },
+    {
+     "hex": "#4d167c",
+     "share": 0.0283
+    },
+    {
+     "hex": "#201e77",
+     "share": 0.0275
+    },
+    {
+     "hex": "#762296",
+     "share": 0.0237
+    },
+    {
+     "hex": "#a73db1",
+     "share": 0.019
+    },
+    {
+     "hex": "#3e2da1",
+     "share": 0.0152
+    },
+    {
+     "hex": "#d368c0",
+     "share": 0.013
+    },
+    {
+     "hex": "#7140c3",
+     "share": 0.0119
+    },
+    {
+     "hex": "#f3bdcc",
+     "share": 0.0078
+    }
+   ],
+   "colorFamilies": [
+    "black",
+    "blue",
+    "purple"
+   ],
+   "tags": [
+    "space",
+    "galaxy",
+    "nebula",
+    "oled"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 13,
+   "pairId": null,
+   "note": "A violet spiral galaxy and nebula fading out to pure #000000 at the edges.",
+   "src": "masters/nebula-spiral.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Space",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 13 colors with no dithering, stray pixels cleaned up, near-blacks snapped to #000000."
+  },
+  {
+   "id": "coral-reef",
+   "title": "Coral Reef",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#0585c6",
+     "share": 0.1218
+    },
+    {
+     "hex": "#0296ce",
+     "share": 0.1124
+    },
+    {
+     "hex": "#0d1a37",
+     "share": 0.0979
+    },
+    {
+     "hex": "#08579c",
+     "share": 0.0828
+    },
+    {
+     "hex": "#02a5d3",
+     "share": 0.0757
+    },
+    {
+     "hex": "#06badc",
+     "share": 0.0744
+    },
+    {
+     "hex": "#3a2a6c",
+     "share": 0.0565
+    },
+    {
+     "hex": "#124d5a",
+     "share": 0.0543
+    },
+    {
+     "hex": "#2fc8df",
+     "share": 0.0514
+    },
+    {
+     "hex": "#6d4897",
+     "share": 0.0417
+    },
+    {
+     "hex": "#c89a47",
+     "share": 0.0351
+    },
+    {
+     "hex": "#87532f",
+     "share": 0.0348
+    },
+    {
+     "hex": "#56d1e3",
+     "share": 0.0328
+    },
+    {
+     "hex": "#b073bb",
+     "share": 0.0312
+    },
+    {
+     "hex": "#57967e",
+     "share": 0.0301
+    },
+    {
+     "hex": "#4d8a2a",
+     "share": 0.0246
+    },
+    {
+     "hex": "#e6beaf",
+     "share": 0.0227
+    },
+    {
+     "hex": "#9aece2",
+     "share": 0.0199
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "teal",
+    "purple",
+    "orange"
+   ],
+   "tags": [
+    "ocean",
+    "underwater",
+    "turtle",
+    "fish"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A sea turtle over a busy reef, with sun rays coming down from the surface.",
+   "src": "masters/coral-reef.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Ocean",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "storm-lighthouse-mobile",
+   "title": "Storm Lighthouse (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#040c1b",
+     "share": 0.1626
+    },
+    {
+     "hex": "#061528",
+     "share": 0.1248
+    },
+    {
+     "hex": "#112034",
+     "share": 0.1116
+    },
+    {
+     "hex": "#1f2c3f",
+     "share": 0.1109
+    },
+    {
+     "hex": "#030f20",
+     "share": 0.1042
+    },
+    {
+     "hex": "#353c4a",
+     "share": 0.0619
+    },
+    {
+     "hex": "#4b5360",
+     "share": 0.0608
+    },
+    {
+     "hex": "#201b22",
+     "share": 0.0575
+    },
+    {
+     "hex": "#05060e",
+     "share": 0.0501
+    },
+    {
+     "hex": "#67707d",
+     "share": 0.0461
+    },
+    {
+     "hex": "#e1e2db",
+     "share": 0.0359
+    },
+    {
+     "hex": "#8c939a",
+     "share": 0.0345
+    },
+    {
+     "hex": "#b6baba",
+     "share": 0.0315
+    },
+    {
+     "hex": "#7a2326",
+     "share": 0.0076
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "neutral"
+   ],
+   "tags": [
+    "ocean",
+    "lighthouse",
+    "storm",
+    "night"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 14,
+   "pairId": null,
+   "note": "The beam sweeps the clouds and the waves crash below. Moody and dramatic.",
+   "src": "masters/storm-lighthouse-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Ocean",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 14 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "sunset-court",
+   "title": "Sunset Court",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#3b2d4b",
+     "share": 0.1045
+    },
+    {
+     "hex": "#c4403e",
+     "share": 0.0983
+    },
+    {
+     "hex": "#2f2543",
+     "share": 0.0872
+    },
+    {
+     "hex": "#ef5f2d",
+     "share": 0.0824
+    },
+    {
+     "hex": "#22172c",
+     "share": 0.0786
+    },
+    {
+     "hex": "#542762",
+     "share": 0.074
+    },
+    {
+     "hex": "#191721",
+     "share": 0.0732
+    },
+    {
+     "hex": "#211e3c",
+     "share": 0.0694
+    },
+    {
+     "hex": "#783161",
+     "share": 0.0557
+    },
+    {
+     "hex": "#98344e",
+     "share": 0.0481
+    },
+    {
+     "hex": "#f8862e",
+     "share": 0.0474
+    },
+    {
+     "hex": "#472e58",
+     "share": 0.0451
+    },
+    {
+     "hex": "#392725",
+     "share": 0.0395
+    },
+    {
+     "hex": "#543747",
+     "share": 0.0387
+    },
+    {
+     "hex": "#0b0e16",
+     "share": 0.0387
+    },
+    {
+     "hex": "#946f76",
+     "share": 0.019
+    }
+   ],
+   "colorFamilies": [
+    "purple",
+    "red",
+    "orange",
+    "blue"
+   ],
+   "tags": [
+    "sports",
+    "basketball",
+    "sunset",
+    "city"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "A neighborhood court at golden hour, with the ball waiting at the free-throw line.",
+   "src": "masters/sunset-court.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Sports",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "golden-wave",
+   "title": "Golden Wave",
+   "aspect": "ultrawide",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#faa754",
+     "share": 0.1041
+    },
+    {
+     "hex": "#043e62",
+     "share": 0.0983
+    },
+    {
+     "hex": "#0c5577",
+     "share": 0.0923
+    },
+    {
+     "hex": "#e78e5c",
+     "share": 0.0815
+    },
+    {
+     "hex": "#fac963",
+     "share": 0.0701
+    },
+    {
+     "hex": "#c77c67",
+     "share": 0.0663
+    },
+    {
+     "hex": "#396885",
+     "share": 0.0598
+    },
+    {
+     "hex": "#72afba",
+     "share": 0.0553
+    },
+    {
+     "hex": "#9a6c70",
+     "share": 0.055
+    },
+    {
+     "hex": "#032646",
+     "share": 0.0519
+    },
+    {
+     "hex": "#f0e5c3",
+     "share": 0.0489
+    },
+    {
+     "hex": "#aac5c7",
+     "share": 0.0483
+    },
+    {
+     "hex": "#677584",
+     "share": 0.0468
+    },
+    {
+     "hex": "#0d768f",
+     "share": 0.0451
+    },
+    {
+     "hex": "#4c3a4c",
+     "share": 0.0389
+    },
+    {
+     "hex": "#249aa7",
+     "share": 0.0376
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "teal",
+    "orange",
+    "red"
+   ],
+   "tags": [
+    "sports",
+    "surfing",
+    "ocean",
+    "sunset"
+   ],
+   "canvasSize": [
+    430,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "A surfer in the barrel at sunset, stretched across 21:9.",
+   "src": "masters/golden-wave.png",
+   "exports": [
+    "3440x1440",
+    "2560x1080",
+    "5120x2160"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Sports",
+   "process": "AI-generated base image, area-averaged down to 430x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "vinyl-corner",
+   "title": "Vinyl Corner",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#3b241d",
+     "share": 0.0947
+    },
+    {
+     "hex": "#353352",
+     "share": 0.0844
+    },
+    {
+     "hex": "#292a48",
+     "share": 0.0837
+    },
+    {
+     "hex": "#2a1b18",
+     "share": 0.0797
+    },
+    {
+     "hex": "#4e2e21",
+     "share": 0.0791
+    },
+    {
+     "hex": "#060f1d",
+     "share": 0.0762
+    },
+    {
+     "hex": "#061330",
+     "share": 0.0714
+    },
+    {
+     "hex": "#1a1212",
+     "share": 0.0708
+    },
+    {
+     "hex": "#131924",
+     "share": 0.0707
+    },
+    {
+     "hex": "#1b1f39",
+     "share": 0.0673
+    },
+    {
+     "hex": "#643926",
+     "share": 0.0652
+    },
+    {
+     "hex": "#1c3222",
+     "share": 0.0373
+    },
+    {
+     "hex": "#07090e",
+     "share": 0.0369
+    },
+    {
+     "hex": "#815136",
+     "share": 0.0233
+    },
+    {
+     "hex": "#354c2b",
+     "share": 0.019
+    },
+    {
+     "hex": "#55434b",
+     "share": 0.0183
+    },
+    {
+     "hex": "#0c1d45",
+     "share": 0.0176
+    },
+    {
+     "hex": "#edc56e",
+     "share": 0.0046
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "red",
+    "orange"
+   ],
+   "tags": [
+    "music",
+    "vinyl",
+    "cozy",
+    "night"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A turntable, record crates and string lights. Lo-fi beats not included.",
+   "src": "masters/vinyl-corner.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Music",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "stage-lights-mobile",
+   "title": "Stage Lights (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#15101a",
+     "share": 0.2039
+    },
+    {
+     "hex": "#06060d",
+     "share": 0.1908
+    },
+    {
+     "hex": "#1f1b31",
+     "share": 0.119
+    },
+    {
+     "hex": "#371e1a",
+     "share": 0.1002
+    },
+    {
+     "hex": "#422541",
+     "share": 0.0763
+    },
+    {
+     "hex": "#6a2d1f",
+     "share": 0.0664
+    },
+    {
+     "hex": "#244061",
+     "share": 0.0627
+    },
+    {
+     "hex": "#693161",
+     "share": 0.0515
+    },
+    {
+     "hex": "#92532a",
+     "share": 0.0343
+    },
+    {
+     "hex": "#a3407d",
+     "share": 0.0265
+    },
+    {
+     "hex": "#236e96",
+     "share": 0.0259
+    },
+    {
+     "hex": "#d58435",
+     "share": 0.016
+    },
+    {
+     "hex": "#e369a9",
+     "share": 0.0137
+    },
+    {
+     "hex": "#3cb1d3",
+     "share": 0.0128
+    }
+   ],
+   "colorFamilies": [
+    "purple",
+    "black",
+    "pink",
+    "red"
+   ],
+   "tags": [
+    "music",
+    "guitar",
+    "concert",
+    "neon"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 14,
+   "pairId": null,
+   "note": "A hollow-body guitar waiting under three spotlights.",
+   "src": "masters/stage-lights-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Music",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 14 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "crt-bedroom",
+   "title": "CRT Bedroom",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#2f3358",
+     "share": 0.1637
+    },
+    {
+     "hex": "#181732",
+     "share": 0.142
+    },
+    {
+     "hex": "#1f2660",
+     "share": 0.0986
+    },
+    {
+     "hex": "#202344",
+     "share": 0.0926
+    },
+    {
+     "hex": "#2c2f53",
+     "share": 0.0805
+    },
+    {
+     "hex": "#0e0c12",
+     "share": 0.0731
+    },
+    {
+     "hex": "#2f1d22",
+     "share": 0.0691
+    },
+    {
+     "hex": "#2e3378",
+     "share": 0.0585
+    },
+    {
+     "hex": "#081129",
+     "share": 0.053
+    },
+    {
+     "hex": "#091b4b",
+     "share": 0.048
+    },
+    {
+     "hex": "#2f1b58",
+     "share": 0.0385
+    },
+    {
+     "hex": "#1a4431",
+     "share": 0.0166
+    },
+    {
+     "hex": "#786987",
+     "share": 0.0142
+    },
+    {
+     "hex": "#2a7af0",
+     "share": 0.014
+    },
+    {
+     "hex": "#ba6f31",
+     "share": 0.0131
+    },
+    {
+     "hex": "#733f29",
+     "share": 0.0102
+    },
+    {
+     "hex": "#417c48",
+     "share": 0.0074
+    },
+    {
+     "hex": "#d1bb71",
+     "share": 0.0071
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "black",
+    "red"
+   ],
+   "tags": [
+    "gaming",
+    "retro",
+    "90s",
+    "crt"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "A 90s bedroom: a glowing CRT, corded controllers and glow-in-the-dark stars. The game on screen is made up.",
+   "src": "masters/crt-bedroom.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Retro Tech & Gaming",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "arcade-row",
+   "title": "Arcade Row",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#080446",
+     "share": 0.1595
+    },
+    {
+     "hex": "#070538",
+     "share": 0.1378
+    },
+    {
+     "hex": "#01021b",
+     "share": 0.12
+    },
+    {
+     "hex": "#060854",
+     "share": 0.0859
+    },
+    {
+     "hex": "#1d0559",
+     "share": 0.0715
+    },
+    {
+     "hex": "#04042e",
+     "share": 0.0706
+    },
+    {
+     "hex": "#020324",
+     "share": 0.0666
+    },
+    {
+     "hex": "#3b0a76",
+     "share": 0.0623
+    },
+    {
+     "hex": "#0a1573",
+     "share": 0.0492
+    },
+    {
+     "hex": "#4f0e9e",
+     "share": 0.0382
+    },
+    {
+     "hex": "#121e9e",
+     "share": 0.0307
+    },
+    {
+     "hex": "#8219dc",
+     "share": 0.0258
+    },
+    {
+     "hex": "#173fcb",
+     "share": 0.0218
+    },
+    {
+     "hex": "#010115",
+     "share": 0.0213
+    },
+    {
+     "hex": "#8e1a9e",
+     "share": 0.014
+    },
+    {
+     "hex": "#2290e9",
+     "share": 0.0117
+    },
+    {
+     "hex": "#dd48da",
+     "share": 0.0105
+    },
+    {
+     "hex": "#8b9e47",
+     "share": 0.0027
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "purple",
+    "black"
+   ],
+   "tags": [
+    "gaming",
+    "arcade",
+    "neon",
+    "retro"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "Cabinets glowing in a dark arcade, plus a claw machine full of plushies.",
+   "src": "masters/arcade-row.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Retro Tech & Gaming",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "handheld-desk-mobile",
+   "title": "Handheld Desk (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#9bd5bd",
+     "share": 0.1715
+    },
+    {
+     "hex": "#9dd7c0",
+     "share": 0.1573
+    },
+    {
+     "hex": "#f0e7cc",
+     "share": 0.1224
+    },
+    {
+     "hex": "#354440",
+     "share": 0.0981
+    },
+    {
+     "hex": "#625c71",
+     "share": 0.0872
+    },
+    {
+     "hex": "#94ceb6",
+     "share": 0.0781
+    },
+    {
+     "hex": "#d7d5b7",
+     "share": 0.0563
+    },
+    {
+     "hex": "#161c20",
+     "share": 0.0545
+    },
+    {
+     "hex": "#478a7c",
+     "share": 0.0493
+    },
+    {
+     "hex": "#7d954a",
+     "share": 0.0344
+    },
+    {
+     "hex": "#88a493",
+     "share": 0.0278
+    },
+    {
+     "hex": "#b25017",
+     "share": 0.0165
+    },
+    {
+     "hex": "#ebb220",
+     "share": 0.015
+    },
+    {
+     "hex": "#ebab7e",
+     "share": 0.0119
+    },
+    {
+     "hex": "#956290",
+     "share": 0.0119
+    },
+    {
+     "hex": "#3195d4",
+     "share": 0.0079
+    }
+   ],
+   "colorFamilies": [
+    "green",
+    "neutral",
+    "yellow",
+    "blue"
+   ],
+   "tags": [
+    "gaming",
+    "retro",
+    "handheld",
+    "cassette"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "A top-down flat lay: a generic handheld, a cartridge, a cassette and candy.",
+   "src": "masters/handheld-desk-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Retro Tech & Gaming",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "anime-platform",
+   "title": "Platform at Sunset",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#191a19",
+     "share": 0.0849
+    },
+    {
+     "hex": "#9b5754",
+     "share": 0.0811
+    },
+    {
+     "hex": "#202422",
+     "share": 0.0809
+    },
+    {
+     "hex": "#b35d49",
+     "share": 0.0754
+    },
+    {
+     "hex": "#fa9a36",
+     "share": 0.065
+    },
+    {
+     "hex": "#ca6340",
+     "share": 0.0647
+    },
+    {
+     "hex": "#e97236",
+     "share": 0.0643
+    },
+    {
+     "hex": "#f68535",
+     "share": 0.0597
+    },
+    {
+     "hex": "#483d24",
+     "share": 0.0567
+    },
+    {
+     "hex": "#2c2a31",
+     "share": 0.052
+    },
+    {
+     "hex": "#303421",
+     "share": 0.0519
+    },
+    {
+     "hex": "#0e1113",
+     "share": 0.0477
+    },
+    {
+     "hex": "#634932",
+     "share": 0.0473
+    },
+    {
+     "hex": "#d67041",
+     "share": 0.0446
+    },
+    {
+     "hex": "#44393d",
+     "share": 0.0445
+    },
+    {
+     "hex": "#33251e",
+     "share": 0.0395
+    },
+    {
+     "hex": "#86552f",
+     "share": 0.0248
+    },
+    {
+     "hex": "#fbba3f",
+     "share": 0.0153
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "neutral",
+    "red"
+   ],
+   "tags": [
+    "anime",
+    "sunset",
+    "train",
+    "slice of life"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 18,
+   "pairId": null,
+   "note": "An original anime-style slice-of-life scene: waiting for the last train under a huge orange sky.",
+   "src": "masters/anime-platform.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Anime Style",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 18 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "anime-summer-ride-mobile",
+   "title": "Summer Ride (Phone)",
+   "aspect": "mobile",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#01449f",
+     "share": 0.137
+    },
+    {
+     "hex": "#036dc4",
+     "share": 0.111
+    },
+    {
+     "hex": "#0155b0",
+     "share": 0.0969
+    },
+    {
+     "hex": "#22374b",
+     "share": 0.0866
+    },
+    {
+     "hex": "#f3f3ef",
+     "share": 0.0627
+    },
+    {
+     "hex": "#848283",
+     "share": 0.0588
+    },
+    {
+     "hex": "#676d75",
+     "share": 0.0585
+    },
+    {
+     "hex": "#96badf",
+     "share": 0.0564
+    },
+    {
+     "hex": "#132616",
+     "share": 0.0543
+    },
+    {
+     "hex": "#a69b90",
+     "share": 0.0541
+    },
+    {
+     "hex": "#405666",
+     "share": 0.0434
+    },
+    {
+     "hex": "#435823",
+     "share": 0.0429
+    },
+    {
+     "hex": "#c0d0e1",
+     "share": 0.0417
+    },
+    {
+     "hex": "#689bce",
+     "share": 0.0353
+    },
+    {
+     "hex": "#2488cc",
+     "share": 0.0304
+    },
+    {
+     "hex": "#808a39",
+     "share": 0.0298
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "neutral",
+    "green"
+   ],
+   "tags": [
+    "anime",
+    "summer",
+    "ocean",
+    "bike"
+   ],
+   "canvasSize": [
+    180,
+    390
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "Original anime-style summer: a downhill ride toward the sea under giant clouds.",
+   "src": "masters/anime-summer-ride-mobile.png",
+   "exports": [
+    "1290x2796",
+    "1440x3120",
+    "1179x2556"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Anime Style",
+   "process": "AI-generated base image, area-averaged down to 180x390, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "mecha-hangar",
+   "title": "Hangar Giant",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#060f18",
+     "share": 0.1709
+    },
+    {
+     "hex": "#081725",
+     "share": 0.1518
+    },
+    {
+     "hex": "#03080d",
+     "share": 0.1122
+    },
+    {
+     "hex": "#0b2237",
+     "share": 0.1003
+    },
+    {
+     "hex": "#13181a",
+     "share": 0.0874
+    },
+    {
+     "hex": "#1d2223",
+     "share": 0.0784
+    },
+    {
+     "hex": "#122f4b",
+     "share": 0.0666
+    },
+    {
+     "hex": "#2d3127",
+     "share": 0.05
+    },
+    {
+     "hex": "#204568",
+     "share": 0.0365
+    },
+    {
+     "hex": "#424533",
+     "share": 0.0309
+    },
+    {
+     "hex": "#757956",
+     "share": 0.029
+    },
+    {
+     "hex": "#5a5e43",
+     "share": 0.0285
+    },
+    {
+     "hex": "#306390",
+     "share": 0.0189
+    },
+    {
+     "hex": "#d0c19e",
+     "share": 0.0188
+    },
+    {
+     "hex": "#999673",
+     "share": 0.0114
+    },
+    {
+     "hex": "#5195c7",
+     "share": 0.0084
+    }
+   ],
+   "colorFamilies": [
+    "blue",
+    "neutral",
+    "black"
+   ],
+   "tags": [
+    "anime",
+    "mecha",
+    "robot",
+    "sci-fi"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "An original one-eyed work mech in a hangar bay. It isn't based on any franchise design.",
+   "src": "masters/mecha-hangar.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "Anime Style",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "sitcom-set",
+   "title": "Sitcom Living Room",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#351c07",
+     "share": 0.0856
+    },
+    {
+     "hex": "#3d2109",
+     "share": 0.0837
+    },
+    {
+     "hex": "#47270b",
+     "share": 0.0837
+    },
+    {
+     "hex": "#7d5222",
+     "share": 0.0794
+    },
+    {
+     "hex": "#2e1805",
+     "share": 0.0709
+    },
+    {
+     "hex": "#693b0f",
+     "share": 0.0687
+    },
+    {
+     "hex": "#1a0e03",
+     "share": 0.0673
+    },
+    {
+     "hex": "#7f410b",
+     "share": 0.0668
+    },
+    {
+     "hex": "#9a6628",
+     "share": 0.0653
+    },
+    {
+     "hex": "#211204",
+     "share": 0.0624
+    },
+    {
+     "hex": "#552f0c",
+     "share": 0.0601
+    },
+    {
+     "hex": "#271605",
+     "share": 0.0575
+    },
+    {
+     "hex": "#94510e",
+     "share": 0.0525
+    },
+    {
+     "hex": "#302e17",
+     "share": 0.0446
+    },
+    {
+     "hex": "#100902",
+     "share": 0.0359
+    },
+    {
+     "hex": "#d18d1b",
+     "share": 0.0156
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "black"
+   ],
+   "tags": [
+    "tv",
+    "retro",
+    "70s",
+    "living room"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "An original 70s-style sitcom set: plaid couch, wood paneling and a console TV. Cue the laugh track.",
+   "src": "masters/sitcom-set.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "TV Style",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
+  },
+  {
+   "id": "starship-bridge",
+   "title": "Starship Bridge",
+   "aspect": "desktop",
+   "isOled": false,
+   "trueBlackShare": 0.0,
+   "palette": [
+    {
+     "hex": "#100a1a",
+     "share": 0.1476
+    },
+    {
+     "hex": "#745632",
+     "share": 0.1116
+    },
+    {
+     "hex": "#55432d",
+     "share": 0.0842
+    },
+    {
+     "hex": "#28211a",
+     "share": 0.0752
+    },
+    {
+     "hex": "#83241a",
+     "share": 0.0729
+    },
+    {
+     "hex": "#d8ae75",
+     "share": 0.068
+    },
+    {
+     "hex": "#977046",
+     "share": 0.0639
+    },
+    {
+     "hex": "#3f3020",
+     "share": 0.0597
+    },
+    {
+     "hex": "#ae2f22",
+     "share": 0.0572
+    },
+    {
+     "hex": "#1e130b",
+     "share": 0.0522
+    },
+    {
+     "hex": "#681e15",
+     "share": 0.0436
+    },
+    {
+     "hex": "#be935a",
+     "share": 0.0414
+    },
+    {
+     "hex": "#48140e",
+     "share": 0.0405
+    },
+    {
+     "hex": "#2f333c",
+     "share": 0.0391
+    },
+    {
+     "hex": "#161e2f",
+     "share": 0.0372
+    },
+    {
+     "hex": "#3e69ac",
+     "share": 0.0057
+    }
+   ],
+   "colorFamilies": [
+    "orange",
+    "red",
+    "purple"
+   ],
+   "tags": [
+    "tv",
+    "sci-fi",
+    "retro",
+    "space"
+   ],
+   "canvasSize": [
+    320,
+    180
+   ],
+   "paletteCount": 16,
+   "pairId": null,
+   "note": "An original retro-TV-style starship bridge with blinking consoles and a ringed planet on the viewscreen.",
+   "src": "masters/starship-bridge.png",
+   "exports": [
+    "3840x2160",
+    "2560x1440",
+    "1920x1080",
+    "3440x1440"
+   ],
+   "drop": "drop-002",
+   "added": "2026-11-30",
+   "category": "TV Style",
+   "process": "AI-generated base image, area-averaged down to 320x180, reduced to 16 colors with no dithering, stray pixels cleaned up."
   }
  ]
 }

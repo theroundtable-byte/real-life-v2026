@@ -89,15 +89,15 @@ def main():
     urls.append(page('index.html', f'{NAME}: little tools for the spaces you live in', 'Free pixel-art wallpapers that stay sharp at any size, a houseplant soil mix calculator, and a paint undertone and lighting visualizer. No ads, no accounts.', body, css=('home.css',), og='og-home.png', current=''))
 
     # ---- wallpapers
-    urls.append(page('wallpapers/index.html', f'Pixel Wallpapers: crisp 4K, ultrawide & phone · {NAME}', 'Original pixel-art wallpapers scaled in whole steps so every pixel stays sharp at 4K, 1440p, ultrawide and phone sizes. Preview under a dock, taskbar or lock screen. True-black OLED picks and matching desktop + phone Setup Packs.',
-        T('wallpapers.html'), css=('wallpapers.css',), js=('wallpapers.js',), theme='theme-dark', og='og-wallpapers.png', current='wallpapers/',
+    urls.append(page('wallpapers/index.html', f'Pixel Wallpapers: crisp 4K, ultrawide & phone · {NAME}', '46 original pixel-art wallpapers (cars, flowers, animals, food, cities, space, ocean, sports, music, retro gaming, anime-style and more) that stay sharp at 4K, 1440p, ultrawide and phone sizes. Type a prompt to make your own, or pixelate a photo.',
+        T('wallpapers.html'), css=('wallpapers.css',), js=('wallpapers.js', 'pixelgen.js'), theme='theme-dark', og='og-wallpapers.png', current='wallpapers/',
         extra_head=f'<link rel="alternate" type="application/rss+xml" title="{NAME} wallpaper drops" href="feed.xml">'))
     # RSS
     items = ''
     pub = datetime.datetime(2026, 11, 30, 12, 0, tzinfo=datetime.timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')
     for w in wp['wallpapers']:
         link = f'{BASE}wallpapers/?id={w["id"]}'
-        items += f'''<item><title>{E(w["title"])} ({E(w["aspect"])})</title><link>{E(link)}</link><guid isPermaLink="false">nookworks-wallpaper-{w["id"]}</guid><pubDate>{pub}</pubDate><category>{E(wp["drop"]["title"])}</category><description>{E(w["note"] + f' Native canvas {w["canvasSize"][0]}x{w["canvasSize"][1]}, {w["paletteCount"]} colors.')}</description><enclosure url="{BASE}wallpapers/{w["src"]}" type="image/png" length="{os.path.getsize(os.path.join(SITE, "wallpapers", w["src"]))}"/></item>\n'''
+        items += f'''<item><title>{E(w["title"])} ({E(w["aspect"])})</title><link>{E(link)}</link><guid isPermaLink="false">nookworks-wallpaper-{w["id"]}</guid><pubDate>{pub}</pubDate><category>{E(next(d["title"] for d in wp["drops"] if d["id"] == w["drop"]))}</category><category>{E(w["category"])}</category><description>{E(w["note"] + f' Native canvas {w["canvasSize"][0]}x{w["canvasSize"][1]}, {w["paletteCount"]} colors.')}</description><enclosure url="{BASE}wallpapers/{w["src"]}" type="image/png" length="{os.path.getsize(os.path.join(SITE, "wallpapers", w["src"]))}"/></item>\n'''
     rss = f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>{NAME} · Pixel Wallpaper Drops</title><link>{BASE}wallpapers/</link><description>New pixel-art wallpaper drops from {NAME}.</description><language>en-us</language>

@@ -194,7 +194,7 @@ function render() {
   $('#cmp-color-wrap').hidden = st.cmpKind !== 'colors';
   if (st.view !== 'flow') {
     paintRoom($('#roomA svg'), cfgA());
-    const b = $('#roomB'); b.hidden = st.view !== 'split'; $('#divider').hidden = st.view !== 'split';
+    const b = $('#roomB'); b.hidden = st.view !== 'split'; $('#divider').hidden = st.view !== 'split'; single.classList.toggle('is-split', st.view === 'split');
     if (st.view === 'split') { paintRoom($('#roomB svg'), cfgB()); b.style.clipPath = `inset(0 0 0 ${st.split}%)`; $('#divider').style.left = st.split + '%'; $('#divider').setAttribute('aria-valuenow', Math.round(st.split)); }
     const la = $('#tagA'), lb = $('#tagB');
     la.textContent = st.view === 'split' ? (st.cmpKind === 'lights' ? LIGHTS[st.light].label : col(st[slotKey()]).name) : LIGHTS[st.light].long;
@@ -266,14 +266,54 @@ function bind() {
   $$('#floors button').forEach(b => b.addEventListener('click', () => { st.floor = b.dataset.v; render(); }));
   $('#green').addEventListener('click', () => { st.green = !st.green; render(); });
   $('#pq').addEventListener('input', buildPicker);
-  // divider
-  const stage = $('#stage-single'), dv = $('#divider'); let drag = false;
+  // divider: drag anywhere on the split stage. Horizontal gestures never reach the browser,
+  // so a sideways swipe can't trigger back/forward navigation.
+  const stage = $('#stage-single'), dv = $('#divider'); let dragId = null;
   const move = (x) => { const r = stage.getBoundingClientRect(); st.split = Math.min(95, Math.max(5, (x - r.left) / r.width * 100)); render(); };
-  dv.addEventListener('pointerdown', (e) => { drag = true; dv.setPointerCapture(e.pointerId); e.preventDefault(); });
-  dv.addEventListener('pointermove', (e) => { if (drag) move(e.clientX); });
-  dv.addEventListener('pointerup', () => drag = false); dv.addEventListener('pointercancel', () => drag = false);
-  stage.addEventListener('click', (e) => { if (st.view === 'split' && !e.target.closest('#divider')) move(e.clientX); });
-  dv.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); st.split = Math.min(95, Math.max(5, st.split + (e.key === 'ArrowLeft' ? -2 : 2))); render(); } });
+  const isSplit = () => st.view === 'split';
+  const end = (e) => { if (dragId === null || (e && e.pointerId !== undefined && e.pointerId !== dragId)) return; try { stage.releasePointerCapture(dragId); } catch (_) {} dragId = null; stage.classList.remove('dragging'); };
+  let pend = null; // touch on the art (not the handle): wait to see if the finger moves sideways (drag) or up/down (page scroll)
+  const begin = (e) => { dragId = e.pointerId; stage.classList.add('dragging'); try { stage.setPointerCapture(e.pointerId); } catch (_) {} };
+  stage.addEventListener('pointerdown', (e) => {
+    if (!isSplit() || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    const onHandle = !!e.target.closest('#divider');
+    if (e.pointerType === 'touch' && !onHandle) { pend = { id: e.pointerId, x: e.clientX, y: e.clientY }; return; }
+    begin(e); e.preventDefault(); move(e.clientX);
+    if (onHandle) dv.focus({ preventScroll: true });
+  });
+  stage.addEventListener('pointermove', (e) => {
+    if (pend && pend.id === e.pointerId) {
+      const dx = Math.abs(e.clientX - pend.x), dy = Math.abs(e.clientY - pend.y);
+      if (dx > 6 && dx > dy) { pend = null; begin(e); } else if (dy > 10) { pend = null; return; } else return;
+    }
+    if (dragId === e.pointerId) { e.preventDefault(); move(e.clientX); }
+  });
+  stage.addEventListener('pointerup', (e) => { if (pend && pend.id === e.pointerId) { move(e.clientX); } pend = null; });
+  stage.addEventListener('pointercancel', () => { pend = null; });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(t => stage.addEventListener(t, end));
+  // touch: once a drag is underway, block the default (scroll / edge swipe) entirely
+  let tx = 0, ty = 0, horiz = null;
+  stage.addEventListener('touchstart', (e) => { if (!isSplit()) return; const t = e.touches[0]; tx = t.clientX; ty = t.clientY; horiz = e.target.closest('#divider') ? true : null; if (horiz) e.preventDefault(); }, { passive: false });
+  stage.addEventListener('touchmove', (e) => {
+    if (!isSplit()) return; const t = e.touches[0];
+    const dx = Math.abs(t.clientX - tx), dy = Math.abs(t.clientY - ty);
+    if (horiz === null && (dx > 6 || dy > 6)) horiz = dx > dy;
+    if (horiz && e.cancelable) e.preventDefault();
+  }, { passive: false });
+  stage.addEventListener('touchend', () => { horiz = null; });
+  // trackpad: a two-finger sideways swipe over the stage moves the divider instead of going back a page
+  stage.addEventListener('wheel', (e) => {
+    if (!isSplit() || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    e.preventDefault(); const r = stage.getBoundingClientRect();
+    st.split = Math.min(95, Math.max(5, st.split + e.deltaX / r.width * 100)); render();
+  }, { passive: false });
+  ['dragstart', 'selectstart', 'contextmenu'].forEach(t => stage.addEventListener(t, (e) => { if (isSplit()) e.preventDefault(); }));
+  dv.addEventListener('keydown', (e) => {
+    const k = e.key; let v = st.split;
+    if (k === 'ArrowLeft' || k === 'ArrowDown') v -= e.shiftKey ? 10 : 2; else if (k === 'ArrowRight' || k === 'ArrowUp') v += e.shiftKey ? 10 : 2;
+    else if (k === 'Home') v = 5; else if (k === 'End') v = 95; else return;
+    e.preventDefault(); st.split = Math.min(95, Math.max(5, v)); render();
+  });
   // custom hex
   $('#custom').addEventListener('submit', (e) => {
     e.preventDefault(); let hx = $('#cx').value.trim(); if (!hx.startsWith('#')) hx = '#' + hx;

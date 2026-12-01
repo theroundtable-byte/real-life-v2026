@@ -72,6 +72,8 @@ def main():
                     if max(c) < 34: px[x, y] = (0, 0, 0)
         cleanup(px, w, h)
         cleanup(px, w, h)
+        for x, y, hx in p.get('patch', []):  # hand touch-ups, e.g. removing a badge-like detail
+            px[x, y] = tuple(int(hx[i:i + 2], 16) for i in (1, 3, 5))
         counts = Counter(q.get_flattened_data() if hasattr(q, 'get_flattened_data') else q.getdata())
         q.save(os.path.join(OUT, p['id'] + '.png'), optimize=True)
         total = w * h
@@ -88,11 +90,11 @@ def main():
             'canvasSize': [w, h], 'paletteCount': len(counts),
             'pairId': p.get('pairId'), 'note': p['note'],
             'src': 'masters/%s.png' % p['id'], 'exports': EXPORTS[p['aspect']],
-            'drop': spec['drop']['id'], 'added': spec['drop']['date'],
+            'drop': p.get('drop', 'drop-001'), 'added': next(x['date'] for x in spec['drops'] if x['id'] == p.get('drop', 'drop-001')), 'category': p['category'],
             'process': 'AI-generated base image, area-averaged down to %dx%d, reduced to %d colors with no dithering, stray pixels cleaned up%s.' % (w, h, len(counts), ', near-blacks snapped to #000000' if p.get('oled') else ''),
         })
         print(p['id'], w, h, len(counts), 'black=%.2f' % black, fams)
-    out = {'drop': spec['drop'], 'collections': spec['collections'], 'wallpapers': items}
+    out = {'drop': spec['drop'], 'drops': spec['drops'], 'collections': spec['collections'], 'wallpapers': items}
     json.dump(out, open(os.path.join(ROOT, 'site', 'wallpapers', 'wallpapers.json'), 'w'), indent=1)
 
 if __name__ == '__main__':

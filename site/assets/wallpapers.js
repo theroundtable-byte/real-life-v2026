@@ -24,7 +24,7 @@ const SIZE_LABELS = {
 const ALL_SIZES = ['1920x1080', '2560x1440', '3840x2160', '3440x1440', '2560x1080', '1290x2796', '1179x2556', '1440x3120'];
 const CUSTOM_PRESETS = [['Foldable (inner)', 2208, 1768], ['iPad Pro 13"', 2064, 2752], ['Steam Deck', 1280, 800], ['Surface / 3:2', 2880, 1920], ['MacBook Air 13"', 2560, 1664]];
 const FAMILY_COLORS = { black: '#000000', neutral: '#b9b4ab', red: '#d64545', orange: '#ec8a2f', yellow: '#f2c94c', green: '#3fae5a', teal: '#2bb0a8', blue: '#3d6fd8', purple: '#8a4fd8', pink: '#e45aa6' };
-const MOODS = ['rainy night', 'cozy room', 'minimal', 'retro sci-fi', 'nature'];
+const CATEGORIES = ['Cars', 'Plants & Flowers', 'Animals', 'Food', 'Landscapes', 'Cities', 'Space', 'Ocean', 'Sports', 'Music', 'Retro Tech & Gaming', 'Anime Style', 'TV Style', 'Cozy', 'Minimal & OLED'];
 
 let DATA, BY_ID = {}, IMG = {};
 const state = { q: '', device: 'all', oled: false, color: null, mood: null, collection: null };
@@ -101,10 +101,10 @@ function matches(w) {
   if (['desktop', 'ultrawide', 'mobile'].includes(state.device) && w.aspect !== state.device) return false;
   if (state.oled && !w.isOled) return false;
   if (state.color && !w.colorFamilies.includes(state.color)) return false;
-  if (state.mood && !w.tags.some(t => t.includes(state.mood === 'minimal' ? 'minimal' : state.mood))) return false;
+  if (state.mood && w.category !== state.mood) return false;
   if (state.collection) { const col = DATA.collections.find(c => c.id === state.collection); if (!col.ids.includes(w.id)) return false; }
   if (state.q) {
-    const hay = [w.title, w.aspect, ...w.tags, ...w.palette.map(p => p.hex), w.isOled ? 'oled black' : ''].join(' ').toLowerCase();
+    const hay = [w.title, w.aspect, w.category, ...w.tags, ...w.palette.map(p => p.hex), w.isOled ? 'oled black' : ''].join(' ').toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every(t => hay.includes(t))) return false;
   }
   return true;
@@ -117,7 +117,7 @@ function card(w) {
       h('img', { src: w.src, alt: '', width: mw, height: mh, loading: 'lazy', style: `aspect-ratio:${mw}/${mh}` }),
       h('span', { class: 'wp-badges', 'aria-hidden': 'true' }, res.map(r => h('span', { class: 'badge' }, r)))),
     h('div', { class: 'wp-meta' },
-      h('div', {}, h('h3', {}, w.title), h('p', { class: 'muted' }, `${cap(w.aspect)} · ${mw}×${mh} · ${w.paletteCount} colors`,
+      h('div', {}, h('h3', {}, w.title), h('p', { class: 'muted' }, `${w.category} · ${cap(w.aspect)} · ${w.paletteCount} colors`,
         w.isOled ? h('span', { class: 'tag oled' }, 'True black') : null, w.pairId ? h('span', { class: 'tag' }, 'Setup Pack') : null)),
       h('button', { class: 'btn small quick', title: `Download ${SIZE_LABELS[w.exports[0]]} (${w.exports[0].replace('x', '×')})`, 'aria-label': `Quick download ${w.title} at ${w.exports[0].replace('x', ' by ')}`, onclick: (e) => { e.stopPropagation(); download(w, w.exports[0]); } }, dlIcon(), SIZE_LABELS[w.exports[0]])));
 }
@@ -161,9 +161,9 @@ function buildFilters() {
     state.color = state.color === f ? null : f; $$('.swatch').forEach(x => x.setAttribute('aria-pressed', String(x === e.currentTarget && state.color === f))); renderGrid();
   } })));
   const moods = $('#moods');
-  MOODS.forEach(m => moods.append(h('button', { class: 'chip', 'aria-pressed': 'false', onclick: (e) => {
+  CATEGORIES.filter(m => DATA.wallpapers.some(w => w.category === m)).forEach(m => moods.append(h('button', { class: 'chip', 'aria-pressed': 'false', onclick: (e) => {
     state.mood = state.mood === m ? null : m; $$('#moods .chip').forEach(x => x.setAttribute('aria-pressed', String(x === e.currentTarget && state.mood === m))); renderGrid();
-  } }, cap(m))));
+  } }, m, h('span', { class: 'n', 'aria-hidden': 'true' }, String(DATA.wallpapers.filter(w => w.category === m).length)))));
   $('#clear').addEventListener('click', clearAll);
   $('#empty-clear').addEventListener('click', clearAll);
 }
@@ -195,7 +195,7 @@ function openDrawer(id, push = true) {
   Object.assign(dz, { id, size: defaultSize(w), mode: 'fill', fx: .5, fy: .5, zoom: 0, custom: null, overlay: w.aspect === 'mobile' ? 'ios' : 'macos' });
   const d = $('#drawer');
   $('#d-title').textContent = w.title;
-  $('#d-sub').textContent = `${cap(w.aspect)} · ${w.tags.join(' · ')}`;
+  $('#d-sub').textContent = w.generated ? `${cap(w.aspect)} · made by you` : `${w.category} · ${cap(w.aspect)} · ${w.tags.join(' · ')}`;
   // sizes
   const sizes = $('#d-sizes'); sizes.replaceChildren();
   const list = [...w.exports, ...ALL_SIZES.filter(s => !w.exports.includes(s))];
@@ -215,7 +215,7 @@ function openDrawer(id, push = true) {
     h('div', {}, h('dt', {}, 'Canvas'), h('dd', {}, `${w.canvasSize[0]}×${w.canvasSize[1]} px`)),
     h('div', {}, h('dt', {}, 'Palette'), h('dd', {}, `${w.paletteCount} colors`)),
     h('div', {}, h('dt', {}, 'True black'), h('dd', {}, w.trueBlackShare > 0 ? `${Math.round(w.trueBlackShare * 100)}% #000000` : 'None')),
-    h('div', {}, h('dt', {}, 'Dropped'), h('dd', {}, `${DATA.drop.title} · ${new Date(w.added + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`)));
+    h('div', {}, h('dt', {}, w.generated ? 'Made' : 'Dropped'), h('dd', {}, w.generated ? (w.generated === 'ai' ? 'Just now · AI-generated' : 'Just now · from your photo') : `${(DATA.drops || [DATA.drop]).find(d => d.id === w.drop)?.title || DATA.drop.title} · ${new Date(w.added + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`)));
   $('#d-note').textContent = w.note;
   $('#d-process').textContent = w.process;
   // pack
@@ -356,7 +356,9 @@ function applyCustom() {
 /* ---------- boot ---------- */
 fetch('wallpapers.json').then(r => r.json()).then(d => {
   DATA = d; d.wallpapers.forEach(w => BY_ID[w.id] = w);
-  $('#drop-count').textContent = d.wallpapers.length;
+  $('#drop-count').textContent = d.wallpapers.length; $('#drop-new').textContent = d.wallpapers.filter(w => w.drop === d.drop.id).length;
+  window.__nookWall = { open: (w) => { IMG[w.id] = null; delete _edge[w.id]; BY_ID[w.id] = w; openDrawer(w.id, false); }, ready: true };
+  document.dispatchEvent(new Event('nookwall-ready'));
   buildFilters(); buildCollections(); buildDrawer(); renderGrid();
   const id = new URLSearchParams(location.search).get('id'); if (id && BY_ID[id]) openDrawer(id, false);
 }).catch(() => { $('#grid').textContent = 'Could not load the wallpapers. Please refresh.'; });
